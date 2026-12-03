@@ -9,7 +9,7 @@ const SPAN_LAT = north - south;
 
 /** 1 world unit ≈ 11.1 km horizontally. Relief is exaggerated so the Aravalli read as mountains. */
 const METRES_PER_UNIT = 111_000 / UNITS_PER_DEG;
-const EXAGGERATION = 16;
+const EXAGGERATION = 24;
 const M_TO_UNITS = EXAGGERATION / METRES_PER_UNIT;
 
 /** Tame the Himalayan corner of the bbox so it doesn't tower over Rajasthan (max ~1.7 km there). */
@@ -87,13 +87,66 @@ export function elevationAt(lng: number, lat: number): number {
     return (a * (1 - fx) + b * fx) * (1 - fy) + (c * (1 - fx) + d * fx) * fy;
 }
 
+// ---------------------------------------------------------------------------
+// Plateau: land outside Rajasthan is lowered, so the state stands up like a carved relief model
+// with a cliff along its border (the strongest depth cue at map scale).
+// ---------------------------------------------------------------------------
+
+/** How far (world units) the land outside the state sits below it. */
+const PLATEAU_DROP = 1.1;
+let plateau: { w: number; h: number; data: Float32Array } | null = null;
+
+/** Soft inside(1)/outside(0) mask of the state; ~0.5 on the border line. Built once. */
+function plateauMask() {
+    if (plateau || typeof document === "undefined") return plateau;
+    const w = 1400;
+    const h = Math.round((w * SPAN_LAT) / SPAN_LNG);
+    const c = document.createElement("canvas");
+    c.width = w;
+    c.height = h;
+    const ctx = c.getContext("2d", { willReadFrequently: true })!;
+    ctx.fillStyle = "#000";
+    ctx.fillRect(0, 0, w, h);
+    ctx.filter = "blur(3px)";
+    ctx.fillStyle = "#fff";
+    ctx.beginPath();
+    RAJASTHAN_OUTLINE.forEach(([lng, lat], i) => {
+        const x = ((lng - west) / SPAN_LNG) * w;
+        const y = ((north - lat) / SPAN_LAT) * h;
+        if (i === 0) ctx.moveTo(x, y);
+        else ctx.lineTo(x, y);
+    });
+    ctx.closePath();
+    ctx.fill();
+    const px = ctx.getImageData(0, 0, w, h).data;
+    const data = new Float32Array(w * h);
+    for (let k = 0; k < data.length; k++) data[k] = px[k * 4] / 255;
+    plateau = { w, h, data };
+    return plateau;
+}
+
+/** Units to lower the ground here: 0 inside the state and on its border, PLATEAU_DROP a little outside. */
+function dropAt(lng: number, lat: number): number {
+    const m = plateauMask();
+    if (!m) return 0;
+    const x = Math.min(Math.max(Math.round(((lng - west) / SPAN_LNG) * m.w - 0.5), 0), m.w - 1);
+    const y = Math.min(Math.max(Math.round(((north - lat) / SPAN_LAT) * m.h - 0.5), 0), m.h - 1);
+    const inside = m.data[y * m.w + x];
+    return PLATEAU_DROP * (1 - THREE.MathUtils.smoothstep(inside, 0.02, 0.5));
+}
+
+/** Ground height in world units (relief + plateau). */
+function groundHeight(lng: number, lat: number): number {
+    return elevationAt(lng, lat) * M_TO_UNITS - dropAt(lng, lat);
+}
+
 export function heightAtXZ(x: number, z: number): number {
     const [lng, lat] = unproject(x, z);
-    return elevationAt(lng, lat) * M_TO_UNITS;
+    return groundHeight(lng, lat);
 }
 
 export function heightAtLatLng(lat: number, lng: number): number {
-    return elevationAt(lng, lat) * M_TO_UNITS;
+    return groundHeight(lng, lat);
 }
 
 // ---------------------------------------------------------------------------
@@ -117,7 +170,7 @@ function buildGrid(i0: number, j0: number, nx: number, nz: number, step: number)
             const k = j * (nx + 1) + i;
             const [x, z] = project(lng, lat);
             pos[k * 3] = x;
-            pos[k * 3 + 1] = elevationAt(lng, lat) * M_TO_UNITS;
+            pos[k * 3 + 1] = groundHeight(lng, lat);
             pos[k * 3 + 2] = z;
             uv[k * 2] = i / nx;
             uv[k * 2 + 1] = 1 - j / nz;
@@ -235,38 +288,53 @@ export interface TerrainUniforms {
     uTime: { value: number };
     uGrid: { value: number };
     uDetail: { value: number };
+    /** Aravalli contour lines strength (0–1, follows zoom). */
+    uContour: { value: number };
     uMask: { value: THREE.Texture };
     /** sRGB (display) values: blended after tone mapping, so it matches the CSS-coloured background exactly. */
     uEdgeColor: { value: THREE.Vector3 };
     uBBox: { value: THREE.Vector4 };
+    /** The overview imagery: HD tiles take their large-scale colour from it, so they blend in seamlessly. */
+    uBase: { value: THREE.Texture | null };
+    /** Mip bias that blurs uBase to ~0.03° (the scale HD tiles are colour-matched at). */
+    uBaseBias: { value: number };
 }
 
 /**
  * Satellite-textured standard material with:
  *  - everything outside Rajasthan desaturated and darkened (the state "lights up")
  *  - slow drifting cloud shadows
- *  - a faint 1° lat/lng grid (game-map feel) that fades as you zoom in
+ *  - an optional 1° lat/lng grid (off)
  *  - edges of the data dissolving into the background haze
  */
 export function createTerrainUniforms(mask: THREE.Texture, edgeColor: string): TerrainUniforms {
     return {
         uTime: { value: 0 },
-        uGrid: { value: 1 },
+        uGrid: { value: 0 }, // lat/lng grid lines: off (kept for debugging)
         uDetail: { value: 0 },
+        uContour: { value: 0 },
         uMask: { value: mask },
         uEdgeColor: { value: new THREE.Vector3(...[1, 3, 5].map((i) => parseInt(edgeColor.slice(i, i + 2), 16) / 255)) },
         uBBox: { value: new THREE.Vector4(west, east, south, north) },
+        uBase: { value: null },
+        uBaseBias: { value: 2 },
     };
+}
+
+/** Mip bias that blurs a texture of `pxPerDeg` to the ~0.03° colour-matching scale. */
+export function colourMatchBias(pxPerDeg: number) {
+    return Math.max(0, Math.log2(pxPerDeg * 0.032));
 }
 
 /**
  * `uniforms` are shared by the base terrain and every HD patch, so one per-frame update drives all.
  * HD patches (`hd`: level, 1 = lowest) draw over the base and lower levels (polygon offset) and fade in through `material.opacity`.
  */
-export function createTerrainMaterial(map: THREE.Texture, uniforms: TerrainUniforms, opts: { hd?: number } = {}) {
+export function createTerrainMaterial(map: THREE.Texture, uniforms: TerrainUniforms, opts: { hd?: number; pxPerDeg?: number } = {}) {
     const material = new THREE.MeshStandardMaterial({ map, roughness: 0.96, metalness: 0 });
     // HD imagery is already sharp: much less synthetic micro-detail
-    material.defines = { RP_MICRO: opts.hd ? "0.3" : "1.0" };
+    material.defines = { RP_MICRO: opts.hd ? "0.3" : "1.0", RP_M2U: M_TO_UNITS.toFixed(8) };
+    if (opts.hd) Object.assign(material.defines, { RP_HD: "1", RP_HD_BIAS: colourMatchBias(opts.pxPerDeg ?? 2048).toFixed(2) });
     if (opts.hd) {
         material.transparent = true;
         material.depthWrite = false;
@@ -288,20 +356,40 @@ varying vec2 vGUv;
 uniform float uTime;
 uniform float uGrid;
 uniform float uDetail;
+uniform float uContour;
+float rpContour = 0.0;
 uniform sampler2D uMask;
 uniform vec3 uEdgeColor;
 uniform vec4 uBBox;
+uniform sampler2D uBase;
+uniform float uBaseBias;
 float rpHash(vec2 p) { return fract(sin(dot(p, vec2(127.1, 311.7))) * 43758.5453); }
 float rpNoise(vec2 p) {
     vec2 i = floor(p); vec2 f = fract(p);
     vec2 u = f * f * (3.0 - 2.0 * f);
     return mix(mix(rpHash(i), rpHash(i + vec2(1.0, 0.0)), u.x), mix(rpHash(i + vec2(0.0, 1.0)), rpHash(i + vec2(1.0, 1.0)), u.x), u.y);
 }
-float rpFbm(vec2 p) { float s = 0.0; float a = 0.5; for (int i = 0; i < 4; i++) { s += a * rpNoise(p); p *= 2.07; a *= 0.5; } return s; }`
+float rpFbm(vec2 p) { float s = 0.0; float a = 0.5; for (int i = 0; i < 4; i++) { s += a * rpNoise(p); p *= 2.07; a *= 0.5; } return s; }`,
+            )
+            .replace(
+                "#include <emissivemap_fragment>",
+                "#include <emissivemap_fragment>\n    totalEmissiveRadiance += vec3(1.0, 0.74, 0.38) * rpContour * 0.32;",
             )
             .replace(
                 "#include <map_fragment>",
                 `#include <map_fragment>
+#ifdef RP_HD
+{
+    // Keep the tile's fine detail but take its large-scale colour from the overview imagery:
+    // no colour steps between tiles, levels or the overview.
+    vec3 hdLow = texture2D(map, vMapUv, RP_HD_BIAS).rgb;
+    vec3 baseLow = texture2D(uBase, vGUv, uBaseBias).rgb;
+    diffuseColor.rgb *= clamp(baseLow / max(hdLow, vec3(0.004)), 0.4, 2.5);
+    // Soft edges: where a neighbouring tile hasn't loaded yet, the sharp/soft boundary is a gradient, not a line
+    vec2 fe = smoothstep(vec2(0.0), vec2(0.04), vMapUv) * smoothstep(vec2(1.0), vec2(0.96), vMapUv);
+    diffuseColor.a *= fe.x * fe.y;
+}
+#endif
 {
     vec2 mk = texture2D(uMask, vGUv).rg;
     float inside = mk.r;
@@ -311,6 +399,12 @@ float rpFbm(vec2 p) { float s = 0.0; float a = 0.5; for (int i = 0; i < 4; i++) 
     vec3 outsideCol = mix(vec3(lum), col, 0.3) * vec3(0.40, 0.42, 0.47);
     outsideCol *= mix(0.55, 1.0, nearState);
     col = mix(outsideCol, col * vec3(1.14, 1.09, 1.02), inside);
+    // Cliff faces along the border: layered sandstone, lit warm at the top, darker toward the base
+    vec3 fn = normalize(cross(dFdx(vWorldPos), dFdy(vWorldPos)));
+    float steep = smoothstep(0.35, 0.8, 1.0 - abs(fn.y)) * smoothstep(0.2, 0.6, mk.g) * (1.0 - smoothstep(0.55, 0.9, inside));
+    float strata = 0.82 + 0.18 * sin(vWorldPos.y * 26.0 + rpNoise(vWorldPos.xz * 3.0) * 2.0);
+    vec3 rock = mix(vec3(0.36, 0.22, 0.13), vec3(0.78, 0.55, 0.33), smoothstep(-1.1, 0.1, vWorldPos.y)) * strata;
+    col = mix(col, rock, steep);
     // Micro-detail so close-ups (beyond the 500 m imagery) read as ground, not blur
     float micro = rpFbm(vWorldPos.xz * 2.6) * 0.65 + rpNoise(vWorldPos.xz * 11.0) * 0.35;
     col *= mix(1.0, 0.82 + micro * 0.36, uDetail * RP_MICRO);
@@ -321,7 +415,15 @@ float rpFbm(vec2 p) { float s = 0.0; float a = 0.5; for (int i = 0; i < 4; i++) 
     float line = 1.0 - min(min(g.x, g.y), 1.0);
     col = mix(col, vec3(1.0, 0.92, 0.78), line * 0.16 * uGrid * nearState);
     diffuseColor.rgb = col;
-}`
+    // Aravalli contour lines: every 100 m above ~350 m, inside the state, with a slow glow climbing the slopes
+    float hm = vWorldPos.y / RP_M2U;
+    float cu = hm / 100.0;
+    float cDist = abs(fract(cu - 0.5) - 0.5) / max(fwidth(cu), 1e-4);
+    float cline = 1.0 - min(cDist, 1.0);
+    float cHigh = smoothstep(330.0, 650.0, hm) * smoothstep(0.6, 0.95, inside);
+    float climb = 0.35 + 0.65 * pow(0.5 + 0.5 * sin(hm * 0.025 - uTime * 0.9), 6.0);
+    rpContour = cline * cHigh * climb * uContour;
+}`,
             )
             .replace(
                 "#include <fog_fragment>",
@@ -331,7 +433,7 @@ float rpFbm(vec2 p) { float s = 0.0; float a = 0.5; for (int i = 0; i < 4; i++) 
             * smoothstep(0.0, 0.15, vGUv.y) * smoothstep(1.0, 0.85, vGUv.y);
     float halo = smoothstep(0.02, 0.6, texture2D(uMask, vGUv).g);
     gl_FragColor.rgb = mix(uEdgeColor, gl_FragColor.rgb, e * halo);
-}`
+}`,
             );
     };
     return material;

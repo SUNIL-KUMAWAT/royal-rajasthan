@@ -3,15 +3,41 @@ import dynamic from "next/dynamic";
 import Image from "next/image";
 import { memo, useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
-import { ArrowRight, Bookmark, Calendar, ChevronDown, Compass, List, MapPin, Minus, Plus, RotateCcw, Search, Star, X } from "lucide-react";
+import {
+    ArrowRight,
+    Bookmark,
+    Calendar,
+    ChevronDown,
+    Compass,
+    List,
+    MapPin,
+    Minus,
+    Moon,
+    Navigation,
+    Pause,
+    Plane,
+    Play,
+    Plus,
+    SkipBack,
+    SkipForward,
+    Sun,
+    Sunset,
+    RotateCcw,
+    Route,
+    Search,
+    Star,
+    Waypoints,
+    X,
+} from "lucide-react";
 import Link from "@/components/LocalizedLink";
 import { useLanguage } from "@/components/LanguageProvider";
 import { CITY_COORDS, REGIONS } from "@/lib/map/geo";
 import type { MapMarker, MapMode, MarkerGroup } from "@/lib/map/types";
-import type { CameraInfo, ClusterInfo, OverlayStore, SceneCommand, SceneProps, ZoomLevel } from "./Scene";
+import type { CameraInfo, ClusterInfo, OverlayStore, SceneCommand, SceneProps } from "./Scene";
 import { GROUP_STYLE } from "./markerStyle";
-import { thumb } from "@/lib/map/thumb";
 import { Pin } from "./Pins";
+import { TOURS, type MapTour } from "@/lib/map/tours";
+import { phaseForHour, type SkyPhase } from "@/lib/map/sky";
 
 /** A scene command without its nonce (distributes over the union). */
 type CommandInput = SceneCommand extends infer C ? (C extends SceneCommand ? Omit<C, "nonce"> : never) : never;
@@ -46,16 +72,16 @@ const T = {
         north: "Face north",
         zoomIn: "Zoom in",
         zoomOut: "Zoom out",
-        levels: { 1: "State", 2: "Region", 3: "City", 4: "Spot" } as Record<ZoomLevel, string>,
         loading: "Entering Rajasthan",
-        hint: "Drag to move · Scroll to zoom in (the view tilts) · Right-drag to turn · Click a photo pin",
+        hint: "Drag to move · Scroll to zoom · Right-drag to turn · Click a place — your route is traced as you go",
         top: {
             places: "Top destinations",
             festivals: "Upcoming festivals",
             shopping: "Top shopping cities",
         },
-        credit: "Imagery: NASA Blue Marble; Sentinel-2 cloudless 2016 by EOX (Copernicus data, CC BY 4.0) · Elevation: SRTM via AWS Terrain Tiles",
-        hintTouch: "Drag to move · Pinch to zoom · Two fingers to turn · Tap a photo",
+        roads: "Roads",
+        credit: "Roads & lakes © OpenStreetMap contributors · Imagery: NASA Blue Marble; Sentinel-2 cloudless 2016 by EOX (Copernicus data, CC BY 4.0) · Elevation: SRTM via AWS Terrain Tiles",
+        hintTouch: "Drag to move · Pinch to zoom · Tap a place to trace your route",
         browse: "Browse as list",
         noWebgl: "Your browser can't show the 3D map. Browse every destination as a list below.",
         noResults: "No matches",
@@ -67,6 +93,22 @@ const T = {
             shopping: "Markets by district",
         },
         open: "Open page",
+        route: "Your route",
+        stops: (n: number) => `${n} stops`,
+        clearRoute: "Clear route",
+        from: (name: string) => `From ${name}`,
+        tours: "Tours",
+        toursTitle: "Guided tours",
+        toursSub: "Sit back: the map flies you from stop to stop",
+        tourMeta: (n: number, km: string) => `${n} stops · ${km}`,
+        tourStep: (i: number, n: number) => `Stop ${i} of ${n}`,
+        tourDone: "Tour complete",
+        prev: "Previous stop",
+        next: "Next stop",
+        pause: "Pause",
+        play: "Play",
+        endTour: "End tour",
+        sky: { auto: "Time of day: your local time", day: "Time of day: day", golden: "Time of day: golden hour", night: "Time of day: night" },
     },
     hi: {
         modes: { places: "स्थान", festivals: "त्यौहार", shopping: "खरीदारी" },
@@ -88,16 +130,16 @@ const T = {
         north: "उत्तर दिशा",
         zoomIn: "ज़ूम इन",
         zoomOut: "ज़ूम आउट",
-        levels: { 1: "राज्य", 2: "क्षेत्र", 3: "शहर", 4: "स्थल" } as Record<ZoomLevel, string>,
         loading: "राजस्थान में प्रवेश",
-        hint: "खींचें · स्क्रॉल से ज़ूम (नज़ारा झुकेगा) · राइट-ड्रैग से घुमाएँ · फ़ोटो पिन पर क्लिक करें",
+        hint: "खींचें · स्क्रॉल से ज़ूम · राइट-ड्रैग से घुमाएँ · किसी स्थान पर क्लिक करें — आपका रास्ता बनता जाएगा",
         top: {
             places: "प्रमुख स्थल",
             festivals: "आने वाले त्यौहार",
             shopping: "प्रमुख खरीदारी शहर",
         },
-        credit: "चित्र: NASA Blue Marble; Sentinel-2 cloudless 2016, EOX (Copernicus डेटा, CC BY 4.0) · ऊँचाई: SRTM (AWS Terrain Tiles)",
-        hintTouch: "खींचें · पिंच से ज़ूम · मार्कर पर टैप करें",
+        roads: "सड़कें",
+        credit: "सड़कें व झीलें © OpenStreetMap योगदानकर्ता · चित्र: NASA Blue Marble; Sentinel-2 cloudless 2016, EOX (Copernicus डेटा, CC BY 4.0) · ऊँचाई: SRTM (AWS Terrain Tiles)",
+        hintTouch: "खींचें · पिंच से ज़ूम · स्थान पर टैप करें, रास्ता बनता जाएगा",
         browse: "सूची में देखें",
         noWebgl: "आपका ब्राउज़र 3D नक्शा नहीं दिखा सकता। नीचे सूची में सभी स्थान देखें।",
         noResults: "कुछ नहीं मिला",
@@ -109,6 +151,22 @@ const T = {
             shopping: "ज़िलेवार बाज़ार",
         },
         open: "पेज खोलें",
+        route: "आपका रास्ता",
+        stops: (n: number) => `${n} पड़ाव`,
+        clearRoute: "रास्ता हटाएँ",
+        from: (name: string) => `${name} से`,
+        tours: "टूर",
+        toursTitle: "गाइडेड टूर",
+        toursSub: "आराम से बैठिए: नक्शा आपको एक पड़ाव से दूसरे तक ले जाएगा",
+        tourMeta: (n: number, km: string) => `${n} पड़ाव · ${km}`,
+        tourStep: (i: number, n: number) => `पड़ाव ${i} / ${n}`,
+        tourDone: "टूर पूरा हुआ",
+        prev: "पिछला पड़ाव",
+        next: "अगला पड़ाव",
+        pause: "रोकें",
+        play: "चलाएँ",
+        endTour: "टूर बंद करें",
+        sky: { auto: "समय: आपका स्थानीय समय", day: "समय: दिन", golden: "समय: सुनहरी शाम", night: "समय: रात" },
     },
 };
 
@@ -157,6 +215,10 @@ function useMedia(query: string, initial = false) {
     return match;
 }
 
+function formatKm(km: number) {
+    return `${km < 10 ? Math.max(0.5, Math.round(km * 10) / 10) : Math.round(km)} km`;
+}
+
 function distanceKm(a: MapMarker, b: MapMarker) {
     const r = Math.PI / 180;
     const x = (b.lng - a.lng) * r * Math.cos(((a.lat + b.lat) / 2) * r);
@@ -170,33 +232,51 @@ function distanceKm(a: MapMarker, b: MapMarker) {
 
 const glass = "border border-white/10 bg-[#101722]/70 backdrop-blur-xl shadow-[0_8px_32px_rgba(0,0,0,0.35)]";
 
+/**
+ * Motion for the HUD:
+ *  rp-pin-in  pins drop onto the map with a small bounce (anchored at the pin's tip)
+ *  rp-rise    content fades up into place (panels, cards), staggered with animation-delay
+ */
+const MOTION_CSS = `
+@keyframes rp-pin-in {
+  0% { opacity: 0; transform: translateY(-28px) scale(0.55); }
+  60% { opacity: 1; transform: translateY(3px) scale(1.06); }
+  80% { transform: translateY(-1px) scale(0.98); }
+  100% { opacity: 1; transform: none; }
+}
+@keyframes rp-tour-fill { from { width: 0%; } to { width: 100%; } }
+.rp-tour-fill { animation-name: rp-tour-fill; animation-timing-function: linear; animation-fill-mode: forwards; }
+@keyframes rp-rise {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: none; }
+}
+.rp-pin-in { transform-origin: 0 0; animation: rp-pin-in 0.62s cubic-bezier(0.22, 1, 0.36, 1) both; }
+.rp-rise, .rp-stagger > * { animation: rp-rise 0.5s cubic-bezier(0.22, 1, 0.36, 1) both; }
+.rp-stagger > :nth-child(1) { animation-delay: 140ms; }
+.rp-stagger > :nth-child(2) { animation-delay: 200ms; }
+.rp-stagger > :nth-child(3) { animation-delay: 260ms; }
+.rp-stagger > :nth-child(4) { animation-delay: 320ms; }
+.rp-stagger > :nth-child(5) { animation-delay: 380ms; }
+.rp-stagger > :nth-child(n+6) { animation-delay: 440ms; }
+@media (prefers-reduced-motion: reduce) { .rp-pin-in, .rp-rise, .rp-stagger > * { animation: none; } }
+`;
+
+/** Inline delay for the n-th item of a staggered entrance. */
+const stagger = (i: number, step = 55, base = 0) => ({ animationDelay: `${base + i * step}ms` });
+
+/** Heading tape: the compass points slide under a fixed marker as the map turns. */
 function CompassTape({ heading }: { heading: number }) {
     const ppd = 2.2; // px per degree
     const width = 300;
     const ticks = useMemo(() => {
         const out: { deg: number; label?: string }[] = [];
-        const names: Record<number, string> = {
-            0: "N",
-            45: "NE",
-            90: "E",
-            135: "SE",
-            180: "S",
-            225: "SW",
-            270: "W",
-            315: "NW",
-        };
+        const names: Record<number, string> = { 0: "N", 45: "NE", 90: "E", 135: "SE", 180: "S", 225: "SW", 270: "W", 315: "NW" };
         for (let d = -180; d <= 540; d += 15) out.push({ deg: d, label: names[((d % 360) + 360) % 360] });
         return out;
     }, []);
     return (
         <div className="relative h-9 overflow-hidden" style={{ width }} aria-hidden>
-            <div
-                className="absolute top-0 h-full"
-                style={{
-                    transform: `translateX(${width / 2 - (heading + 180) * ppd}px)`,
-                    width: 720 * ppd,
-                }}
-            >
+            <div className="absolute top-0 h-full" style={{ transform: `translateX(${width / 2 - (heading + 180) * ppd}px)`, width: 720 * ppd }}>
                 {ticks.map((t) => (
                     <div key={t.deg} className="absolute top-0 flex flex-col items-center" style={{ left: (t.deg + 180) * ppd, transform: "translateX(-50%)" }}>
                         <span className={`w-px ${t.label ? "h-2.5 bg-[#F5EBDD]/80" : "h-1.5 bg-[#F5EBDD]/35"}`} />
@@ -377,17 +457,47 @@ function SearchBox({
     );
 }
 
+/**
+ * Small photo at the top of the preview drawer. Loaded only when a place is opened (never on the map),
+ * fades in once it arrives; places without a photo, or whose photo fails, simply show none.
+ */
+function PreviewPhoto({ marker, mobile, alt }: { marker: MapMarker; mobile: boolean; alt: string }) {
+    const [state, setState] = useState<"loading" | "ok" | "failed">("loading");
+    if (!marker.image || state === "failed") return null;
+    const style = GROUP_STYLE[marker.group];
+    return (
+        <div
+            className={`relative w-full shrink-0 overflow-hidden rounded-2xl border border-white/10 ${mobile ? "h-28" : "h-36"}`}
+            style={{ background: `linear-gradient(135deg, ${style.color}33, #101722)` }}
+        >
+            <Image
+                src={marker.image}
+                alt={alt}
+                fill
+                sizes={mobile ? "100vw" : "340px"}
+                onLoad={() => setState("ok")}
+                onError={() => setState("failed")}
+                className={`object-cover transition-all duration-700 ${state === "ok" ? "scale-100 opacity-100" : "scale-105 opacity-0"}`}
+            />
+            <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#101722]/50 via-transparent to-transparent" />
+        </div>
+    );
+}
+
 function PreviewPanel({
     marker,
     nearby,
     copy,
     language,
     mobile,
+    leg,
     onClose,
     onSelect,
 }: {
     marker: MapMarker;
     nearby: MapMarker[];
+    /** The previous stop on the visitor's route and how far it is. */
+    leg: { from: MapMarker; km: number } | null;
     copy: Copy;
     language: "en" | "hi";
     mobile: boolean;
@@ -420,37 +530,28 @@ function PreviewPanel({
             }`}
         >
             {mobile && <div className="mx-auto mt-2.5 h-1 w-10 shrink-0 rounded-full bg-white/25" />}
-            <div className={`relative shrink-0 ${mobile ? "mx-3 mt-2 h-36 overflow-hidden rounded-2xl" : "h-52"}`}>
-                {marker.image ? (
-                    // eslint-disable-next-line @next/next/no-img-element
-                    <img src={thumb(marker.image, 828)} alt={hi ? marker.nameHi : marker.name} className="h-full w-full object-cover" />
-                ) : (
-                    <div
-                        className="flex h-full w-full flex-col items-center justify-center gap-2 text-white"
-                        style={{
-                            background: `radial-gradient(circle at 30% 25%, ${style.color}dd 0%, ${style.color}55 45%, #101722 100%)`,
-                        }}
-                    >
-                        <Icon size={44} strokeWidth={1.8} style={{ filter: "drop-shadow(0 2px 4px rgba(0,0,0,0.5))" }} />
-                        <span className="text-[11px] uppercase tracking-[0.2em] text-white/70">{hi ? "फ़ोटो जल्द" : "Photo coming soon"}</span>
-                    </div>
-                )}
-                <div className="absolute inset-0 bg-gradient-to-t from-[#101722] via-[#101722]/10 to-transparent" />
+            <div className="rp-rise relative flex shrink-0 items-center gap-3 px-5 pb-1 pt-5" style={stagger(0, 0, 80)}>
+                <span
+                    className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl text-[#101722] shadow-[0_8px_24px_rgba(0,0,0,0.35)]"
+                    style={{ background: `linear-gradient(150deg, ${style.color}, ${style.color}b0)` }}
+                >
+                    <Icon size={24} strokeWidth={2} />
+                </span>
+                <span className="min-w-0 flex-1 text-[11px] font-semibold uppercase tracking-[0.18em]" style={{ color: style.color }}>
+                    {hi ? marker.categoryHi : marker.category}
+                </span>
                 <button
                     type="button"
                     onClick={onClose}
                     aria-label={copy.close}
-                    className="absolute right-3 top-3 flex h-9 w-9 items-center justify-center rounded-full border border-white/15 bg-black/40 text-white backdrop-blur-md transition hover:border-[#D6A85C]/70 hover:text-[#D6A85C]"
+                    className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-white/10 text-[#F5EBDD]/80 transition hover:border-[#D6A85C]/70 hover:text-[#D6A85C]"
                 >
                     <X size={16} />
                 </button>
-                <span className="absolute left-3 top-3 flex items-center gap-1.5 rounded-full border border-white/10 bg-black/45 px-2.5 py-1 text-[11px] font-medium text-[#F5EBDD] backdrop-blur-md">
-                    <Icon size={12} style={{ color: style.color }} />
-                    {hi ? marker.categoryHi : marker.category}
-                </span>
             </div>
 
-            <div className="flex min-h-0 flex-1 flex-col gap-4 overflow-y-auto px-5 pb-5 pt-3">
+            <div className="flex min-h-0 flex-1 flex-col gap-4 overflow-y-auto px-5 pb-5 pt-3 rp-stagger">
+                <PreviewPhoto marker={marker} mobile={mobile} alt={hi ? marker.nameHi : marker.name} />
                 <div>
                     <h2 className="font-playfair text-2xl font-semibold leading-tight text-[#F5EBDD]">{hi ? marker.nameHi : marker.name}</h2>
                     <p className="mt-1 flex items-center gap-3 text-[13px] text-[#9aa7bb]">
@@ -466,6 +567,14 @@ function PreviewPanel({
                         ) : null}
                     </p>
                 </div>
+
+                {leg && (
+                    <div className="flex items-center gap-2.5 rounded-2xl border border-[#D6A85C]/25 bg-[#D6A85C]/[0.08] px-3.5 py-2.5 text-[13px]">
+                        <Navigation size={15} className="shrink-0 text-[#D6A85C]" />
+                        <span className="min-w-0 flex-1 truncate text-[#e3e8f0]">{copy.from(hi ? leg.from.nameHi : leg.from.name)}</span>
+                        <span className="shrink-0 font-semibold tabular-nums text-[#F2C46D]">{formatKm(leg.km)}</span>
+                    </div>
+                )}
 
                 <p className="text-sm leading-relaxed text-[#cfd6e2]">{hi ? marker.descriptionHi : marker.description}</p>
 
@@ -495,7 +604,7 @@ function PreviewPanel({
                                     >
                                         <NIcon size={14} style={{ color: s.color }} className="shrink-0" />
                                         <span className="min-w-0 flex-1 truncate text-sm text-[#e3e8f0]">{hi ? n.nameHi : n.name}</span>
-                                        <span className="shrink-0 text-[11px] text-[#8e9bb0]">{Math.max(1, Math.round(distanceKm(marker, n)))} km</span>
+                                        <span className="shrink-0 text-[11px] text-[#8e9bb0]">{formatKm(distanceKm(marker, n))}</span>
                                     </button>
                                 );
                             })}
@@ -529,6 +638,9 @@ function PreviewPanel({
 
 /** Closest camera distance (Scene's MIN_DIST); kept here so this file doesn't pull in three.js. */
 const MIN_ZOOM_DIST = 3;
+
+/** How long a guided tour stays at each stop. */
+const TOUR_STOP_MS = 8000;
 
 function ListPanel({
     markers,
@@ -644,6 +756,25 @@ export default function MapExperience({ markers }: { markers: MapMarker[] }) {
     const [webgl, setWebgl] = useState<boolean | null>(null);
     const [interacted, setInteracted] = useState(false);
     const [clusters, setClusters] = useState<ClusterInfo[]>([]);
+    /** A reveal is running: pins drop in one after another (opening waits for the terrain to rise). */
+    const [reveal, setReveal] = useState<{ base: number } | null>(null);
+    /** Places visited in this session, in order: drawn on the map as the visitor's route. */
+    const [trail, setTrail] = useState<string[]>([]);
+    /** Road layer on/off. */
+    const [roads, setRoads] = useState(true);
+    /** Time of day: follow the visitor's clock, or a phase they picked. */
+    const [skyMode, setSkyMode] = useState<"auto" | SkyPhase>("auto");
+    const [clockPhase, setClockPhase] = useState<SkyPhase>("day");
+    useEffect(() => {
+        const update = () => setClockPhase(phaseForHour(new Date().getHours() + new Date().getMinutes() / 60));
+        update();
+        const id = window.setInterval(update, 5 * 60 * 1000);
+        return () => window.clearInterval(id);
+    }, []);
+    const skyPhase = skyMode === "auto" ? clockPhase : skyMode;
+    /** Guided tour in progress (stops resolved to markers). */
+    const [tour, setTour] = useState<{ tour: MapTour; stops: MapMarker[]; step: number; playing: boolean; done: boolean } | null>(null);
+    const [toursOpen, setToursOpen] = useState(false);
     const overlay = useRef<OverlayStore>({
         els: new Map(),
         regionEls: [],
@@ -695,6 +826,17 @@ export default function MapExperience({ markers }: { markers: MapMarker[] }) {
             setWebgl(false);
         }
     }, []);
+
+    // Every place opened joins the route (re-opening an earlier stop moves it to the end)
+    useEffect(() => {
+        if (!selectedId) return;
+        setTrail((t) => (t[t.length - 1] === selectedId ? t : [...t.filter((id) => id !== selectedId), selectedId].slice(-10)));
+    }, [selectedId]);
+
+    const trailMarkers = useMemo(() => trail.map((id) => markerById.get(id)).filter((m): m is MapMarker => !!m), [trail, markerById]);
+    const trailCoords = useMemo(() => trailMarkers.map((m) => ({ lat: m.lat, lng: m.lng })), [trailMarkers]);
+    const visited = useMemo(() => new Set(trail), [trail]);
+    const routeKm = useMemo(() => trailMarkers.reduce((sum, m, i) => (i ? sum + distanceKm(trailMarkers[i - 1], m) : 0), 0), [trailMarkers]);
 
     const visible = useMemo(() => markers.filter((m) => m.mode === mode && matchesFilter(m, filter, today)), [markers, mode, filter, today]);
     const selected = useMemo(() => markers.find((m) => m.id === selectedId) ?? null, [markers, selectedId]);
@@ -772,6 +914,55 @@ export default function MapExperience({ markers }: { markers: MapMarker[] }) {
         setListOpen(false);
     }, []);
 
+    /** Tours with their stops resolved to markers (unknown names skipped) and their length. */
+    const tours = useMemo(
+        () =>
+            TOURS.map((t) => {
+                const stops = t.stops.map((n) => markers.find((m) => m.mode === "places" && m.name === n)).filter((m): m is MapMarker => !!m);
+                const km = stops.reduce((sum, m, i) => (i ? sum + distanceKm(stops[i - 1], m) : 0), 0);
+                return { tour: t, stops, km };
+            }).filter((t) => t.stops.length >= 2),
+        [markers],
+    );
+
+    const startTour = (t: (typeof tours)[number]) => {
+        setToursOpen(false);
+        setListOpen(false);
+        setMode("places");
+        setFilter("all");
+        setTrail([]);
+        setTour({ tour: t.tour, stops: t.stops, step: 0, playing: true, done: false });
+        setSelectedId(t.stops[0].id);
+    };
+    const tourGo = (step: number) => {
+        if (!tour) return;
+        const i = Math.max(0, Math.min(step, tour.stops.length - 1));
+        setTour({ ...tour, step: i, done: false });
+        setSelectedId(tour.stops[i].id);
+    };
+
+    // Auto-advance: a few seconds at each stop (the flight takes ~2 s of that)
+    useEffect(() => {
+        if (!tour || !tour.playing) return;
+        const last = tour.step >= tour.stops.length - 1;
+        const id = window.setTimeout(() => {
+            if (last) setTour((t) => t && { ...t, playing: false, done: true });
+            else {
+                setTour((t) => t && { ...t, step: t.step + 1 });
+                setSelectedId(tour.stops[tour.step + 1].id);
+            }
+        }, TOUR_STOP_MS);
+        return () => window.clearTimeout(id);
+    }, [tour]);
+
+    // Closing the preview ends the tour; picking another place pauses it
+    useEffect(() => {
+        if (!tour) return;
+        if (!selectedId) setTour(null);
+        else if (selectedId !== tour.stops[tour.step].id && tour.playing) setTour({ ...tour, playing: false });
+        // eslint-disable-next-line react-hooks/exhaustive-deps
+    }, [selectedId]);
+
     const switchMode = (m: MapMode) => {
         if (m === mode) return;
         setMode(m);
@@ -781,6 +972,16 @@ export default function MapExperience({ markers }: { markers: MapMarker[] }) {
 
     const onCamera = useCallback((info: CameraInfo) => setCam(info), []);
     const onReady = useCallback(() => setReady(true), []);
+
+    // Pins drop in when the map opens (after the terrain rises) and whenever the layer changes
+    const firstReveal = useRef(true);
+    useEffect(() => {
+        if (!ready) return;
+        setReveal({ base: firstReveal.current ? 2700 : 0 });
+        firstReveal.current = false;
+        const t = setTimeout(() => setReveal(null), 4200);
+        return () => clearTimeout(t);
+    }, [ready, mode, filter]);
 
     // The controls hint is a first-visit nudge: hide it after a few seconds
     useEffect(() => {
@@ -802,7 +1003,17 @@ export default function MapExperience({ markers }: { markers: MapMarker[] }) {
     }, [mobileSearch, selectedId, listOpen]);
 
     const panelOpen = !!selected;
-    const levelName = copy.levels[cam.level];
+    const leg = useMemo(() => {
+        const n = trailMarkers.length;
+        if (!selected || n < 2 || trailMarkers[n - 1].id !== selected.id) return null;
+        return { from: trailMarkers[n - 2], km: distanceKm(trailMarkers[n - 2], selected) };
+    }, [selected, trailMarkers]);
+    const resetView = () => {
+        setSelectedId(null);
+        setTour(null);
+        setTrail([]);
+        send({ type: "reset" });
+    };
 
     return (
         <section
@@ -816,6 +1027,11 @@ export default function MapExperience({ markers }: { markers: MapMarker[] }) {
                     <Scene
                         markers={visible}
                         selectedId={selectedId}
+                        trail={trailCoords}
+                        roads={roads}
+                        sky={skyPhase}
+                        festivalFx={mode === "festivals"}
+                        mode={mode}
                         language={language}
                         command={command}
                         quality={quality}
@@ -845,12 +1061,10 @@ export default function MapExperience({ markers }: { markers: MapMarker[] }) {
                         {hi ? r.nameHi : r.name}
                     </span>
                 ))}
-                {clusters.map((c) => {
+                {clusters.map((c, i) => {
                     const m = markerById.get(c.id);
                     if (!m) return null;
                     const count = c.memberIds.length;
-                    // A cluster wears the photo of its best member that has a real one (same city label)
-                    const face = count > 1 ? (c.memberIds.map((id) => markerById.get(id)).find((x) => x?.image && x.city === m.city) ?? m) : m;
                     return (
                         <div
                             key={c.id}
@@ -861,21 +1075,44 @@ export default function MapExperience({ markers }: { markers: MapMarker[] }) {
                             className="absolute left-0 top-0 will-change-transform"
                             style={{ visibility: "hidden" }}
                         >
-                            <Pin
-                                marker={face}
-                                count={count}
-                                selected={c.id === selectedId && count === 1}
-                                dimmed={!!selectedId && c.id !== selectedId}
-                                showLabel={cam.distance < 16}
-                                compact={mobile}
-                                language={language}
-                                onClick={() => (count > 1 ? zoomInto(c.memberIds, cam.distance) : handleSelect(c.id))}
-                                onDoubleClick={() => send({ type: "fly", lat: m.lat, lng: m.lng, distance: 6 })}
-                            />
+                            {/* New pins pop in; during a reveal they drop one after another */}
+                            <div className="rp-pin-in" style={reveal ? stagger(Math.min(i, 30), 45, reveal.base) : undefined}>
+                                <Pin
+                                    marker={m}
+                                    count={count}
+                                    selected={c.id === selectedId && count === 1}
+                                    visited={count === 1 && visited.has(c.id)}
+                                    dimmed={!!selectedId && c.id !== selectedId}
+                                    showLabel={cam.distance < 16}
+                                    showPhoto={cam.distance < 22}
+                                    compact={mobile}
+                                    language={language}
+                                    onClick={() => (count > 1 ? zoomInto(c.memberIds, cam.distance) : handleSelect(c.id))}
+                                    onDoubleClick={() => send({ type: "fly", lat: m.lat, lng: m.lng, distance: 6 })}
+                                />
+                            </div>
                         </div>
                     );
                 })}
             </div>
+
+            <style>{MOTION_CSS}</style>
+
+            {/* Tilt-shift: the far and near edges of the view softly out of focus (desktop; pins and HUD stay sharp) */}
+            {quality === "high" && !mobile && (
+                <div
+                    aria-hidden
+                    className="pointer-events-none absolute inset-0 z-[1]"
+                    style={{
+                        backdropFilter: "blur(2.4px)",
+                        WebkitBackdropFilter: "blur(2.4px)",
+                        maskImage:
+                            "linear-gradient(to bottom, #000 0%, rgba(0,0,0,0.55) 16%, transparent 34%, transparent 74%, rgba(0,0,0,0.6) 92%, #000 100%)",
+                        WebkitMaskImage:
+                            "linear-gradient(to bottom, #000 0%, rgba(0,0,0,0.55) 16%, transparent 34%, transparent 74%, rgba(0,0,0,0.6) 92%, #000 100%)",
+                    }}
+                />
+            )}
 
             {/* Vignette for cinematic depth */}
             <div className="pointer-events-none absolute inset-0 z-[5] bg-[radial-gradient(ellipse_at_center,transparent_55%,rgba(8,12,20,0.75)_100%)]" />
@@ -887,8 +1124,7 @@ export default function MapExperience({ markers }: { markers: MapMarker[] }) {
                         href="/"
                         onClick={(e) => {
                             e.preventDefault();
-                            setSelectedId(null);
-                            send({ type: "reset" });
+                            resetView();
                         }}
                         className="group pointer-events-auto relative -my-1 block shrink-0 rounded-2xl border border-[#D6A85C]/70 bg-[#F8F0E3]/95 px-1.5 py-1 shadow-[0_8px_24px_rgba(0,0,0,0.45)] transition-transform duration-300 hover:scale-[1.03] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D6A85C]"
                         aria-label="Rajasthan Places and Festivals — reset map"
@@ -949,6 +1185,19 @@ export default function MapExperience({ markers }: { markers: MapMarker[] }) {
                         </button>
                         <button
                             type="button"
+                            onClick={() => setToursOpen((o) => !o)}
+                            aria-expanded={toursOpen}
+                            aria-label={copy.toursTitle}
+                            title={copy.toursTitle}
+                            className={`flex h-11 min-w-11 items-center justify-center gap-2 rounded-full px-3 text-sm font-semibold transition ${glass} ${
+                                toursOpen || tour ? "text-[#D6A85C] ring-1 ring-[#D6A85C]/60" : "text-[#F5EBDD]/85 hover:text-[#D6A85C]"
+                            }`}
+                        >
+                            <Plane size={17} />
+                            <span className="hidden xl:inline">{copy.tours}</span>
+                        </button>
+                        <button
+                            type="button"
                             onClick={() => {
                                 setListOpen((o) => !o);
                                 setListIds(null);
@@ -993,23 +1242,161 @@ export default function MapExperience({ markers }: { markers: MapMarker[] }) {
                     ))}
                 </nav>
 
-                {/* Compass (desktop) */}
+                {/* Compass (desktop): click to face north */}
                 <div className="mt-3 hidden justify-center md:flex">
                     <button
                         type="button"
                         onClick={() => send({ type: "north" })}
                         title={copy.north}
                         aria-label={`${copy.north} (${Math.round(cam.heading)}°)`}
-                        className={`pointer-events-auto flex flex-col items-center rounded-2xl px-2 pb-1 pt-1.5 ${glass} bg-[#0c121c]/60`}
+                        className={`pointer-events-auto flex flex-col items-center rounded-2xl px-2 pb-1 pt-1.5 ${glass} bg-[#0c121c]/60 ${
+                            panelOpen ? "md:mr-[400px]" : ""
+                        }`}
                     >
                         <CompassTape heading={cam.heading} />
                         <span className="text-[10px] font-semibold tabular-nums text-[#D6A85C]">{String(Math.round(cam.heading) % 360).padStart(3, "0")}°</span>
                     </button>
                 </div>
 
+                {/* Guided tour controls */}
+                <AnimatePresence>
+                    {tour && (
+                        <motion.div
+                            initial={{ opacity: 0, y: -8 }}
+                            animate={{ opacity: 1, y: 0 }}
+                            exit={{ opacity: 0, y: -8 }}
+                            className="mt-2.5 flex justify-center md:mt-3"
+                        >
+                            <div
+                                className={`pointer-events-auto relative w-full max-w-md overflow-hidden rounded-2xl px-3 pb-2.5 pt-2 ${glass} ${panelOpen && !mobile ? "md:mr-[400px]" : ""}`}
+                            >
+                                <div className="flex items-center gap-2">
+                                    <Plane size={15} className="shrink-0 text-[#D6A85C]" />
+                                    <div className="min-w-0 flex-1 leading-tight">
+                                        <div className="truncate text-[13px] font-semibold text-[#F5EBDD]">{hi ? tour.tour.nameHi : tour.tour.name}</div>
+                                        <div className="text-[11px] text-[#9aa7bb]">
+                                            {tour.done ? copy.tourDone : copy.tourStep(tour.step + 1, tour.stops.length)} ·{" "}
+                                            <span className="tabular-nums text-[#F2C46D]">{formatKm(routeKm)}</span>
+                                        </div>
+                                    </div>
+                                    <button
+                                        type="button"
+                                        onClick={() => tourGo(tour.step - 1)}
+                                        disabled={tour.step === 0}
+                                        aria-label={copy.prev}
+                                        title={copy.prev}
+                                        className="flex h-8 w-8 items-center justify-center rounded-full text-[#F5EBDD]/80 transition hover:bg-white/10 disabled:opacity-30"
+                                    >
+                                        <SkipBack size={15} />
+                                    </button>
+                                    <button
+                                        type="button"
+                                        onClick={() => (tour.done ? tourGo(0) : setTour({ ...tour, playing: !tour.playing }))}
+                                        aria-label={tour.playing ? copy.pause : copy.play}
+                                        title={tour.playing ? copy.pause : copy.play}
+                                        className="flex h-9 w-9 items-center justify-center rounded-full bg-gradient-to-r from-[#D6A85C] to-[#e9c37f] text-[#101722] shadow-[0_4px_16px_rgba(214,168,92,0.35)] transition hover:brightness-110"
+                                    >
+                                        {tour.playing ? <Pause size={15} /> : <Play size={15} className="translate-x-px" />}
+                                    </button>
+                                    <button
+                                        type="button"
+                                        onClick={() => tourGo(tour.step + 1)}
+                                        disabled={tour.step >= tour.stops.length - 1}
+                                        aria-label={copy.next}
+                                        title={copy.next}
+                                        className="flex h-8 w-8 items-center justify-center rounded-full text-[#F5EBDD]/80 transition hover:bg-white/10 disabled:opacity-30"
+                                    >
+                                        <SkipForward size={15} />
+                                    </button>
+                                    <button
+                                        type="button"
+                                        onClick={() => {
+                                            setTour(null);
+                                            setSelectedId(null);
+                                        }}
+                                        aria-label={copy.endTour}
+                                        title={copy.endTour}
+                                        className="flex h-8 w-8 items-center justify-center rounded-full text-[#8e9bb0] transition hover:bg-white/10 hover:text-[#F5EBDD]"
+                                    >
+                                        <X size={15} />
+                                    </button>
+                                </div>
+                                {/* Stops, with a timer filling the current one */}
+                                <div className="mt-2 flex gap-1">
+                                    {tour.stops.map((m, i) => (
+                                        <button
+                                            key={m.id}
+                                            type="button"
+                                            onClick={() => tourGo(i)}
+                                            aria-label={hi ? m.nameHi : m.name}
+                                            title={hi ? m.nameHi : m.name}
+                                            className="relative h-1.5 flex-1 overflow-hidden rounded-full bg-white/15"
+                                        >
+                                            {i < tour.step || tour.done ? (
+                                                <span className="absolute inset-0 bg-[#D6A85C]" />
+                                            ) : i === tour.step ? (
+                                                <span
+                                                    key={`${tour.step}-${tour.playing}`}
+                                                    className="rp-tour-fill absolute inset-y-0 left-0 bg-[#F2C46D]"
+                                                    style={{ animationDuration: `${TOUR_STOP_MS}ms`, animationPlayState: tour.playing ? "running" : "paused" }}
+                                                />
+                                            ) : null}
+                                        </button>
+                                    ))}
+                                </div>
+                            </div>
+                        </motion.div>
+                    )}
+                </AnimatePresence>
+
+                {/* The visitor's route so far */}
+                <AnimatePresence>
+                    {!tour && trailMarkers.length >= 2 && (
+                        <motion.div
+                            initial={{ opacity: 0, y: -8 }}
+                            animate={{ opacity: 1, y: 0 }}
+                            exit={{ opacity: 0, y: -8 }}
+                            className="mt-2.5 flex justify-center md:mt-3"
+                        >
+                            <div
+                                className={`pointer-events-auto flex max-w-full items-center gap-2.5 rounded-full py-1.5 pl-3 pr-1.5 text-[12px] ${glass} ${
+                                    panelOpen && !mobile ? "md:mr-[400px]" : ""
+                                }`}
+                            >
+                                <Route size={15} className="shrink-0 text-[#D6A85C]" />
+                                <span className="hidden shrink-0 font-semibold text-[#F5EBDD] sm:inline">{copy.route}</span>
+                                <span className="min-w-0 truncate text-[#cfd6e2]">{trailMarkers.map((m) => (hi ? m.nameHi : m.name)).join(" → ")}</span>
+                                <span className="shrink-0 whitespace-nowrap rounded-full bg-[#D6A85C]/15 px-2 py-0.5 font-semibold tabular-nums text-[#F2C46D]">
+                                    {formatKm(routeKm)} · {copy.stops(trailMarkers.length)}
+                                </span>
+                                <button
+                                    type="button"
+                                    onClick={() => setTrail(selectedId ? [selectedId] : [])}
+                                    aria-label={copy.clearRoute}
+                                    title={copy.clearRoute}
+                                    className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full text-[#8e9bb0] transition hover:bg-white/10 hover:text-[#F5EBDD]"
+                                >
+                                    <X size={14} />
+                                </button>
+                            </div>
+                        </motion.div>
+                    )}
+                </AnimatePresence>
+
                 {/* Mobile filter chips */}
-                {filters.length > 0 && (
+                {
                     <div className="pointer-events-auto -mx-3 mt-2 flex gap-2 overflow-x-auto px-3 pb-1 [scrollbar-width:none] md:hidden">
+                        <button
+                            type="button"
+                            onClick={() => setRoads((r) => !r)}
+                            aria-pressed={roads}
+                            className={`flex shrink-0 items-center gap-1.5 rounded-full border px-3 py-1.5 text-xs backdrop-blur-xl transition ${
+                                roads ? "border-[#F7D58C]/60 bg-[#F7D58C]/10 text-[#F5EBDD]" : "border-white/10 bg-[#101722]/70 text-[#F5EBDD]/60"
+                            }`}
+                        >
+                            <Waypoints size={13} className={roads ? "text-[#F7D58C]" : ""} />
+                            {copy.roads}
+                        </button>
                         {filters.map((f) => (
                             <button
                                 key={f.id}
@@ -1025,17 +1412,17 @@ export default function MapExperience({ markers }: { markers: MapMarker[] }) {
                             </button>
                         ))}
                     </div>
-                )}
+                }
             </header>
 
             {/* ---------------- Layers panel (desktop) ---------------- */}
             <AnimatePresence>
-                {!listOpen && filters.length > 0 && (
+                {!listOpen && (
                     <motion.div
                         initial={{ opacity: 0, x: -16 }}
                         animate={{ opacity: 1, x: 0 }}
                         exit={{ opacity: 0, x: -16 }}
-                        className={`pointer-events-auto absolute left-5 top-[124px] z-20 hidden w-56 rounded-2xl p-2 md:block ${glass}`}
+                        className={`pointer-events-auto absolute left-5 top-[112px] z-20 hidden w-56 rounded-2xl p-2 md:block ${glass}`}
                     >
                         <div className="flex items-center justify-between px-2 pb-1.5 pt-1 text-[10px] font-semibold uppercase tracking-[0.2em] text-[#8e9bb0]">
                             {copy.layers}
@@ -1064,6 +1451,23 @@ export default function MapExperience({ markers }: { markers: MapMarker[] }) {
                                 </button>
                             ))}
                         </div>
+                        <div className="mt-1 border-t border-white/[0.07] pt-1">
+                            <button
+                                type="button"
+                                role="switch"
+                                aria-checked={roads}
+                                onClick={() => setRoads((r) => !r)}
+                                className="flex w-full items-center gap-2.5 rounded-xl px-2.5 py-2 text-left text-[13px] text-[#F5EBDD]/80 transition hover:bg-white/[0.04] hover:text-[#F5EBDD] focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-[#D6A85C]/70"
+                            >
+                                <Waypoints size={14} className="shrink-0 text-[#F7D58C]" />
+                                <span className="flex-1">{copy.roads}</span>
+                                <span className={`relative h-4 w-7 rounded-full transition-colors ${roads ? "bg-[#D6A85C]" : "bg-white/15"}`}>
+                                    <span
+                                        className={`absolute top-0.5 h-3 w-3 rounded-full bg-[#F5EBDD] shadow transition-all ${roads ? "left-3.5" : "left-0.5"}`}
+                                    />
+                                </span>
+                            </button>
+                        </div>
                     </motion.div>
                 )}
             </AnimatePresence>
@@ -1081,23 +1485,7 @@ export default function MapExperience({ markers }: { markers: MapMarker[] }) {
                 <RailButton label={copy.zoomIn} onClick={() => send({ type: "zoom", factor: 0.6 })}>
                     <Plus size={18} />
                 </RailButton>
-                <div className="hidden flex-col items-center gap-1.5 border-y border-white/[0.07] py-2 md:flex">
-                    {([1, 2, 3, 4] as ZoomLevel[]).map((l) => (
-                        <button
-                            key={l}
-                            type="button"
-                            onClick={() => send({ type: "level", level: l })}
-                            title={copy.levels[l]}
-                            aria-label={copy.levels[l]}
-                            aria-current={cam.level === l}
-                            className="group flex h-4 w-10 items-center justify-center"
-                        >
-                            <span
-                                className={`h-1.5 rounded-full transition-all ${cam.level === l ? "w-5 bg-[#D6A85C]" : "w-1.5 bg-white/30 group-hover:bg-white/60"}`}
-                            />
-                        </button>
-                    ))}
-                </div>
+                <div className="border-t border-white/[0.07]" />
                 <RailButton label={copy.zoomOut} onClick={() => send({ type: "zoom", factor: 1.6 })}>
                     <Minus size={18} />
                 </RailButton>
@@ -1108,12 +1496,21 @@ export default function MapExperience({ markers }: { markers: MapMarker[] }) {
                 </div>
                 <div className="border-t border-white/[0.07]">
                     <RailButton
-                        label={copy.reset}
-                        onClick={() => {
-                            setSelectedId(null);
-                            send({ type: "reset" });
-                        }}
+                        label={copy.sky[skyMode]}
+                        onClick={() => setSkyMode((m) => (m === "auto" ? "day" : m === "day" ? "golden" : m === "golden" ? "night" : "auto"))}
                     >
+                        <span className="relative">
+                            {skyPhase === "night" ? <Moon size={17} /> : skyPhase === "golden" ? <Sunset size={17} /> : <Sun size={17} />}
+                            {skyMode === "auto" && (
+                                <span className="absolute -bottom-1.5 -right-2 rounded-sm bg-[#D6A85C] px-[2px] text-[7px] font-bold leading-[9px] text-[#101722]">
+                                    A
+                                </span>
+                            )}
+                        </span>
+                    </RailButton>
+                </div>
+                <div className="border-t border-white/[0.07]">
+                    <RailButton label={copy.reset} onClick={resetView}>
                         <RotateCcw size={17} />
                     </RailButton>
                 </div>
@@ -1123,13 +1520,6 @@ export default function MapExperience({ markers }: { markers: MapMarker[] }) {
             <div
                 className={`pointer-events-none absolute bottom-5 left-5 z-20 hidden flex-col gap-1.5 transition-opacity xl:flex ${listOpen ? "opacity-0" : "opacity-100"}`}
             >
-                <div className={`flex w-fit items-center gap-2 rounded-full px-3 py-1.5 text-[11px] tabular-nums text-[#F5EBDD]/80 ${glass}`}>
-                    <span className="font-semibold uppercase tracking-wider text-[#D6A85C]">{levelName}</span>
-                    <span className="h-3 w-px bg-white/15" />
-                    <span>
-                        {cam.lat.toFixed(2)}°N · {cam.lng.toFixed(2)}°E
-                    </span>
-                </div>
                 <p className="pl-1 text-[10px] text-[#F5EBDD]/40">{copy.credit}</p>
             </div>
 
@@ -1160,34 +1550,22 @@ export default function MapExperience({ markers }: { markers: MapMarker[] }) {
                             </a>
                         </div>
                         <div className="flex snap-x gap-1.5 overflow-x-auto pb-0.5 [scrollbar-width:none]">
-                            {featured.map((m) => {
+                            {featured.map((m, i) => {
                                 const gs = GROUP_STYLE[m.group];
                                 const GIcon = gs.icon;
-                                const src = thumb(m.image, 96);
                                 return (
                                     <button
                                         key={m.id}
                                         type="button"
                                         onClick={() => pickMarker(m)}
-                                        className="group flex w-[138px] shrink-0 snap-start items-center gap-2 rounded-xl p-1 text-left transition hover:bg-white/[0.06] focus-visible:bg-white/[0.08] focus-visible:outline-none md:w-[180px]"
+                                        style={stagger(i, 45, reveal?.base ?? 0)}
+                                        className="rp-rise group flex w-[138px] shrink-0 snap-start items-center gap-2 rounded-xl p-1 text-left transition hover:bg-white/[0.06] focus-visible:bg-white/[0.08] focus-visible:outline-none md:w-[180px]"
                                     >
                                         <span
-                                            className="relative h-10 w-10 shrink-0 overflow-hidden rounded-lg md:h-11 md:w-11"
-                                            style={{ boxShadow: `0 0 0 1.5px ${gs.color}` }}
+                                            className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl text-[#101722] transition-transform duration-300 group-hover:scale-105 md:h-11 md:w-11"
+                                            style={{ background: `linear-gradient(150deg, ${gs.color}, ${gs.color}b0)` }}
                                         >
-                                            {src ? (
-                                                // eslint-disable-next-line @next/next/no-img-element
-                                                <img
-                                                    src={src}
-                                                    alt=""
-                                                    loading="lazy"
-                                                    className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-110"
-                                                />
-                                            ) : (
-                                                <span className="flex h-full w-full items-center justify-center bg-[#0d131d]" style={{ color: gs.color }}>
-                                                    <GIcon size={16} />
-                                                </span>
-                                            )}
+                                            <GIcon size={18} strokeWidth={2.1} />
                                         </span>
                                         <span className="min-w-0">
                                             <span className="block truncate text-[12px] font-semibold text-[#F5EBDD] md:text-[13px]">
@@ -1203,12 +1581,65 @@ export default function MapExperience({ markers }: { markers: MapMarker[] }) {
                 )}
             </div>
 
+            {/* ---------------- Tours menu ---------------- */}
+            <AnimatePresence>
+                {toursOpen && (
+                    <motion.div
+                        initial={{ opacity: 0, y: -8, scale: 0.98 }}
+                        animate={{ opacity: 1, y: 0, scale: 1 }}
+                        exit={{ opacity: 0, y: -8, scale: 0.98 }}
+                        transition={{ type: "spring", stiffness: 380, damping: 32 }}
+                        className={`pointer-events-auto absolute z-[46] overflow-hidden rounded-3xl p-2 ${glass} bg-[#101722]/92 ${
+                            mobile ? "inset-x-3 top-[64px]" : "right-5 top-[76px] w-[380px]"
+                        }`}
+                    >
+                        <div className="flex items-start justify-between px-3 pb-2 pt-2">
+                            <div>
+                                <h2 className="font-playfair text-lg text-[#F5EBDD]">{copy.toursTitle}</h2>
+                                <p className="text-[11px] text-[#8e9bb0]">{copy.toursSub}</p>
+                            </div>
+                            <button
+                                type="button"
+                                onClick={() => setToursOpen(false)}
+                                aria-label={copy.close}
+                                className="flex h-8 w-8 items-center justify-center rounded-full text-[#8e9bb0] hover:bg-white/10 hover:text-[#F5EBDD]"
+                            >
+                                <X size={15} />
+                            </button>
+                        </div>
+                        <div className="flex flex-col gap-1">
+                            {tours.map((t, i) => (
+                                <button
+                                    key={t.tour.id}
+                                    type="button"
+                                    onClick={() => startTour(t)}
+                                    style={stagger(i, 50, 40)}
+                                    className="rp-rise group flex items-center gap-3 rounded-2xl px-3 py-2.5 text-left transition hover:bg-white/[0.06] focus-visible:bg-white/[0.08] focus-visible:outline-none"
+                                >
+                                    <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-[#D6A85C] to-[#b9863f] text-[#101722] shadow-[0_6px_18px_rgba(214,168,92,0.3)] transition-transform group-hover:scale-105">
+                                        <Play size={16} className="translate-x-px" />
+                                    </span>
+                                    <span className="min-w-0 flex-1">
+                                        <span className="block truncate text-sm font-semibold text-[#F5EBDD]">{hi ? t.tour.nameHi : t.tour.name}</span>
+                                        <span className="block truncate text-[11px] text-[#9aa7bb]">{hi ? t.tour.blurbHi : t.tour.blurb}</span>
+                                        <span className="mt-0.5 block text-[11px] font-semibold tabular-nums text-[#F2C46D]">
+                                            {copy.tourMeta(t.stops.length, formatKm(t.km))}
+                                        </span>
+                                    </span>
+                                </button>
+                            ))}
+                        </div>
+                    </motion.div>
+                )}
+            </AnimatePresence>
+
             {/* ---------------- Panels ---------------- */}
             <AnimatePresence>
                 {selected && (
                     <PreviewPanel
                         marker={selected}
                         nearby={nearby}
+                        leg={leg}
                         copy={copy}
                         language={language}
                         mobile={mobile}
@@ -1266,7 +1697,7 @@ export default function MapExperience({ markers }: { markers: MapMarker[] }) {
                 {webgl !== false && !ready && (
                     <motion.div
                         initial={{ opacity: 1 }}
-                        exit={{ opacity: 0, transition: { duration: 0.8 } }}
+                        exit={{ opacity: 0, transition: { duration: 0.6 } }}
                         className="absolute inset-0 z-[60] flex flex-col items-center justify-center gap-5 bg-[#080C14]"
                     >
                         <Image

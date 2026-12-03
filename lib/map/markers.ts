@@ -10,15 +10,12 @@ import type { MapMarker, MarkerGroup } from "./types";
 
 const DESC_LIMIT = 170;
 
-/** Random stock-photo services used as stand-ins in the datasets: never show them on the map. */
-const PLACEHOLDER_IMAGE = /^https?:\/\/(picsum\.photos|placehold|via\.placeholder|dummyimage|loremflickr|source\.unsplash\.com)/i;
+/** Stock-photo stand-ins and maps/logos are not photos of the place: leave the preview without one. */
+const NOT_A_PHOTO = /^https?:\/\/(picsum\.photos|placehold|via\.placeholder|dummyimage|loremflickr|source\.unsplash\.com)|schematic|_map_|map_of|locator|logo|emblem|diagram/i;
 
-/** Maps, logos and diagrams are not photos of a place. */
-const NOT_A_PHOTO = /(schematic|_map_|map_of|locator|logo|emblem|diagram)/i;
-
-/** A real photo, or undefined (the pin then shows its category icon). */
-function realImage(url: string | undefined): string | undefined {
-    return url && !PLACEHOLDER_IMAGE.test(url) && !NOT_A_PHOTO.test(url) ? url : undefined;
+/** A photo for the preview drawer (only loaded when the place is opened), or undefined. */
+function photo(url: string | undefined): string | undefined {
+    return url && !NOT_A_PHOTO.test(url) ? url : undefined;
 }
 
 function clip(text: string | undefined): string {
@@ -123,7 +120,7 @@ function placeMarkers(): MapMarker[] {
             categoryHi: hi?.category || p.category,
             description: clip(p.description),
             descriptionHi: clip(hi?.description || p.description),
-            image: (p.images || []).map(realImage).find(Boolean),
+            image: (p.images || []).map(photo).find(Boolean),
             rating: p.rating,
             bestTime: p.bestTimeToVisit?.months,
             bestTimeHi: hi?.bestTimeToVisit?.months || p.bestTimeToVisit?.months,
@@ -159,7 +156,7 @@ function festivalMarkers(): MapMarker[] {
             categoryHi: hi?.month || f.month,
             description: clip(f.description),
             descriptionHi: clip(hi?.description || f.description),
-            image: realImage(f.image),
+            image: photo(f.image),
             rating: f.rating,
             bestTime: [f.month, f.duration].filter(Boolean).join(" · "),
             bestTimeHi: [hi?.month || f.month, hi?.duration || f.duration].filter(Boolean).join(" · "),
@@ -183,7 +180,6 @@ function shoppingMarkers(): MapMarker[] {
         const markets = d.shoppingPlaces;
         const top = markets.slice(0, 3).map((m) => m.name).join(", ");
         const topHi = (hi?.shoppingPlaces || markets).slice(0, 3).map((m) => m.name).join(", ");
-        const image = markets.find((m) => "image" in m && m.image) as { image?: string } | undefined;
         const marker: MapMarker = {
             id: `shopping-${d.id}`,
             mode: "shopping",
@@ -197,7 +193,7 @@ function shoppingMarkers(): MapMarker[] {
             categoryHi: `${markets.length} बाज़ार`,
             description: clip(`${d.description}. Top picks: ${top}.`),
             descriptionHi: clip(`${hi?.description || d.description}। प्रमुख: ${topHi}।`),
-            image: realImage(image?.image),
+            image: photo((markets.find((m) => "image" in m && m.image) as { image?: string } | undefined)?.image),
             lat: c[0],
             lng: c[1],
             priority: markets.length + (/rural/i.test(d.district) ? 0 : 20),
@@ -206,19 +202,7 @@ function shoppingMarkers(): MapMarker[] {
     });
 }
 
-/**
- * A photo reused by 8+ records of one layer is a generic fallback (e.g. one Pushkar photo on 17 festivals),
- * not a photo of that place
- * (shared venue photos — e.g. three festivals at Mehrangarh — stay).
- * Those pins show their category icon instead (never a misleading picture).
- */
-function dropStockPhotos(markers: MapMarker[]): MapMarker[] {
-    const key = (m: MapMarker) => `${m.mode}|${m.image}`;
-    const uses = new Map<string, number>();
-    for (const m of markers) if (m.image && m.mode !== "shopping") uses.set(key(m), (uses.get(key(m)) ?? 0) + 1);
-    return markers.map((m) => (m.image && m.mode !== "shopping" && (uses.get(key(m)) ?? 0) >= 8 ? { ...m, image: undefined } : m));
-}
-
+/** Pins are icons only (no photos on the map, so it loads fast); `image` is shown only in the preview drawer. */
 export function getMapMarkers(): MapMarker[] {
-    return dropStockPhotos([...placeMarkers(), ...festivalMarkers(), ...shoppingMarkers()]);
+    return [...placeMarkers(), ...festivalMarkers(), ...shoppingMarkers()];
 }

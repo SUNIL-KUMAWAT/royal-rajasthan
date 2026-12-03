@@ -7,6 +7,9 @@ const nextConfig: NextConfig = {
 
   // ============ IMAGE OPTIMIZATION ============
   images: {
+    // Wikimedia photos load straight from Wikimedia's thumbnail CDN (their servers rate-limit the
+    // optimiser with 429s); everything else still goes through the optimiser. See lib/image-loader.ts.
+    loaderFile: "./lib/image-loader.ts",
     // Optimized: Next resizes + converts remote photos to AVIF/WebP per device (needs `sharp`, bundled with Next).
     remotePatterns: [
       {

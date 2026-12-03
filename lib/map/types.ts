@@ -20,6 +20,7 @@ export interface MapMarker {
     categoryHi: string;
     description: string;
     descriptionHi: string;
+    /** Photo for the preview drawer only (loaded when the place is opened, never on the map). */
     image?: string;
     rating?: number;
     /** Best time to visit (places) or next date / duration (festivals). */
