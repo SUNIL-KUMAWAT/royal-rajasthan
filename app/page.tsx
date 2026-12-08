@@ -7,6 +7,8 @@ import { FESTIVALS } from "@/constants/festivals";
 import { FESTIVALS_HINDI } from "@/constants/festivals-hindi";
 import { toPlaceCards } from "@/lib/places";
 import type { MiniFestival } from "@/components/home/MiniFestivals";
+import { newYearSeason } from "@/constants/newYear";
+import { newYearCityImages } from "@/lib/newYear";
 
 function toSlug(name: string): string {
   return name
@@ -59,13 +61,18 @@ export const metadata: Metadata = {
   }
 };
 
+// Rebuild the home page daily so the seasonal New Year section appears and disappears on its own.
+export const revalidate = 86400;
+
 export default function HomePage() {
+  const year = newYearSeason(new Date());
   return (
     <HomeClient
       places={toPlaceCards(PLACES)}
       placesHi={toPlaceCards(PLACES_HINDI)}
       festivals={toMiniFestivals(FESTIVALS)}
       festivalsHi={toMiniFestivals(FESTIVALS_HINDI)}
+      newYear={year ? { year, images: newYearCityImages() } : null}
     />
   );
 }

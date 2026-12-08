@@ -135,11 +135,14 @@ const nextConfig: NextConfig = {
         destination: "/shopping/hathi-pol-bazaar",
         permanent: true,
       },
-      // Same clean-up redirects for the Hindi (/hi) versions
-      { source: "/hi/festivals/mewar", destination: "/hi/festivals/mewar-festival", permanent: true },
-      { source: "/hi/festivals/teej", destination: "/hi/festivals/teej-festival", permanent: true },
-      { source: "/hi/shopping/sardar-market", destination: "/hi/shopping/sardar-market-clock-tower", permanent: true },
-      { source: "/hi/shopping/hathi-pol", destination: "/hi/shopping/hathi-pol-bazaar", permanent: true },
+      // Separate Hindi URLs are switched off (HINDI_PAGES_ENABLED in lib/i18n.ts): send every /hi URL
+      // to its English page. Renamed slugs go straight to the final URL (no redirect chain).
+      { source: "/hi/festivals/mewar", destination: "/festivals/mewar-festival", permanent: true },
+      { source: "/hi/festivals/teej", destination: "/festivals/teej-festival", permanent: true },
+      { source: "/hi/shopping/sardar-market", destination: "/shopping/sardar-market-clock-tower", permanent: true },
+      { source: "/hi/shopping/hathi-pol", destination: "/shopping/hathi-pol-bazaar", permanent: true },
+      { source: "/hi", destination: "/", permanent: true },
+      { source: "/hi/:path*", destination: "/:path*", permanent: true },
       // Legacy redirects
       {
         source: "/hotels",

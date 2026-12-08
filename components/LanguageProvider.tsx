@@ -1,8 +1,8 @@
 "use client";
 
-import React, { createContext, useCallback, useContext, useEffect, useMemo } from "react";
+import React, { createContext, useCallback, useContext, useEffect, useMemo, useState } from "react";
 import { usePathname, useRouter } from "next/navigation";
-import { hasHindiVersion, languageFromPath, localizePath, type Language } from "@/lib/i18n";
+import { HINDI_PAGES_ENABLED, hasHindiVersion, languageFromPath, localizePath, type Language } from "@/lib/i18n";
 
 export type { Language };
 
@@ -25,18 +25,26 @@ function persist(lang: Language) {
 }
 
 /**
- * The language comes from the URL ("/hi/..." = Hindi), so Hindi pages are
- * server-rendered in Hindi and indexable. Switching language navigates to the
- * counterpart URL.
+ * Two modes (HINDI_PAGES_ENABLED in lib/i18n.ts):
+ * - On: the language comes from the URL ("/hi/..." = Hindi), so Hindi pages are
+ *   server-rendered in Hindi and indexable. Switching language navigates to the counterpart URL.
+ * - Off: one URL per page. The server always renders English (what search engines see);
+ *   the toggle switches to Hindi in place and the choice is remembered in localStorage.
  */
 export function LanguageProvider({ children }: { children: React.ReactNode }) {
   const pathname = usePathname() || "/";
   const router = useRouter();
-  const language = languageFromPath(pathname);
+  // In-place mode: start in English so the first client render matches the server HTML
+  const [inPlaceLanguage, setInPlaceLanguage] = useState<Language>("en");
+  const language = HINDI_PAGES_ENABLED ? languageFromPath(pathname) : inPlaceLanguage;
 
-  // Returning visitors who picked Hindi earlier land on the Hindi version
+  // Returning visitors who picked Hindi earlier get Hindi again
   useEffect(() => {
     try {
+      if (!HINDI_PAGES_ENABLED) {
+        if (localStorage.getItem(STORAGE_KEY) === "hi") setInPlaceLanguage("hi");
+        return;
+      }
       if (
         localStorage.getItem(STORAGE_KEY) === "hi" &&
         languageFromPath(window.location.pathname) === "en" &&
@@ -59,6 +67,10 @@ export function LanguageProvider({ children }: { children: React.ReactNode }) {
   const setLanguage = useCallback(
     (lang: Language) => {
       persist(lang);
+      if (!HINDI_PAGES_ENABLED) {
+        setInPlaceLanguage(lang);
+        return;
+      }
       const current = window.location.pathname + window.location.search + window.location.hash;
       const target = localizePath(current, lang);
       if (target !== current) router.push(target);

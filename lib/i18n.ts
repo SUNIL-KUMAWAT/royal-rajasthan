@@ -16,6 +16,7 @@ const HINDI_SECTIONS = [
     "/destinations",
     "/festivals",
     "/gallery",
+    "/new-year-in-rajasthan",
     "/places",
     "/plan-trip",
     "/shopping",
@@ -31,7 +32,16 @@ export function stripLanguage(pathname: string): string {
     return pathname.slice(HINDI_PREFIX.length) || "/";
 }
 
+/**
+ * Separate Hindi URLs (/hi/...). Off: no /hi pages, hreflang or sitemap entries, /hi URLs
+ * redirect to English (see next.config.ts), and the EN/HI toggle switches language in place
+ * on the same URL (see LanguageProvider). Search engines see the English pages.
+ * To turn /hi pages back on, restore app/hi from git, set this to true and drop the /hi redirects.
+ */
+export const HINDI_PAGES_ENABLED = false;
+
 export function hasHindiVersion(pathname: string): boolean {
+    if (!HINDI_PAGES_ENABLED) return false;
     const path = stripLanguage(pathname);
     return path === "/" || HINDI_SECTIONS.some((s) => path === s || path.startsWith(`${s}/`));
 }

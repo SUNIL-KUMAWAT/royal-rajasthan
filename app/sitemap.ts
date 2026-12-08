@@ -57,6 +57,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
             priority: 0.85,
         },
         {
+            // Evergreen seasonal guide: same URL every year
+            url: `${baseUrl}/new-year-in-rajasthan`,
+            lastModified: new Date(),
+            changeFrequency: "weekly",
+            priority: 0.9,
+        },
+        {
             url: `${baseUrl}/festivals`,
             lastModified: new Date(),
             changeFrequency: "weekly",

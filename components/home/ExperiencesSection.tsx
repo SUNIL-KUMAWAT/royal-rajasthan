@@ -57,7 +57,7 @@ const BENTO_EXPERIENCES = [
         description: "Vibrant folk dances & holy traditions",
         href: "/culture",
         count: "Vibrant Traditions",
-        image: "https://rajasthanplaces.in/Camel_Pushkar.webp",
+        image: "/Camel_Pushkar.webp",
         className: "col-span-2 md:col-span-2 min-h-[220px]"
     }
 ];

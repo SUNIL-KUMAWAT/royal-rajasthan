@@ -5,6 +5,7 @@ import dynamic from "next/dynamic";
 import { useLanguage } from "@/components/LanguageProvider";
 import type { PlaceCard } from "@/lib/places";
 import type { MiniFestival } from "@/components/home/MiniFestivals";
+import { NewYearSection } from "@/components/home/NewYearSection";
 
 const FeaturedPlaces = dynamic(() => import("@/components/home/FeaturedPlaces").then((m) => m.FeaturedPlaces), {
   loading: () => <div className="h-96 w-full animate-pulse bg-gray-100 dark:bg-gray-800 rounded-3xl" />,
@@ -35,14 +36,17 @@ type HomeClientProps = {
   placesHi: PlaceCard[];
   festivals: MiniFestival[];
   festivalsHi: MiniFestival[];
+  /** Set only during the New Year season (see app/page.tsx). */
+  newYear?: { year: number; images: Record<string, string> } | null;
 };
 
-export default function HomeClient({ places, placesHi, festivals, festivalsHi }: HomeClientProps) {
+export default function HomeClient({ places, placesHi, festivals, festivalsHi, newYear }: HomeClientProps) {
   const { language } = useLanguage();
 
   return (
     <>
       <HeroSection />
+      {newYear && <NewYearSection {...newYear} />}
       <FeaturedPlaces places={places} placesHi={placesHi} />
       <MiniFestivals festivals={festivals} festivalsHi={festivalsHi} />
       <MiniShopping />
