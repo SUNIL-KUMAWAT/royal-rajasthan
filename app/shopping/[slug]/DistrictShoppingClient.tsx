@@ -11,7 +11,7 @@ import {
     ArrowLeft,
     ChevronDown,
 } from "lucide-react";
-import Image from "next/image";
+import { SafeImage as Image } from "@/components/shared/SafeImage";
 import Link from "@/components/LocalizedLink";
 import { useLanguage } from "@/components/LanguageProvider";
 import { getDistrictFaqs, slugify } from "@/lib/shopping-utils";

@@ -4,7 +4,7 @@
 import { useState, useMemo } from "react";
 import Link from "@/components/LocalizedLink";
 
-import Image from "next/image";
+import { SafeImage as Image } from "@/components/shared/SafeImage";
 import { motion, AnimatePresence } from "framer-motion";
 
 // Helper: Convert festival name to URL slug
@@ -55,6 +55,7 @@ function FestivalHero({ festival, onNext, onPrev }: { festival: Festival, onNext
           src={festival.image}
           alt={festival.name}
           fill
+          sizes="(min-width: 1280px) 1280px, 100vw"
           className="absolute inset-0 w-full h-full object-cover"
         />
         <div className="absolute inset-0 bg-gradient-to-r from-black/90 via-black/50 to-transparent" />
@@ -461,6 +462,7 @@ export function FestivalsSection({ festivals, festivalsHi }: { festivals: Festiv
                           src={f.image}
                           alt={f.name}
                           fill
+                          sizes="(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw"
                           className="absolute inset-0 w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110"
                           loading="lazy"
                         />

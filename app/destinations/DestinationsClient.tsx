@@ -4,7 +4,7 @@ import { useState } from "react";
 import { motion } from "framer-motion";
 import { Search, Star, MapPin, Clock, ArrowRight, Heart } from "lucide-react";
 import Link from "@/components/LocalizedLink";
-import Image from "next/image";
+import { SafeImage as Image } from "@/components/shared/SafeImage";
 import { useLanguage } from "@/components/LanguageProvider";
 import { ExploreMoreSection } from "@/components/shared/ExploreMoreSection";
 
@@ -145,6 +145,7 @@ export default function DestinationsClient({ destinations }: { destinations: Des
                                         src={dest.image}
                                         alt={dest.name}
                                         fill
+                                        sizes="(min-width: 1280px) 25vw, (min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
                                         className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
                                     />
                                     <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent" />

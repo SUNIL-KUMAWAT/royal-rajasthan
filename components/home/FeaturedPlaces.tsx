@@ -1,12 +1,12 @@
 "use client";
 import { useMemo, useState } from "react";
-import Image from "next/image";
+import { SafeImage as Image } from "@/components/shared/SafeImage";
 import { motion, AnimatePresence } from "framer-motion";
 import Link from "@/components/LocalizedLink";
 import { MapPin, Star, Clock, ArrowRight, Heart, Ticket, Calendar, Sparkles, Search, X } from "lucide-react";
 import { CATEGORIES, CATEGORIES_HINDI } from "@/constants/ui";
 import { useLanguage } from "@/components/LanguageProvider";
-import type { PlaceCard } from "@/lib/places";
+import type { HomePlaceCard } from "@/lib/places";
 import { isOpenAt } from "@/lib/openStatus";
 import { useFavorites, useNow } from "@/lib/useClientHooks";
 import { TiltCard } from "./TiltCard";
@@ -57,7 +57,7 @@ const T = {
     },
 };
 
-export function FeaturedPlaces({ places, placesHi }: { places: PlaceCard[]; placesHi: PlaceCard[] }) {
+export function FeaturedPlaces({ places, placesHi }: { places: HomePlaceCard[]; placesHi: HomePlaceCard[] }) {
     const { language } = useLanguage();
     const isHi = language === "hi";
     const t = isHi ? T.hi : T.en;
@@ -302,22 +302,22 @@ export function FeaturedPlaces({ places, placesHi }: { places: PlaceCard[]; plac
 
                                         {/* Quick Info */}
                                         <div className="grid grid-cols-2 gap-3 mb-5 p-4 bg-white/50 dark:bg-gray-800/50 backdrop-blur-sm rounded-2xl border border-gray-200/80 dark:border-gray-600/60 shadow-[inset_0_1px_3px_rgba(0,0,0,0.05)] hover:shadow-md transition-all duration-300">
-                                            <div className="flex items-center gap-2 text-gray-700 dark:text-gray-300 text-xs font-medium">
-                                                <div className="p-1.5 bg-white dark:bg-gray-700 rounded-lg shadow-sm">
+                                            <div className="flex items-start gap-2 text-gray-700 dark:text-gray-300 text-xs font-medium leading-snug">
+                                                <div className="p-1.5 shrink-0 bg-white dark:bg-gray-700 rounded-lg shadow-sm">
                                                     <Clock size={12} className="text-blue-500" />
                                                 </div>
                                                 <span>
                                                     {place.timing.open} - {place.timing.close}
                                                 </span>
                                             </div>
-                                            <div className="flex items-center gap-2 text-gray-700 dark:text-gray-300 text-xs font-medium">
-                                                <div className="p-1.5 bg-white dark:bg-gray-700 rounded-lg shadow-sm">
+                                            <div className="flex items-start gap-2 text-gray-700 dark:text-gray-300 text-xs font-medium leading-snug">
+                                                <div className="p-1.5 shrink-0 bg-white dark:bg-gray-700 rounded-lg shadow-sm">
                                                     <Calendar size={12} className="text-green-500" />
                                                 </div>
                                                 <span>{place.bestTimeToVisit.months}</span>
                                             </div>
-                                            <div className="flex items-center gap-2 text-gray-700 dark:text-gray-300 text-xs font-medium">
-                                                <div className="p-1.5 bg-white dark:bg-gray-700 rounded-lg shadow-sm">
+                                            <div className="flex items-start gap-2 text-gray-700 dark:text-gray-300 text-xs font-medium leading-snug">
+                                                <div className="p-1.5 shrink-0 bg-white dark:bg-gray-700 rounded-lg shadow-sm">
                                                     <Ticket size={12} className="text-gold-500" />
                                                 </div>
                                                 <span>
@@ -326,8 +326,8 @@ export function FeaturedPlaces({ places, placesHi }: { places: PlaceCard[]; plac
                                                         : `₹${place.ticket.indian}`}
                                                 </span>
                                             </div>
-                                            <div className="flex items-center gap-2 text-gray-700 dark:text-gray-300 text-xs font-medium">
-                                                <div className="p-1.5 bg-white dark:bg-gray-700 rounded-lg shadow-sm">
+                                            <div className="flex items-start gap-2 text-gray-700 dark:text-gray-300 text-xs font-medium leading-snug">
+                                                <div className="p-1.5 shrink-0 bg-white dark:bg-gray-700 rounded-lg shadow-sm">
                                                     <Sparkles size={12} className="text-purple-500" />
                                                 </div>
                                                 <span>{place.visitDuration.recommended}</span>
@@ -347,15 +347,25 @@ export function FeaturedPlaces({ places, placesHi }: { places: PlaceCard[]; plac
                                         </div>
 
                                         {/* Status */}
-                                        <div className="flex items-center gap-2 mb-5">
-                                            <div
-                                                className={`w-2 h-2 rounded-full ${open ? "bg-green-500" : "bg-red-500"
-                                                    } animate-pulse shadow-[0_0_8px_currentColor]`}
+                                        <div className="flex items-start gap-2 mb-5">
+                                            <span
+                                                aria-hidden="true"
+                                                className={`mt-1 h-2 w-2 shrink-0 rounded-full animate-pulse ${open
+                                                    ? "bg-green-500 shadow-[0_0_8px_rgba(34,197,94,0.7)]"
+                                                    : "bg-red-500 shadow-[0_0_8px_rgba(239,68,68,0.7)]"
+                                                    }`}
                                             />
-                                            <span className="text-xs font-medium text-gray-600 dark:text-gray-400">
-                                                {open ? t.openNow : t.closed} <span className="mx-1 text-gray-300 dark:text-gray-600">•</span>{" "}
-                                                {place.timing.closedOn}
-                                            </span>
+                                            <p className="text-xs leading-snug text-gray-500 dark:text-gray-400">
+                                                <span className={`font-semibold ${open ? "text-green-700 dark:text-green-400" : "text-red-600 dark:text-red-400"}`}>
+                                                    {open ? t.openNow : t.closed}
+                                                </span>
+                                                {place.timing.closedOn && (
+                                                    <>
+                                                        <span className="mx-1.5 text-gray-300 dark:text-gray-600">•</span>
+                                                        {place.timing.closedOn}
+                                                    </>
+                                                )}
+                                            </p>
                                         </div>
 
                                         <Link

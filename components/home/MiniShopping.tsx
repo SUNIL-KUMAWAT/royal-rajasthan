@@ -2,7 +2,7 @@
 
 import { motion } from "framer-motion";
 import Link from "@/components/LocalizedLink";
-import Image from "next/image";
+import { SafeImage as Image } from "@/components/shared/SafeImage";
 import { ArrowRight, ShoppingBag } from "lucide-react";
 import { useLanguage } from "@/components/LanguageProvider";
 
@@ -64,6 +64,7 @@ export function MiniShopping() {
                   src={item.image}
                   alt={item.title[language as 'hi' | 'en']}
                   fill
+                  sizes="(min-width: 768px) 33vw, 100vw"
                   className="object-cover transition-transform duration-700 group-hover:scale-110"
                 />
               </div>

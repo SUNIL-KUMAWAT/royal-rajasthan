@@ -1,5 +1,5 @@
 "use client";
-import Image from "next/image";
+import { SafeImage as Image } from "@/components/shared/SafeImage";
 import { Grid } from "lucide-react";
 import type { Place } from "@/types";
 import type { DetailText } from "./text";

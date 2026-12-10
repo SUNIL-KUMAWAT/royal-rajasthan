@@ -17,7 +17,7 @@ import { SHOPPING_FAQS_ENGLISH, SHOPPING_FAQS_HINDI } from "@/constants/faqs";
 import { useLanguage } from "@/components/LanguageProvider";
 import { localizePath } from "@/lib/i18n";
 import Link from "@/components/LocalizedLink";
-import Image from "next/image";
+import { SafeImage as Image } from "@/components/shared/SafeImage";
 import { useRouter } from "next/navigation";
 import type { ShoppingCard } from "@/lib/shopping";
 
@@ -135,6 +135,7 @@ export default function ShoppingClient({ places: placesEn, placesHi }: Props) {
                         src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/East_facade_Hawa_Mahal_Jaipur_from_ground_level_%28July_2022%29_-_img_01.jpg/1280px-East_facade_Hawa_Mahal_Jaipur_from_ground_level_%28July_2022%29_-_img_01.jpg"
                         alt="Rajasthan Bazaars"
                         fill
+                        sizes="100vw"
                         className="w-full h-full object-cover opacity-45 scale-105"
                     />
                     <div className="absolute inset-0 bg-gradient-to-b from-slate-950/80 via-slate-900/75 to-slate-950/95" />
@@ -321,6 +322,7 @@ export default function ShoppingClient({ places: placesEn, placesHi }: Props) {
                                                 <Image
                                                     src={place.image} alt={place.name}
                                                     fill
+                                                    sizes="(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw"
                                                     className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 ease-out"
                                                 />
                                                 <div className="absolute inset-0 bg-gradient-to-t from-black/65 via-black/15 to-transparent" />

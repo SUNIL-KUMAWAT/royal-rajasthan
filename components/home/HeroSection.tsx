@@ -103,14 +103,19 @@ const SLIDE_INTERVAL = 6000;
 export function HeroSection() {
     const { language } = useLanguage();
     const currentSlides = language === 'hi' ? ORBIT_SLIDES_HINDI : ORBIT_SLIDES;
+    const [slideChanged, setSlideChanged] = useState(false);
 
     const [current, setCurrent] = useState(0);
     const slide = currentSlides[current];
+    // The first slide renders fully visible from the server HTML (fast LCP, no "hidden until JS");
+    // enter animations only run once the slides start changing.
+    const hasRotated = current !== 0 || slideChanged;
     const [touchStart, setTouchStart] = useState(0);
     const [touchEnd, setTouchEnd] = useState(0);
 
     useEffect(() => {
         const timer = setInterval(() => {
+            setSlideChanged(true);
             setCurrent((prev) => (prev + 1) % currentSlides.length);
         }, SLIDE_INTERVAL);
         return () => clearInterval(timer);
@@ -130,6 +135,7 @@ export function HeroSection() {
         const isLeftSwipe = distance > 50;
         const isRightSwipe = distance < -50;
 
+        if (isLeftSwipe || isRightSwipe) setSlideChanged(true);
         if (isLeftSwipe) setCurrent((prev) => (prev + 1) % currentSlides.length);
         if (isRightSwipe) setCurrent((prev) => (prev - 1 + currentSlides.length) % currentSlides.length);
 
@@ -146,7 +152,7 @@ export function HeroSection() {
         >
 
             {/* Blurred background — crossfades between slides */}
-            <AnimatePresence mode="wait">
+            <AnimatePresence mode="wait" initial={false}>
                 <motion.div
                     key={`bg-${current}`}
                     initial={{ opacity: 0, scale: 1.15 }}
@@ -159,6 +165,10 @@ export function HeroSection() {
                         src={slide.background}
                         alt={`Beautiful heritage view of ${slide.subtitle} tourism background`}
                         fill
+                        // First slide is the LCP image: load it immediately. It is blurred, so a lower quality is invisible.
+                        priority={current === 0}
+                        sizes="100vw"
+                        quality={50}
                         className="object-cover blur-[6px] opacity-90 w-full h-full absolute inset-0 pointer-events-none"
                     />
                 </motion.div>
@@ -168,7 +178,7 @@ export function HeroSection() {
             <div className="relative z-10 mx-auto flex h-full max-w-7xl flex-col items-center justify-start md:justify-center pt-48 pb-48 md:pt-0 md:pb-0 gap-6 md:gap-10 px-3 md:flex-row md:justify-between md:gap-6 md:px-12">
                 {/* LEFT: single framed image — crossfades between slides */}
                 <div className="relative hidden shrink-0 xl:block pointer-events-none">
-                    <AnimatePresence mode="wait">
+                    <AnimatePresence mode="wait" initial={false}>
                         <motion.div
                             key={`left-${current}`}
                             initial={{ opacity: 0, x: -40, rotate: -6 }}
@@ -181,6 +191,7 @@ export function HeroSection() {
                                 src={slide.leftImage}
                                 alt={`Traditional travel experience of ${slide.subtitle} in Rajasthan`}
                                 fill
+                                sizes="280px"
                                 className="object-cover w-full h-full absolute inset-0"
                             />
                             <div className="absolute inset-0 ring-1 ring-inset ring-white/10" />
@@ -190,7 +201,7 @@ export function HeroSection() {
 
                 {/* CENTER: text + CTAs */}
                 <div className="max-w-md mt-[-50px] lg:max-w-lg text-center md:text-left z-20 flex flex-col justify-center">
-                    <AnimatePresence mode="wait">
+                    <AnimatePresence mode="wait" initial={false}>
                         <motion.span
                             key={`tag-${current}`}
                             initial={{ opacity: 0, y: -20 }}
@@ -202,7 +213,7 @@ export function HeroSection() {
                         </motion.span>
                     </AnimatePresence>
 
-                    <AnimatePresence mode="wait">
+                    <AnimatePresence mode="wait" initial={false}>
                         <motion.h1
                             key={`title-${current}`}
                             initial={{ opacity: 0, y: 40 }}
@@ -215,7 +226,7 @@ export function HeroSection() {
                         </motion.h1>
                     </AnimatePresence>
 
-                    <AnimatePresence mode="wait">
+                    <AnimatePresence mode="wait" initial={false}>
                         <motion.p
                             key={`desc-${current}`}
                             initial={{ opacity: 0, y: 20 }}
@@ -229,7 +240,7 @@ export function HeroSection() {
                     </AnimatePresence>
 
                     <motion.div
-                        initial={{ opacity: 0, y: 20 }}
+                        initial={false}
                         animate={{ opacity: 1, y: 0 }}
                         transition={{ delay: 0.5 }}
                         className="mt-6 md:mt-8 flex flex-row gap-2 sm:gap-4 md:justify-start justify-center "
@@ -317,7 +328,7 @@ export function HeroSection() {
                                     delay: delay,
                                 }}
                             >
-                                <AnimatePresence mode="wait">
+                                <AnimatePresence mode="wait" initial={false}>
                                     <motion.div
                                         key={`float-${current}-${i}`}
                                         initial={{ opacity: 0, scale: 0.8 }}
@@ -330,6 +341,7 @@ export function HeroSection() {
                                             src={src}
                                             alt={`Visual travel details from ${slide.subtitle} tourist destination - Image ${i + 1}`}
                                             fill
+                                            sizes="(min-width: 1024px) 288px, 208px"
                                             className="rounded-[2rem] border-[3px] border-white/30 object-cover shadow-[0_15px_50px_rgba(0,0,0,0.6)] backdrop-blur-sm w-full h-full absolute inset-0"
                                         />
                                     </motion.div>
@@ -345,7 +357,7 @@ export function HeroSection() {
                 {currentSlides[current].orbitImages.slice(0, 3).map((src: string, i: number) => (
                     <motion.div
                         key={`mobile-img-${current}-${i}`}
-                        initial={{ opacity: 0, y: 20 }}
+                        initial={hasRotated ? { opacity: 0, y: 20 } : false}
                         animate={{ opacity: 1, y: 0 }}
                         transition={{ delay: 0.6 + i * 0.1 }}
                         className="relative h-20 w-[30%] max-w-[120px] rounded-xl overflow-hidden border-2 border-white/30 shadow-[0_8px_16px_rgba(0,0,0,0.4)] backdrop-blur-sm"
@@ -355,6 +367,7 @@ export function HeroSection() {
                                 src={src}
                                 alt={`Rajasthan preview ${i + 1}`}
                                 fill
+                                sizes="120px"
                                 className="object-cover w-full h-full absolute inset-0"
                             />
                         </Link>
@@ -367,7 +380,7 @@ export function HeroSection() {
                 {currentSlides.map((_, i) => (
                     <button
                         key={i}
-                        onClick={() => setCurrent(i)}
+                        onClick={() => { setSlideChanged(true); setCurrent(i); }}
                         aria-label={`Go to slide ${i + 1} - ${currentSlides[i].subtitle}`}
                         className={`rounded-full transition-all duration-300 ${i === current
                             ? "h-2 w-8 bg-gold-500"

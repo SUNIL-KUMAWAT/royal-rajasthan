@@ -2,7 +2,7 @@
 
 import { motion } from "framer-motion";
 import Link from "@/components/LocalizedLink";
-import Image from "next/image";
+import { SafeImage as Image } from "@/components/shared/SafeImage";
 import { ArrowRight, PartyPopper } from "lucide-react";
 import { useLanguage } from "@/components/LanguageProvider";
 import { NEW_YEAR_CITIES, NEW_YEAR_PATH } from "@/constants/newYear";

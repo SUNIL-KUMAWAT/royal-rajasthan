@@ -5,7 +5,7 @@ import { PLACES } from "@/constants/places";
 import { PLACES_HINDI } from "@/constants/places-hindi";
 import { FESTIVALS } from "@/constants/festivals";
 import { FESTIVALS_HINDI } from "@/constants/festivals-hindi";
-import { toPlaceCards } from "@/lib/places";
+import { toHomePlaceCards } from "@/lib/places";
 import type { MiniFestival } from "@/components/home/MiniFestivals";
 import { newYearSeason } from "@/constants/newYear";
 import { newYearCityImages } from "@/lib/newYear";
@@ -68,8 +68,8 @@ export default function HomePage() {
   const year = newYearSeason(new Date());
   return (
     <HomeClient
-      places={toPlaceCards(PLACES)}
-      placesHi={toPlaceCards(PLACES_HINDI)}
+      places={toHomePlaceCards(PLACES)}
+      placesHi={toHomePlaceCards(PLACES_HINDI)}
       festivals={toMiniFestivals(FESTIVALS)}
       festivalsHi={toMiniFestivals(FESTIVALS_HINDI)}
       newYear={year ? { year, images: newYearCityImages() } : null}

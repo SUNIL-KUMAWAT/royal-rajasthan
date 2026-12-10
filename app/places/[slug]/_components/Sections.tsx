@@ -203,7 +203,7 @@ export function TimingTicketsSection({ place, t, isOpen, divided }: SectionProps
                                 label: t.currentStatus,
                                 value: (
                                     <span className={`font-bold inline-flex items-center gap-1.5 ${isOpen ? "text-green-600" : "text-red-500"}`}>
-                                        <span className={`w-2 h-2 rounded-full ${isOpen ? "bg-green-500 animate-pulse" : "bg-red-500"}`} />
+                                        <span className={`w-2 h-2 shrink-0 rounded-full ${isOpen ? "bg-green-500 animate-pulse" : "bg-red-500"}`} />
                                         {isOpen ? t.openNow : t.closed}
                                     </span>
                                 ),

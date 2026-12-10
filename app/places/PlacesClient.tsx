@@ -2,7 +2,7 @@
 import { useState, useMemo, useEffect, useRef } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import Link from "@/components/LocalizedLink";
-import Image from "next/image";
+import { SafeImage as Image } from "@/components/shared/SafeImage";
 import {
     Search,
     Star,
@@ -679,7 +679,7 @@ export function PlacesClient({ places, placesHi }: { places: PlaceCard[]; places
                                         {/* Status */}
                                         <div className="flex items-center gap-2 mb-4 mt-auto">
                                             <span
-                                                className={`w-1.5 h-1.5 rounded-full ${
+                                                className={`w-1.5 h-1.5 shrink-0 rounded-full ${
                                                     open ? "bg-green-500 animate-pulse" : "bg-red-500"
                                                 }`}
                                             />

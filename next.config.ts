@@ -42,10 +42,14 @@ const nextConfig: NextConfig = {
         hostname: "www.tripplannersindia.com",
       },
     ],
-    formats: ["image/avif", "image/webp"],
-    minimumCacheTTL: 60 * 60 * 24 * 7, // 7 days cache
-    deviceSizes: [640, 750, 828, 1080, 1200, 1920, 2048, 3840],
-    imageSizes: [16, 32, 48, 64, 96, 128, 256, 384],
+    // WebP only: AVIF is much slower to encode on the server, which delays first loads on an empty cache.
+    formats: ["image/webp"],
+    // Photos never change: keep optimized copies for 30 days, so remote hosts are asked rarely.
+    minimumCacheTTL: 60 * 60 * 24 * 30,
+    // Fewer widths = fewer cached variants and fewer fetches from remote hosts (Wikimedia rate-limits
+    // bursts), and no 2048/3840px downloads on large screens.
+    deviceSizes: [640, 828, 1080, 1200, 1920],
+    imageSizes: [128, 256, 384],
   },
 
   // ============ COMPRESSION ============

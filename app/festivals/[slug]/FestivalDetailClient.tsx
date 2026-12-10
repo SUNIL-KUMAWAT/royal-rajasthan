@@ -2,7 +2,7 @@
 
 import { motion } from "framer-motion";
 
-import Image from "next/image";
+import { SafeImage as Image } from "@/components/shared/SafeImage";
 import {
   Calendar,
   Clock,
@@ -350,6 +350,7 @@ export default function FestivalDetailClient({ festival, related, festivalHi, re
                         src={f.image}
                         alt={f.name}
                         fill
+                        sizes="(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw"
                         className="absolute inset-0 w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110"
                         loading="lazy"
                       />

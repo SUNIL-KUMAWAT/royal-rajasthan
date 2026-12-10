@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "@/components/LocalizedLink";
-import Image from "next/image";
+import { SafeImage as Image } from "@/components/shared/SafeImage";
 import { ArrowRight, Lightbulb, MapPin, PartyPopper, Star } from "lucide-react";
 import { useLanguage } from "@/components/LanguageProvider";
 import { NEW_YEAR_CITIES, NEW_YEAR_FAQ } from "@/constants/newYear";

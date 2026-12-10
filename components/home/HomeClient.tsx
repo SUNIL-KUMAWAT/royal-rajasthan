@@ -3,7 +3,7 @@ import { HeroSection } from "@/components/home/HeroSection";
 import Link from "@/components/LocalizedLink";
 import dynamic from "next/dynamic";
 import { useLanguage } from "@/components/LanguageProvider";
-import type { PlaceCard } from "@/lib/places";
+import type { HomePlaceCard } from "@/lib/places";
 import type { MiniFestival } from "@/components/home/MiniFestivals";
 import { NewYearSection } from "@/components/home/NewYearSection";
 
@@ -32,8 +32,8 @@ const MiniShopping = dynamic(() => import("@/components/home/MiniShopping").then
 });
 
 type HomeClientProps = {
-  places: PlaceCard[];
-  placesHi: PlaceCard[];
+  places: HomePlaceCard[];
+  placesHi: HomePlaceCard[];
   festivals: MiniFestival[];
   festivalsHi: MiniFestival[];
   /** Set only during the New Year season (see app/page.tsx). */
