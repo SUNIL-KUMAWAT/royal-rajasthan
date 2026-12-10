@@ -394,7 +394,6 @@ function renderSlotPDF(
         <div class="slot-meta">
           <span>📍 ${p.city}</span>
           <span>🏛 ${p.category}</span>
-          <span>⭐ ${p.rating}</span>
           <span>🕐 ${p.timing.open} - ${p.timing.close}</span>
           <span>⏱ ${p.visitDuration.recommended}</span>
           <span class="badge ${p.ticket.isFree ? "badge-free" : "badge-paid"}">

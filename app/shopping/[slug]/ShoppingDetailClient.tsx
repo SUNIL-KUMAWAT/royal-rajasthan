@@ -1,11 +1,12 @@
 "use client";
 
+import { ArticleMeta } from "@/components/shared/ArticleMeta";
+
 import { useState } from "react";
 import { motion } from "framer-motion";
 import {
     Clock,
     MapPin,
-    Star,
     ArrowLeft,
     Tag,
     ArrowRight,
@@ -33,9 +34,11 @@ interface Props {
   hindiPlace: ShoppingDetail | null;
   relatedLinks: LinkItem[];
   districtSiblings: LinkItem[];
+  /** Real last-updated date (lib/contentDates), if known. */
+  updatedAt?: string;
 }
 
-export default function ShoppingDetailClient({ place: initialPlace, hindiPlace, relatedLinks, districtSiblings }: Props) {
+export default function ShoppingDetailClient({ place: initialPlace, hindiPlace, relatedLinks, districtSiblings, updatedAt }: Props) {
   const { language } = useLanguage();
 
   const localizedPlace = (language === "hi" && hindiPlace) ? hindiPlace : initialPlace;
@@ -132,12 +135,6 @@ export default function ShoppingDetailClient({ place: initialPlace, hindiPlace, 
                   <MapPin size={12} />
                   {localizedPlace.district}
                 </span>
-                {localizedPlace.rating && (
-                  <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-black/40 text-white border border-white/10 text-xs font-semibold backdrop-blur-md">
-                    <Star size={13} className="text-yellow-400 fill-yellow-400" />
-                    {localizedPlace.rating} / 5
-                  </span>
-                )}
                 <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-amber-600/20 text-amber-300 border border-amber-500/20 text-[10px] sm:text-xs font-semibold backdrop-blur-sm">
                   {localizedPlace.type}
                 </span>
@@ -146,6 +143,7 @@ export default function ShoppingDetailClient({ place: initialPlace, hindiPlace, 
               <h1 className="text-3xl sm:text-5xl md:text-6xl font-extrabold font-playfair text-white drop-shadow-md leading-tight">
                 {localizedPlace.name}
               </h1>
+              <ArticleMeta updatedAt={updatedAt} className="text-white/80" />
             </motion.div>
           </div>
         </div>

@@ -31,17 +31,18 @@ interface Props {
     /** Hindi version of the same place, resolved on the server (null if not translated). */
     hindiPlace: Place | null;
     placeLinks: { en: PlaceLink[]; hi: PlaceLink[] };
+    /** Real last-updated date (lib/contentDates), if known. */
+    updatedAt?: string;
 }
 
 type TabId = "overview" | "timing" | "location" | "history" | "tips" | "nearby" | "faqs";
 
-export function PlaceDetailClient({ place: englishPlace, hindiPlace, placeLinks }: Props) {
+export function PlaceDetailClient({ place: englishPlace, hindiPlace, placeLinks, updatedAt }: Props) {
     const { language } = useLanguage();
     const isHi = language === "hi";
     const place = isHi && hindiPlace ? hindiPlace : englishPlace;
     const links = isHi ? placeLinks.hi : placeLinks.en;
     const t = detailText(language);
-    const locale = isHi ? "hi-IN" : "en-IN";
 
     const now = useNow();
     const isOpen = isOpenAt(place.timing, now, place.isOpen);
@@ -125,7 +126,7 @@ export function PlaceDetailClient({ place: englishPlace, hindiPlace, placeLinks 
                 <section className="max-w-7xl mx-auto px-4 py-8">
                     <div className="grid lg:grid-cols-3 gap-8">
                         <div className="lg:col-span-2 min-w-0">
-                            <PlaceHeader place={place} t={t} locale={locale} />
+                            <PlaceHeader place={place} t={t} updatedAt={updatedAt} />
 
                             {/* Tabs */}
                             <div className="border-b border-gray-200 dark:border-gray-700 mb-6">
@@ -166,7 +167,7 @@ export function PlaceDetailClient({ place: englishPlace, hindiPlace, placeLinks 
                             </AnimatePresence>
                         </div>
 
-                        <Sidebar place={place} t={t} locale={locale} />
+                        <Sidebar place={place} t={t} />
                     </div>
                 </section>
 

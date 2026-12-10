@@ -1,8 +1,10 @@
 "use client";
 
+import { ArticleMeta } from "@/components/shared/ArticleMeta";
+
 import Link from "@/components/LocalizedLink";
 import { SafeImage as Image } from "@/components/shared/SafeImage";
-import { ArrowRight, Lightbulb, MapPin, PartyPopper, Star } from "lucide-react";
+import { ArrowRight, Lightbulb, MapPin, PartyPopper } from "lucide-react";
 import { useLanguage } from "@/components/LanguageProvider";
 import { NEW_YEAR_CITIES, NEW_YEAR_FAQ } from "@/constants/newYear";
 import type { PlaceCard } from "@/lib/places";
@@ -13,9 +15,11 @@ type Props = {
   images: Record<string, string>;
   places: PlaceCard[];
   placesHi: PlaceCard[];
+  /** Real last-updated date (lib/contentDates), if known. */
+  updatedAt?: string;
 };
 
-export default function NewYearGuide({ year, images, places, placesHi }: Props) {
+export default function NewYearGuide({ year, images, places, placesHi, updatedAt }: Props) {
   const { language } = useLanguage();
   const isHi = language === "hi";
   const lang = isHi ? "hi" : "en";
@@ -55,7 +59,8 @@ export default function NewYearGuide({ year, images, places, placesHi }: Props) 
           <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-gold-400/15 border border-gold-400/40 text-gold-300 text-sm font-semibold mb-5">
             <PartyPopper size={16} aria-hidden="true" /> {t.badge}
           </span>
-          <h1 className="font-playfair text-4xl md:text-6xl font-bold text-white mb-6">{t.h1}</h1>
+          <h1 className="font-playfair text-4xl md:text-6xl font-bold text-white mb-4">{t.h1}</h1>
+          <ArticleMeta updatedAt={updatedAt} className="justify-center mb-6 text-white/70" />
           <p className="text-white/80 text-lg max-w-3xl mx-auto">{t.intro}</p>
 
           {/* Jump menu */}
@@ -141,9 +146,6 @@ export default function NewYearGuide({ year, images, places, placesHi }: Props) 
                             className="object-cover transition-transform duration-700 group-hover:scale-105"
                           />
                         )}
-                        <span className="absolute top-3 right-3 flex items-center gap-1 rounded-full bg-white/90 dark:bg-gray-900/80 px-2 py-0.5 text-xs font-semibold text-gray-900 dark:text-white">
-                          <Star size={12} className="fill-gold-400 text-gold-400" aria-hidden="true" /> {place.rating}
-                        </span>
                       </div>
                       <div className="p-4 flex flex-col grow">
                         <h3 className="font-playfair text-lg font-bold text-gray-900 dark:text-white mb-1">{place.name}</h3>

@@ -20,7 +20,6 @@ import {
   Calendar,
   Clock,
   MapPin,
-  Star,
   ArrowRight,
   ChevronLeft,
   ChevronRight,
@@ -141,15 +140,8 @@ function FestivalHero({ festival, onNext, onPrev }: { festival: Festival, onNext
           </button>
         </div>
 
-        {/* Top Right Sidebar Stack: Rating + Date Card */}
+        {/* Top Right Sidebar Stack: Date Card */}
         <div className="absolute top-6 right-4 md:top-8 md:right-8 flex flex-col items-end gap-2 md:gap-3.5 z-20">
-          {/* Rating */}
-          <div className="flex items-center gap-1.5
-            backdrop-blur-xl bg-black/40 border border-white/20
-            rounded-full px-3.5 py-1.5 shadow-lg">
-            <Star size={14} className="text-yellow-400 fill-yellow-400 md:w-[16px] md:h-[16px]" />
-            <span className="text-white font-bold text-xs md:text-base">{festival.rating}</span>
-          </div>
 
           {/* Date Card */}
           <div className="backdrop-blur-2xl bg-black/45 border border-white/15
@@ -330,44 +322,28 @@ export function FestivalsSection({ festivals, festivalsHi }: { festivals: Festiv
           >
             {[
               {
-                label: "Festival Rating",
-                value: festival.rating,
-                isRating: true,
-              },
-              {
                 label: "Duration",
                 value: festival.duration,
-                isRating: false,
               },
               {
                 label: "Best Month",
                 value: festival.month,
-                isRating: false,
               },
               {
                 label: "Location",
                 value: festival.location,
-                isRating: false,
+                wide: true,
               },
             ].map((item) => (
               <div
                 key={item.label}
-                className="group relative rounded-2xl md:rounded-3xl p-4 md:p-6 bg-gray-50 dark:bg-white/5 border border-gray-200 dark:border-white/10 backdrop-blur-md shadow-sm dark:shadow-[inset_0_1px_1px_rgba(255,255,255,0.05)] hover:bg-gray-100 dark:hover:bg-white/10 hover:shadow-[0_8px_24px_rgba(0,0,0,0.15)] dark:hover:shadow-[0_8px_24px_rgba(0,0,0,0.3)] hover:border-gray-300 dark:hover:border-white/20 transition-all duration-500 hover:-translate-y-1"
+                className={`${item.wide ? "col-span-2 " : ""}group relative rounded-2xl md:rounded-3xl p-4 md:p-6 bg-gray-50 dark:bg-white/5 border border-gray-200 dark:border-white/10 backdrop-blur-md shadow-sm dark:shadow-[inset_0_1px_1px_rgba(255,255,255,0.05)] hover:bg-gray-100 dark:hover:bg-white/10 hover:shadow-[0_8px_24px_rgba(0,0,0,0.15)] dark:hover:shadow-[0_8px_24px_rgba(0,0,0,0.3)] hover:border-gray-300 dark:hover:border-white/20 transition-all duration-500 hover:-translate-y-1`}
               >
                 <div className="absolute inset-0 bg-gradient-to-br from-gray-100/50 to-transparent dark:from-white/5 dark:to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 rounded-2xl md:rounded-3xl pointer-events-none" />
                 <h4 className="text-gray-500 dark:text-white/60 text-xs md:text-sm mb-3 md:mb-4 font-medium uppercase tracking-wider">{item.label}</h4>
-                {item.isRating ? (
-                  <div className="flex items-center gap-2">
-                    <Star className="text-gold-400 fill-gold-400 w-4 h-4 md:w-6 md:h-6 drop-shadow-[0_0_8px_rgba(251,191,36,0.5)] group-hover:scale-110 transition-transform duration-300" />
-                    <span className="text-xl md:text-4xl font-bold text-gray-900 dark:text-white drop-shadow-md">
-                      {item.value}
-                    </span>
-                  </div>
-                ) : (
-                  <div className="text-base md:text-3xl font-bold text-gray-900 dark:text-white drop-shadow-md">
+                <div className="text-base md:text-3xl font-bold text-gray-900 dark:text-white drop-shadow-md">
                     {item.value}
                   </div>
-                )}
               </div>
             ))}
           </motion.div>

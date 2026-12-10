@@ -1,5 +1,7 @@
 "use client";
 
+import { ArticleMeta } from "@/components/shared/ArticleMeta";
+
 import { motion } from "framer-motion";
 
 import { SafeImage as Image } from "@/components/shared/SafeImage";
@@ -7,7 +9,6 @@ import {
   Calendar,
   Clock,
   MapPin,
-  Star,
   ArrowLeft,
   Share2,
   Info
@@ -58,9 +59,11 @@ interface Props {
   /** Hindi versions picked on the server, so the client never imports the full datasets */
   festivalHi?: Festival;
   relatedHi: Festival[];
+  /** Real last-updated date (lib/contentDates), if known. */
+  updatedAt?: string;
 }
 
-export default function FestivalDetailClient({ festival, related, festivalHi, relatedHi }: Props) {
+export default function FestivalDetailClient({ festival, related, festivalHi, relatedHi, updatedAt }: Props) {
   const { language } = useLanguage();
   const currentFestival = (language === 'hi' && festivalHi) || festival;
   const currentRelated = language === 'hi' ? relatedHi : related;
@@ -111,15 +114,12 @@ export default function FestivalDetailClient({ festival, related, festivalHi, re
                 <MapPin size={16} className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
                 {currentFestival.location}
               </span>
-              <span className="inline-flex items-center gap-1 px-2.5 sm:px-3 py-1 rounded-full bg-white/10 text-white border border-white/20 text-xs sm:text-sm font-medium backdrop-blur-md">
-                <Star size={14} className="w-3 h-3 sm:w-3.5 sm:h-3.5 text-yellow-400 fill-yellow-400" />
-                {currentFestival.rating}
-              </span>
             </div>
 
             <h1 className="text-3xl sm:text-5xl md:text-6xl lg:text-7xl font-bold font-playfair mb-4 sm:mb-6 text-white drop-shadow-lg leading-tight">
               {currentFestival.name}
             </h1>
+            <ArticleMeta updatedAt={updatedAt} className="mb-4 text-white/80" />
 
             <div className="flex flex-wrap gap-4 sm:gap-6 text-white/80">
               <div className="flex items-center gap-2">

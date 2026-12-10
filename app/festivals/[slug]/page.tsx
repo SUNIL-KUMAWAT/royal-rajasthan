@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { Metadata } from "next";
 import FestivalDetailClient from "./FestivalDetailClient";
 import { FESTIVALS_HINDI } from "@/constants/festivals-hindi";
+import { festivalUpdatedAt } from "@/lib/contentDates";
 
 // Helper: Convert festival name to URL slug
 function toSlug(name: string): string {
@@ -217,6 +218,7 @@ export default async function FestivalDetailPage({
         related={related}
         festivalHi={FESTIVALS_HINDI.find((f) => f.id === festival.id)}
         relatedHi={related.map((r) => FESTIVALS_HINDI.find((f) => f.id === r.id) ?? r)}
+        updatedAt={festivalUpdatedAt(festival.id)}
       />
     </>
   );

@@ -40,8 +40,7 @@ const CATEGORY_ALIASES: Record<string, string[]> = {
 
 const SORT_OPTIONS = [
     { value: "featured", en: "Featured First", hi: "विशेष पहले" },
-    { value: "rating", en: "Highest Rated", hi: "सर्वोच्च रेटिंग" },
-    { value: "reviews", en: "Most Reviewed", hi: "सबसे अधिक समीक्षाएं" },
+    { value: "rating", en: "Most Popular", hi: "सबसे लोकप्रिय" },
     { value: "name-az", en: "Name A-Z", hi: "नाम A-Z" },
     { value: "name-za", en: "Name Z-A", hi: "नाम Z-A" },
     { value: "price-low", en: "Price: Low to High", hi: "कीमत: कम से ज़्यादा" },
@@ -264,7 +263,6 @@ export function PlacesClient({ places, placesHi }: { places: PlaceCard[]; places
                 if (sortBy === "name-za") return b.name.localeCompare(a.name);
                 if (sortBy === "price-low") return a.ticket.indian - b.ticket.indian;
                 if (sortBy === "price-high") return b.ticket.indian - a.ticket.indian;
-                if (sortBy === "reviews") return b.reviews - a.reviews;
                 return (b.isFeatured ? 1 : 0) - (a.isFeatured ? 1 : 0);
             });
     }, [activePlaces, search, category, city, sortBy, entryType]);
@@ -619,12 +617,6 @@ export function PlacesClient({ places, placesHi }: { places: PlaceCard[]; places
                                                 <MapPin size={10} />
                                                 {place.city}
                                             </div>
-                                        </div>
-
-                                        {/* Rating */}
-                                        <div className="absolute bottom-3 right-3 flex items-center gap-1 bg-black/40 backdrop-blur-sm rounded-full px-2 py-0.5">
-                                            <Star size={10} className="text-yellow-400 fill-yellow-400" />
-                                            <span className="text-white text-xs font-bold">{place.rating}</span>
                                         </div>
                                     </Link>
 

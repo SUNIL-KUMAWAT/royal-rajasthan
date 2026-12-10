@@ -14,8 +14,10 @@ import {
     Landmark,
     Calendar,
     ShoppingBag,
+    MapPin,
 } from "lucide-react";
 import { useLanguage } from "@/components/LanguageProvider";
+import { AUTHOR, hasAuthor } from "@/constants/author";
 
 export default function AboutClient() {
   const { language } = useLanguage();
@@ -220,6 +222,50 @@ export default function AboutClient() {
       </section>
 
       {/* CTA Section */}
+      {/* Author: shown once constants/author.ts is filled in */}
+      {hasAuthor && (
+        <section id="author" className="py-16 relative z-10 border-t border-white/10 scroll-mt-24">
+          <div className="max-w-4xl mx-auto px-6 lg:px-8">
+            <h2 className="text-3xl sm:text-4xl font-playfair font-bold text-white mb-8 text-center">
+              {isHi ? "लेखक के बारे में" : "About the Author"}
+            </h2>
+            <div className="flex flex-col sm:flex-row gap-8 items-center sm:items-start rounded-3xl p-6 sm:p-8 bg-white/[0.03] border border-white/10">
+              {AUTHOR.photo && (
+                <Image
+                  src={AUTHOR.photo}
+                  alt={AUTHOR.name}
+                  width={160}
+                  height={160}
+                  className="w-32 h-32 sm:w-40 sm:h-40 rounded-full object-cover border-2 border-amber-500/40 flex-shrink-0"
+                />
+              )}
+              <div className="flex-1">
+                <h3 className="text-2xl font-playfair font-bold text-amber-400 mb-3">{AUTHOR.name}</h3>
+                <p className="text-gray-300 leading-relaxed mb-6">{isHi ? AUTHOR.bio.hi || AUTHOR.bio.en : AUTHOR.bio.en}</p>
+                {AUTHOR.placesVisited.length > 0 && (
+                  <>
+                    <h4 className="text-sm font-semibold uppercase tracking-wider text-gray-400 mb-3">
+                      {isHi ? "जो जगहें मैंने खुद देखी हैं" : "Places I have visited myself"}
+                    </h4>
+                    <ul className="flex flex-wrap gap-2">
+                      {AUTHOR.placesVisited.map((p) => (
+                        <li
+                          key={p.en}
+                          className="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-amber-500/10 border border-amber-500/20 text-amber-300 text-xs sm:text-sm"
+                        >
+                          <MapPin size={12} aria-hidden="true" />
+                          {isHi ? p.hi || p.en : p.en}
+                        </li>
+                      ))}
+                    </ul>
+                  </>
+                )}
+              </div>
+            </div>
+          </div>
+        </section>
+      )}
+
       <section className="py-16 relative z-10 border-t border-white/10 bg-gradient-to-b from-transparent to-amber-950/20">
         <div className="max-w-4xl mx-auto px-6 text-center">
           <h2 className="text-3xl sm:text-4xl font-playfair font-bold text-white mb-4">

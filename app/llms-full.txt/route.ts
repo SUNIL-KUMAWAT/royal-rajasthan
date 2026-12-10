@@ -42,7 +42,6 @@ Description: Comprehensive knowledge graph and travel data for the state of Raja
 - URL: ${baseUrl}/places/${place.slug}
 - City / District: ${place.city}
 - Category: ${place.category}
-- Rating: ${place.rating || "4.8"}/5.0
 - Summary: ${place.description}
 ${timings ? `- Timings: ${timings}` : ""}
 ${entryFee ? `- Entry Fee: ${entryFee}` : ""}

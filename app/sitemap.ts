@@ -5,6 +5,20 @@ import { FESTIVALS } from "@/constants/festivals";
 import { RAJASTHAN_SHOPPING } from "@/constants/shopping";
 import { getAllShoppingEntries } from "@/lib/shopping";
 import { hasHindiVersion, localizePath } from "@/lib/i18n";
+import {
+    festivalUpdatedAt,
+    pageUpdatedAt,
+    placeUpdatedAt,
+    shoppingDistrictUpdatedAt,
+    shoppingPlaceUpdatedAt,
+} from "@/lib/contentDates";
+
+/**
+ * <lastmod> only when we know the real date the content last changed
+ * (lib/contentDates). A missing lastmod is better than "today" on every page,
+ * which teaches Google to ignore it.
+ */
+const lastMod = (isoDay: string | undefined) => (isoDay ? { lastModified: isoDay } : {});
 
 /**
  * Adds the Hindi (/hi) URL for every page that has one, and links each pair with
@@ -40,86 +54,86 @@ export default function sitemap(): MetadataRoute.Sitemap {
     const staticPages: MetadataRoute.Sitemap = [
         {
             url: baseUrl,
-            lastModified: new Date(),
+            ...lastMod(pageUpdatedAt("/")),
             changeFrequency: "daily",
             priority: 1.0,
         },
         {
             url: `${baseUrl}/places`,
-            lastModified: new Date(),
+            ...lastMod(pageUpdatedAt("/places")),
             changeFrequency: "daily",
             priority: 0.9,
         },
         {
             url: `${baseUrl}/culture`,
-            lastModified: new Date(),
+            ...lastMod(pageUpdatedAt("/culture")),
             changeFrequency: "weekly",
             priority: 0.85,
         },
         {
             // Evergreen seasonal guide: same URL every year
             url: `${baseUrl}/new-year-in-rajasthan`,
-            lastModified: new Date(),
+            ...lastMod(pageUpdatedAt("/new-year-in-rajasthan")),
             changeFrequency: "weekly",
             priority: 0.9,
         },
         {
             url: `${baseUrl}/festivals`,
-            lastModified: new Date(),
+            ...lastMod(pageUpdatedAt("/festivals")),
             changeFrequency: "weekly",
             priority: 0.85,
         },
         {
             url: `${baseUrl}/shopping`,
-            lastModified: new Date(),
+            ...lastMod(pageUpdatedAt("/shopping")),
             changeFrequency: "weekly",
             priority: 0.85,
         },
         {
             url: `${baseUrl}/plan-trip`,
-            lastModified: new Date(),
+            ...lastMod(pageUpdatedAt("/plan-trip")),
             changeFrequency: "weekly",
             priority: 0.8,
         },
         {
             url: `${baseUrl}/destinations`,
-            lastModified: new Date(),
+            ...lastMod(pageUpdatedAt("/destinations")),
             changeFrequency: "weekly",
             priority: 0.75,
         },
         {
             url: `${baseUrl}/gallery`,
-            lastModified: new Date(),
+            ...lastMod(pageUpdatedAt("/gallery")),
             changeFrequency: "weekly",
             priority: 0.65,
         },
         {
             url: `${baseUrl}/about`,
-            lastModified: new Date(),
+            ...lastMod(pageUpdatedAt("/about")),
             changeFrequency: "monthly",
             priority: 0.6,
         },
         {
             url: `${baseUrl}/contact`,
-            lastModified: new Date(),
+            ...lastMod(pageUpdatedAt("/contact")),
             changeFrequency: "monthly",
             priority: 0.5,
         },
         {
             url: `${baseUrl}/privacy-policy`,
-            lastModified: new Date(),
+            ...lastMod(pageUpdatedAt("/privacy-policy")),
             changeFrequency: "monthly",
             priority: 0.4,
         },
         {
             url: `${baseUrl}/terms-of-service`,
-            lastModified: new Date(),
+            ...lastMod(pageUpdatedAt("/terms-of-service")),
             changeFrequency: "monthly",
             priority: 0.4,
         },
         {
             url: `${baseUrl}/cookie-policy`,
-            lastModified: new Date(),
+            ...lastMod(pageUpdatedAt("/cookie-policy")),
             changeFrequency: "monthly",
             priority: 0.4,
         },
@@ -128,7 +142,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // Dynamic place pages
     const placesPages: MetadataRoute.Sitemap = PLACES.map((place) => ({
         url: `${baseUrl}/places/${place.slug}`,
-        lastModified: new Date(),
+        ...lastMod(placeUpdatedAt(place.slug)),
         changeFrequency: "weekly" as const,
         priority: 0.85,
     }));
@@ -136,7 +150,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // Dynamic festival pages
     const festivalPages: MetadataRoute.Sitemap = FESTIVALS.map((festival) => ({
         url: `${baseUrl}/festivals/${toSlug(festival.name)}`,
-        lastModified: new Date(),
+        ...lastMod(festivalUpdatedAt(festival.id)),
         changeFrequency: "monthly" as const,
         priority: 0.75,
     }));
@@ -144,7 +158,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // Dynamic shopping pages (district level - 33 districts)
     const shoppingDistrictPages: MetadataRoute.Sitemap = RAJASTHAN_SHOPPING.districts.map((district) => ({
         url: `${baseUrl}/shopping/${district.slug}`,
-        lastModified: new Date(),
+        ...lastMod(shoppingDistrictUpdatedAt(district.slug)),
         changeFrequency: "monthly" as const,
         priority: 0.7,
     }));
@@ -153,9 +167,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // Generic names shared by many districts are noindex, so they stay out of the sitemap.
     const shoppingMarketPages: MetadataRoute.Sitemap = getAllShoppingEntries()
         .filter((e) => e.indexable)
-        .map(({ slug }) => ({
+        .map(({ slug, place }) => ({
         url: `${baseUrl}/shopping/${slug}`,
-        lastModified: new Date(),
+        ...lastMod(shoppingPlaceUpdatedAt(place.id)),
         changeFrequency: "monthly" as const,
         priority: 0.65,
     }));

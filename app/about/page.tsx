@@ -2,6 +2,7 @@
 import type { Metadata } from "next";
 import { alternatesFor } from "@/lib/i18n";
 import AboutClient from "./AboutClient";
+import { AUTHOR, hasAuthor } from "@/constants/author";
 
 export const metadata: Metadata = {
     title: "About Us - Official Travel & Heritage Guide",
@@ -82,6 +83,20 @@ export default function AboutPage() {
         },
     };
 
+    // Person schema for the author (E-E-A-T), only once constants/author.ts is filled in
+    const authorSchema = hasAuthor
+        ? {
+              "@context": "https://schema.org",
+              "@type": "Person",
+              "@id": "https://rajasthanplaces.in/about#author",
+              name: AUTHOR.name,
+              url: "https://rajasthanplaces.in/about#author",
+              description: AUTHOR.bio.en,
+              ...(AUTHOR.photo ? { image: `https://rajasthanplaces.in${AUTHOR.photo}` } : {}),
+              ...(AUTHOR.sameAs.length ? { sameAs: AUTHOR.sameAs } : {}),
+          }
+        : null;
+
     const breadcrumbSchema = {
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",
@@ -101,6 +116,12 @@ export default function AboutPage() {
                 type="application/ld+json"
                 dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
             />
+            {authorSchema && (
+                <script
+                    type="application/ld+json"
+                    dangerouslySetInnerHTML={{ __html: JSON.stringify(authorSchema) }}
+                />
+            )}
             <AboutClient />
         </>
     );

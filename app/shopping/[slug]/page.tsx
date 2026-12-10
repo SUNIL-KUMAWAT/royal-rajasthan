@@ -5,6 +5,7 @@ import DistrictShoppingClient from "./DistrictShoppingClient";
 import { Metadata } from "next";
 import { RAJASTHAN_SHOPPING } from "@/constants/shopping";
 import { RAJASTHAN_SHOPPING_HINDI } from "@/constants/shopping-hindi";
+import { shoppingDistrictUpdatedAt, shoppingPlaceUpdatedAt } from "@/lib/contentDates";
 
 /** Finds the Hindi translation of a market by id (same lookup the client used to do). */
 function findHindiMarket(id: string, districtSlug: string): ShoppingDetail | null {
@@ -243,6 +244,7 @@ export default async function ShoppingDetailPage({
                     district={district}
                     placeSlugs={placeSlugs}
                     otherDistricts={otherDistricts}
+                    updatedAt={shoppingDistrictUpdatedAt(district.slug)}
                 />
             </>
         );
@@ -309,6 +311,7 @@ export default async function ShoppingDetailPage({
                 hindiPlace={findHindiMarket(place.id, entry.districtSlug)}
                 relatedLinks={getRelatedLinks(entry)}
                 districtSiblings={getDistrictSiblings(entry)}
+                updatedAt={shoppingPlaceUpdatedAt(place.id)}
             />
         </>
     );

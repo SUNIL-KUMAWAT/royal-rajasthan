@@ -2,7 +2,7 @@
 "use client";
 import { useState } from "react";
 import { motion } from "framer-motion";
-import { Search, Star, MapPin, Clock, ArrowRight, Heart } from "lucide-react";
+import { Search, MapPin, Clock, ArrowRight, Heart } from "lucide-react";
 import Link from "@/components/LocalizedLink";
 import { SafeImage as Image } from "@/components/shared/SafeImage";
 import { useLanguage } from "@/components/LanguageProvider";
@@ -104,7 +104,7 @@ export default function DestinationsClient({ destinations }: { destinations: Des
                             className="border border-gray-200 rounded-xl px-4 py-2.5 text-sm focus:border-gold-400 outline-none"
                         >
                             <option value="featured">Featured First</option>
-                            <option value="rating">Highest Rated</option>
+                            <option value="rating">Most Popular</option>
                             <option value="price-low">Price: Low to High</option>
                             <option value="price-high">Price: High to Low</option>
                         </select>
@@ -178,13 +178,6 @@ export default function DestinationsClient({ destinations }: { destinations: Des
                                             {dest.name}
                                         </h2>
                                         <div className="text-white/80 text-xs">{dest.nickname}</div>
-                                    </div>
-                                    <div className="absolute bottom-3 right-3 flex items-center gap-1 bg-black/30 backdrop-blur-sm rounded-full px-2 py-1">
-                                        <Star
-                                            size={10}
-                                            className="text-yellow-400 fill-yellow-400"
-                                        />
-                                        <span className="text-white text-xs">{dest.rating}</span>
                                     </div>
                                 </div>
                                 <div className="p-5">

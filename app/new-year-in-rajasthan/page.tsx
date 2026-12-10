@@ -7,6 +7,7 @@ import { toPlaceCards } from "@/lib/places";
 import { NEW_YEAR_CITIES, NEW_YEAR_FAQ, NEW_YEAR_PATH, upcomingNewYear } from "@/constants/newYear";
 import { newYearCityImages } from "@/lib/newYear";
 import NewYearGuide from "@/components/newyear/NewYearGuide";
+import { pageUpdatedAt } from "@/lib/contentDates";
 
 // Rebuild daily so the year in the title and content rolls over on its own.
 export const revalidate = 86400;
@@ -116,6 +117,7 @@ export default function NewYearPage() {
                 images={newYearCityImages()}
                 places={cardsFor(PLACES)}
                 placesHi={cardsFor(PLACES_HINDI)}
+                updatedAt={pageUpdatedAt("/new-year-in-rajasthan")}
             />
         </>
     );

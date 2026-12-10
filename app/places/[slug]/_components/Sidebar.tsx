@@ -1,6 +1,6 @@
 "use client";
 import type { ReactNode } from "react";
-import { Calendar, Clock, MapPin, Star } from "lucide-react";
+import { Calendar, Clock, MapPin } from "lucide-react";
 import Link from "@/components/LocalizedLink";
 import type { Place } from "@/types";
 import type { DetailText } from "./text";
@@ -20,7 +20,7 @@ function Row({ icon, label, children }: { icon: ReactNode; label: string; childr
 }
 
 /** Sticky "Quick Info" card shown beside the main content. */
-export function Sidebar({ place, t, locale }: { place: Place; t: DetailText; locale: string }) {
+export function Sidebar({ place, t }: { place: Place; t: DetailText }) {
     return (
         <aside>
             <div className="bg-white dark:bg-gray-800 rounded-2xl border border-gray-200 dark:border-gray-700 p-6 lg:sticky lg:top-24">
@@ -58,15 +58,6 @@ export function Sidebar({ place, t, locale }: { place: Place; t: DetailText; loc
                             <div className="text-gray-500 dark:text-gray-400 text-sm">{place.location.distanceFromCity}</div>
                         </Row>
                     )}
-
-                    <Row icon={<Star size={18} />} label={t.rating}>
-                        <div className="flex items-center gap-1">
-                            <span className="text-yellow-500 font-bold">{place.rating}</span>
-                            <span className="text-gray-400 text-xs">
-                                / 5 {t.reviews(place.reviews.toLocaleString(locale))}
-                            </span>
-                        </div>
-                    </Row>
                 </div>
 
                 <a

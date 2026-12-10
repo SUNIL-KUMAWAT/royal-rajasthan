@@ -7,6 +7,7 @@ import { toSchemaTime } from "@/lib/openStatus";
 import { PLACES } from "@/constants/places";
 import { PlaceDetailClient } from "./PlaceDetailClient";
 import { PLACES_HINDI } from "@/constants/places-hindi";
+import { placeUpdatedAt } from "@/lib/contentDates";
 
 // Only what the client needs to turn "related place" names into links
 const PLACE_LINKS = {
@@ -213,6 +214,7 @@ export default async function PlaceDetailPage({
                 place={place}
                 hindiPlace={PLACES_HINDI.find((p) => p.slug === place.slug) ?? null}
                 placeLinks={PLACE_LINKS}
+                updatedAt={placeUpdatedAt(place.slug)}
             />
         </>
     );

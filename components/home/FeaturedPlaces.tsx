@@ -3,7 +3,7 @@ import { useMemo, useState } from "react";
 import { SafeImage as Image } from "@/components/shared/SafeImage";
 import { motion, AnimatePresence } from "framer-motion";
 import Link from "@/components/LocalizedLink";
-import { MapPin, Star, Clock, ArrowRight, Heart, Ticket, Calendar, Sparkles, Search, X } from "lucide-react";
+import { MapPin, Clock, ArrowRight, Heart, Ticket, Calendar, Sparkles, Search, X } from "lucide-react";
 import { CATEGORIES, CATEGORIES_HINDI } from "@/constants/ui";
 import { useLanguage } from "@/components/LanguageProvider";
 import type { HomePlaceCard } from "@/lib/places";
@@ -279,17 +279,6 @@ export function FeaturedPlaces({ places, placesHi }: { places: HomePlaceCard[]; 
                                                     <span className="text-white/50">•</span>
                                                     <span className="font-medium">{place.category}</span>
                                                 </div>
-                                            </div>
-
-                                            {/* Rating */}
-                                            <div className="absolute bottom-4 right-4 flex items-center gap-1.5 bg-black/40 backdrop-blur-md border border-white/10 rounded-full px-2.5 py-1 shadow-lg" style={{ transform: "translateZ(25px)" }}>
-                                                <Star
-                                                    size={14}
-                                                    className="text-gold-400 fill-gold-400 drop-shadow-sm"
-                                                />
-                                                <span className="text-white text-sm font-bold">
-                                                    {place.rating}
-                                                </span>
                                             </div>
                                         </div>
                                     </TiltCard>

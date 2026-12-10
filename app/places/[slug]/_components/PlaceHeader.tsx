@@ -1,15 +1,17 @@
 "use client";
+
+import { ArticleMeta } from "@/components/shared/ArticleMeta";
 import { useEffect, useRef, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { Check, Heart, MapPin, Share2, Star } from "lucide-react";
+import { Check, Heart, MapPin, Share2 } from "lucide-react";
 import type { Place } from "@/types";
 import { useFavorites } from "@/lib/useClientHooks";
 import type { DetailText } from "./text";
 
-type Props = { place: Place; t: DetailText; locale: string };
+type Props = { place: Place; t: DetailText; updatedAt?: string };
 
 /** Title, category chips, rating, favorite (saved) and share menu. */
-export function PlaceHeader({ place, t, locale }: Props) {
+export function PlaceHeader({ place, t, updatedAt }: Props) {
     const { isFavorite, toggleFavorite } = useFavorites();
     const fav = isFavorite(place.id);
     const [menuOpen, setMenuOpen] = useState(false);
@@ -94,12 +96,8 @@ export function PlaceHeader({ place, t, locale }: Props) {
                             {place.city}, {place.state}
                         </span>
                     </div>
-                    <div className="flex items-center gap-1">
-                        <Star size={16} className="text-yellow-400 fill-yellow-400" />
-                        <span className="font-bold text-gray-800 dark:text-gray-200">{place.rating}</span>
-                        <span className="text-sm">{t.reviews(place.reviews.toLocaleString(locale))}</span>
-                    </div>
                 </div>
+                <ArticleMeta updatedAt={updatedAt} className="mt-2 text-gray-500 dark:text-gray-400" />
             </div>
 
             <div className="flex gap-2 flex-shrink-0">

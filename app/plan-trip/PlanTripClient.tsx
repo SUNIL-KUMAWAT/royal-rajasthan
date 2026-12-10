@@ -11,7 +11,6 @@ import {
     Check,
     ArrowRight,
     ArrowLeft,
-    Star,
     Sun,
     Sunrise,
     Sunset,
@@ -1116,8 +1115,7 @@ function downloadPDF(itinerary: DayPlan[], cities: string[]): void {
                 🎫 ${slot.place.ticket.isFree
                                     ? '<span style="color:#059669">Free Entry</span>'
                                     : `<span style="color:#D4AF37">₹${slot.place.ticket.indian}</span>`
-                                } &nbsp;·&nbsp;
-                ⭐ ${slot.place.rating}/5
+                                }
               </div>`
                                 : `<div class="leisure">Leisure time — explore local area</div>`
                             }
@@ -1223,7 +1221,6 @@ function downloadText(itinerary: DayPlan[]): void {
                 lines.push(
                     `  ⏱️  Duration: ${slot.place.visitDuration.recommended}`
                 );
-                lines.push(`  ⭐ Rating: ${slot.place.rating}/5`);
                 lines.push(`  🗺️  Map: ${slot.place.location.googleMapUrl}`);
             } else {
                 lines.push("  🧘 Leisure time — explore local area, try local food");
@@ -2052,15 +2049,6 @@ export default function PlanTripClient({ places: PLACES }: { places: Place[] }) 
                                                                                             <h3 className="font-bold text-gray-800 dark:text-white group-hover:text-yellow-600 transition-colors text-sm md:text-base">
                                                                                                 {placeSlot.place.name}
                                                                                             </h3>
-                                                                                            <div className="flex items-center gap-1 flex-shrink-0">
-                                                                                                <Star
-                                                                                                    size={12}
-                                                                                                    className="text-yellow-400 fill-yellow-400"
-                                                                                                />
-                                                                                                <span className="text-xs font-bold text-gray-600 dark:text-gray-400">
-                                                                                                    {placeSlot.place.rating}
-                                                                                                </span>
-                                                                                            </div>
                                                                                         </div>
                                                                                         <div className="flex items-center gap-1 text-xs text-gray-400 mt-0.5">
                                                                                             <MapPin size={10} />

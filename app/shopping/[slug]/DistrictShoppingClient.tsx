@@ -1,5 +1,7 @@
 "use client";
 
+import { ArticleMeta } from "@/components/shared/ArticleMeta";
+
 import { useState, useMemo } from "react";
 import { motion } from "framer-motion";
 import {
@@ -28,9 +30,11 @@ interface Props {
   /** place id -> URL slug (computed on the server so duplicate names get unique URLs) */
   placeSlugs: Record<string, string>;
   otherDistricts: { name: string; slug: string }[];
+  /** Real last-updated date (lib/contentDates), if known. */
+  updatedAt?: string;
 }
 
-export default function DistrictShoppingClient({ district, placeSlugs, otherDistricts }: Props) {
+export default function DistrictShoppingClient({ district, placeSlugs, otherDistricts, updatedAt }: Props) {
   const { language } = useLanguage();
   const isHi = language === "hi";
 
@@ -91,6 +95,7 @@ export default function DistrictShoppingClient({ district, placeSlugs, otherDist
               <h1 className="text-3xl sm:text-4xl lg:text-5xl font-playfair font-bold text-white tracking-tight">
                 {isHi ? `${district.district} में खरीदारी एवं प्रमुख बाजार` : `Shopping in ${district.district}, Rajasthan`}
               </h1>
+              <ArticleMeta updatedAt={updatedAt} className="mt-2 text-gray-300" />
               <p className="text-gray-300 text-sm sm:text-base mt-3 max-w-2xl leading-relaxed">
                 {district.description}
               </p>
