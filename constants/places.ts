@@ -12,7 +12,7 @@ export const PLACES: Place[] = [
         "category": "Fort",
         "subcategory": "Hill Fort",
         "description": "Amber Fort is a magnificent fortress perched on a hilltop overlooking Maota Lake. Built with red sandstone and marble, it is a stunning blend of Hindu and Mughal architecture with several palaces, halls, and gardens.",
-        "history": "<p><strong>Amber Fort</strong> is one of <strong>Jaipur</strong>'s most celebrated forts, built in <strong>1592 AD</strong> by <strong>Raja Man Singh I</strong>. Amber Fort is a magnificent fortress perched on a hilltop overlooking Maota Lake. Built with red sandstone and marble, it is a stunning blend of Hindu and Mughal architecture with several palaces, halls, and gardens. Its construction marked a defining chapter in Rajasthan's architectural history, establishing Jaipur as an enduring centre of power, culture, and artistic brilliance that would captivate visitors for centuries to come.</p>\n          \n          <h3>Architectural Brilliance of Amber Fort</h3><p>The <strong>Hindu-Mughal (Rajputana)</strong> style that defines <strong>Amber Fort</strong> is one of its most captivating characteristics. Every element — from soaring gateways and intricately carved pillars to domed pavilions and ornate inner chambers — reflects the sophisticated design principles that <strong>Raja Man Singh I</strong> brought to life in Jaipur. The seamless integration of diverse architectural traditions gives Amber Fort a visual depth that rewards careful observation, revealing new layers of artistry with every visit to this extraordinary fort.</p>\n          \n          <p>The historical significance of <strong>Amber Fort</strong> extends far beyond its architectural beauty. During its heyday, this fort in <strong>Jaipur</strong> functioned as a dynamic hub of political power, cultural patronage, and vibrant social life. Courts within its walls made decisions that impacted thousands; festivals celebrated in its courtyards reflected the rich traditions of Rajputana; and diplomatic meetings conducted in its grand halls shaped relationships between powerful kingdoms across the Indian subcontinent.</p>\n          \n          <h3>Highlights of a Visit to Amber Fort</h3><p>A visit to <strong>Amber Fort</strong> in Jaipur offers a succession of remarkable experiences that paint a vivid picture of Rajasthan's glorious heritage. The <strong>Sheesh Mahal (Mirror Palace)</strong> alone justifies the journey — its intricate details and sheer visual impact have made it one of the most photographed features in all of Rajasthan. The <strong>Diwan-e-Aam</strong> provides yet another unforgettable moment, while the chance to elephant ride to the main courtyard (sila devi temple path) gives visitors a direct, personal connection to the living history of this extraordinary place.</p>\n          \n          <h3>Making the Most of Amber Fort</h3><p>For travellers seeking an authentic encounter with Rajasthan's royal heritage, <strong>Amber Fort</strong> in <strong>Jaipur</strong> is an unmissable destination. The monument has been thoughtfully managed to balance accessibility with conservation, ensuring that the craftsmanship of <strong>1592 AD</strong> remains as impactful today as when <strong>Raja Man Singh I</strong> first presented it to the world. Visit early morning 8-10 AM to avoid crowds. Sunset views from the ramparts are spectacular. A recommended visit of <strong>2-3 Hours</strong> gives ample time to appreciate both grand architectural gestures and subtle artistic details.</p>",
+        "history": "<h3>From Meena Hill Country to Kachwaha Capital</h3><p>Long before Jaipur was laid out on the plains, the rocky hills of Amer belonged to the Kachwaha Rajputs, who had taken the area from the Meena chieftains who held it before them. The palace you visit today was begun in <strong>1592 AD by Raja Man Singh I</strong>, a commander in Emperor Akbar's army who led Mughal campaigns as far as Kabul and Bengal. That career explains what you see: a Rajput hill palace with walls and gates built for defence, wrapped around halls and gardens that borrow freely from Mughal court style. Later rulers, above all <strong>Mirza Raja Jai Singh I</strong> in the 17th century, added the most ornate inner apartments. Amer remained the Kachwaha capital until Sawai Jai Singh II moved the court to his new city of Jaipur in 1727. In 2013 the fort was inscribed by UNESCO as one of the Hill Forts of Rajasthan.</p><h3>Up the Ramp to Suraj Pol and Jaleb Chowk</h3><p>From the road beside <strong>Maota Lake</strong>, a long cobbled ramp zigzags up the hill to <strong>Suraj Pol</strong>, the Sun Gate on the eastern side. It is a steady climb, so start it before the sun gets strong; vehicles taking the back road up the hill drop visitors much closer to the palace. Suraj Pol opens into <strong>Jaleb Chowk</strong>, the great first courtyard where troops once assembled. This is where crowds first bunch up, because guides gather their groups here before heading upstairs, so if you have arrived early, keep moving.</p><h3>Sila Devi and the Elephant Capitals of the Diwan-e-Aam</h3><p>A broad flight of steps climbs from Jaleb Chowk towards <strong>Singh Pol</strong>. Beside these steps is the <strong>Sila Devi temple</strong>, shrine of the Kachwaha family goddess. Tradition holds that Man Singh brought the image back from Jessore after his Bengal campaign; look for the embossed silver doors at the entrance. Beyond Singh Pol is the <strong>Diwan-e-Aam</strong>, the hall of public audience, an open pavilion on a raised platform with a double row of columns. Look up at the brackets on top of the pillars, which are carved as elephants. A popular legend says the finest carving here was once plastered over so it would not stir the Mughal emperor's envy; enjoy it as a story. Walk to the edge of the terrace for the first clear view down onto Maota Lake and the geometric <strong>Kesar Kyari</strong> garden beds set in the water.</p><h3>Ganesh Pol: The Painted Line Between Public and Private</h3><p>On the far side of the same courtyard rises <strong>Ganesh Pol</strong>, with a painted figure of Ganesha above the arch and the whole face of the gate covered in fine painted patterns. It marked the edge of the king's private world. Above it sits the <strong>Suhag Mandir</strong>, whose latticed windows let the women of the palace watch the courtyard without being seen. Through the gate lies the <strong>Aram Bagh</strong>, a formal garden laid out in the Mughal manner with paths and water channels.</p><h3>One Candle in the Sheesh Mahal</h3><p>On one side of the garden stands <strong>Jai Mandir</strong>, better known for its mirrored hall, the <strong>Sheesh Mahal</strong>. Its walls and ceiling are set with thousands of small pieces of convex mirror. The often-repeated claim is that a single candle was enough to make the ceiling glitter like a night sky; today the hall is usually viewed from the doorway, but morning light gives a good idea of the effect. Do not touch the mirror work. Ask a guide to show you the carved marble <strong>'magic flower'</strong> near the base of a pillar: cover different parts with your hands and you can pick out a fish tail, a lotus, a cobra's hood, an elephant's trunk, a lion's tail, a corn cob and a scorpion. Across the garden is the <strong>Sukh Mahal</strong>, where water once ran through a channel in the floor to cool the room on hot afternoons.</p><h3>Man Singh's Palace at the Back, and How to Pace the Visit</h3><p>The oldest section, the <strong>Palace of Man Singh I</strong>, lies at the rear. Its courtyard has a pillared pavilion (baradari) in the centre with the queens' apartments around it. The rooms are plainer and the passages narrower and darker, a glimpse of the older, more defensive palace. Many visitors run out of energy before reaching it, so it is often the quietest corner of the fort.</p><p>The fort is open every day from <strong>8:00 AM to 5:30 PM</strong>, with last entry at 5:00 PM. Tickets are <strong>₹100 for Indians and ₹500 for foreigners</strong>; children below 7 enter free and a camera ticket costs ₹50. The composite ticket (₹300 for Indians) covers 7 Jaipur monuments over 2 days. Arriving at 8 AM is the best decision you can make, as tour groups fill Jaleb Chowk and the Sheesh Mahal from mid-morning. Allow 2–3 hours, wear shoes with grip and carry water. The evening Light and Sound Show runs 6:30–7:30 PM in English and 8:00–9:00 PM in Hindi. Jaigarh Fort is 1 km further up the ridge and the Panna Meena Ka Kund stepwell about 500 m away, so both fit into the same morning.</p>",
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/20191219_Fort_Amber%2C_Amer%2C_Jaipur_0955_9481.jpg/960px-20191219_Fort_Amber%2C_Amer%2C_Jaipur_0955_9481.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
         ],
@@ -108,17 +108,20 @@ export const PLACES: Place[] = [
         "district": "Jaipur",
         "designedBy": "Raja Man Singh I & successive Kachwaha architects",
         "activities": [
-            "Elephant ride to the main courtyard (Sila Devi temple path)",
-            "Exploring the Sheesh Mahal mirror layout",
-            "Attending the spectacular Sound and Light Show in the evening",
-            "Taking panoramic photographs of Maota Lake and ramparts"
+            "Walk the cobbled ramp from Maota Lake up to Suraj Pol soon after the 8:00 AM opening, before the heat and the tour groups arrive.",
+            "Pick out the elephant-shaped brackets on the column tops of the Diwan-e-Aam, then look down from the terrace onto the Kesar Kyari garden in Maota Lake.",
+            "Find the carved 'magic flower' panel in the Sheesh Mahal and trace its seven hidden motifs, from the fish tail to the scorpion.",
+            "Stop at the Sila Devi temple beside the Jaleb Chowk steps to see its silver doors and the Kachwaha family shrine.",
+            "Stay on for the Light and Sound Show (English 6:30–7:30 PM, Hindi 8:00–9:00 PM).",
+            "Pair the visit with Jaigarh Fort (1 km uphill) and the Panna Meena Ka Kund stepwell (500 m)."
         ],
         "accessibility": [
-            "Wheelchair ramp at the entry (partial accessibility)",
-            "Golf carts available for disabled/elderly visitors",
-            "Designated accessible restrooms at the lower booking office"
+            "The pedestrian approach is a long, sloping cobbled ramp from the lakeside road to Suraj Pol; it is tiring in the heat. Vehicles using the back road up the hill drop visitors much closer to the palace.",
+            "From Jaleb Chowk, reaching the Diwan-e-Aam and the inner palaces means climbing a wide flight of stone steps; wheelchair access to the complex is only partial.",
+            "Inside, expect polished and uneven stone floors, raised thresholds, short stairways and narrow, dim passages, especially in Man Singh's palace and the queens' apartments.",
+            "Restrooms are available on site; ask the staff on arrival about the current arrangements for wheelchair users and elderly visitors."
         ],
-        "photography": "Photography allowed. Camera tickets are ₹50 (Indians) / ₹70 (Foreigners). Professional photography/videography requires prior permission and higher fees.",
+        "photography": "The classic view of the whole fort is from the road along Maota Lake, best in early morning or late afternoon when the sandstone turns golden. Inside, the edge of the Diwan-e-Aam terrace frames the lake and Kesar Kyari, and Ganesh Pol is best shot from across the courtyard before groups gather in front of it. A camera ticket costs ₹50; never touch or lean on the Sheesh Mahal mirror work, and check at the entrance before using tripods, drones or doing professional shoots.",
         "relatedPlaces": [
             "Jaigarh Fort",
             "Nahargarh Fort",
@@ -126,52 +129,44 @@ export const PLACES: Place[] = [
         ],
         "faqs": [
             {
-                "question": "Is Amber Fort accessible by car?",
-                "answer": "Yes, you can take a local taxi or your car all the way to the top back entrance (near Jaigarh) or hire a local jeep from the main road below."
+                "question": "What are the timings and ticket prices for Amber Fort?",
+                "answer": "Amber Fort is open every day from 8:00 AM to 5:30 PM, with last entry at 5:00 PM. Entry is ₹100 for Indians and ₹500 for foreigners, children below 7 are free, a camera ticket is ₹50, and a ₹300 composite ticket (Indians) covers 7 monuments over 2 days."
             },
             {
-                "question": "Is elephant riding safe and ethical at Amber Fort?",
-                "answer": "The government regulates the timing and health checks of the elephants, allowing rides only in the cool morning hours (8 AM to 11 AM) with limited rounds."
+                "question": "When is the Light and Sound Show at Amber Fort?",
+                "answer": "The English show runs from 6:30 PM to 7:30 PM and the Hindi show from 8:00 PM to 9:00 PM."
             },
             {
-                "question": "What is the best time of day to visit Amber Fort?",
-                "answer": "Early morning between 8 AM and 10 AM is the best time to visit to avoid the crowd and afternoon heat. Alternatively, you can visit in the evening (7 PM to 10 PM) when the fort is beautifully illuminated."
+                "question": "Should I walk up to Amber Fort or take a jeep?",
+                "answer": "Walking the cobbled ramp from Maota Lake to Suraj Pol is the traditional approach and takes you through the main gate into Jaleb Chowk. If the climb is too much, jeeps and cars can use the back road up the hill, which drops you much closer to the palace."
             },
             {
-                "question": "How much does the Light and Sound Show cost?",
-                "answer": "The Light and Sound Show costs around ₹100 for the Hindi show and ₹200 for the English show. Timing varies by season."
+                "question": "Are elephant rides still offered at Amber Fort?",
+                "answer": "Elephant rides up the ramp have been run in the morning hours under government regulation, but availability changes and many visitors now choose to walk instead. Check on the day if this matters to you."
             },
             {
-                "question": "Can we visit Amber Fort at night?",
-                "answer": "Yes, Amber Fort is open for night tourism from 7 PM to 10 PM. The fort looks spectacular under lights, and there are fewer crowds."
+                "question": "Is Amber Fort the same as Amer Fort?",
+                "answer": "Yes. Amer is the name of the town and the fort; Amber is the older English spelling, and both are used for the same monument 11 km from Jaipur city centre."
+            },
+            {
+                "question": "Where is the Sheesh Mahal inside Amber Fort?",
+                "answer": "Go through Ganesh Pol into the Aram Bagh garden; the Sheesh Mahal is the mirrored hall of Jai Mandir on one side of that garden, with the Sukh Mahal facing it across the garden."
+            },
+            {
+                "question": "What is the 'magic flower' at Amber Fort?",
+                "answer": "It is a carved marble panel near the base of a pillar in the Sheesh Mahal. Covering different parts of it with your hands reveals seven motifs, including a fish tail, a lotus, a cobra, an elephant's trunk, a lion's tail, a corn cob and a scorpion."
             },
             {
                 "question": "What is the difference between Amber Fort and Jaigarh Fort?",
-                "answer": "Amber Fort was the royal palace complex for residence, whereas Jaigarh Fort was a military fort built higher up to protect it. They are connected by a subterranean passage."
+                "answer": "Amber was the royal palace where the Kachwaha court lived, while Jaigarh, 1 km higher up the same ridge, was the military fort that guarded it. The two are linked by a fortified passage, and many visitors see both on the same morning."
             },
             {
-                "question": "What are the visiting hours for Amber Fort?",
-                "answer": "Amber Fort is open from 9 AM to 5 PM. Amber Fort is open all days of the week. It is advisable to visit early in the morning to avoid crowds and afternoon heat."
+                "question": "Who built Amber Fort and why did the court leave it?",
+                "answer": "Raja Man Singh I began the palace in 1592 AD, and Mirza Raja Jai Singh I expanded it in the 17th century. In 1727 Sawai Jai Singh II moved the capital down to his newly founded city of Jaipur."
             },
             {
-                "question": "What is the entry fee at Amber Fort?",
-                "answer": "Entry to this place is completely free for all visitors. Children below a certain age are often admitted free of charge. Camera and video charges may apply separately."
-            },
-            {
-                "question": "How long does it take to explore Amber Fort completely?",
-                "answer": "A thorough visit to Amber Fort typically takes around 2-3 Hours. If you are interested in the history and want to explore every section carefully, consider allocating an additional hour."
-            },
-            {
-                "question": "Is photography allowed at Amber Fort?",
-                "answer": "Photography is generally permitted for personal use at Amber Fort. However, professional photography, videography, and drone flights may require special permission and an additional fee. Always check at the entrance."
-            },
-            {
-                "question": "Is Amber Fort accessible for people with disabilities?",
-                "answer": "Many heritage monuments in Rajasthan have limited accessibility for people with physical disabilities due to their ancient construction. Ramps and elevators may not be available at all sections. Contact the monument administration in advance for specific assistance."
-            },
-            {
-                "question": "Is there a guided tour available at Amber Fort?",
-                "answer": "Certified government guides are usually available for hire at the entrance of Amber Fort. Audio guides may also be available at major tourist sites. A knowledgeable guide significantly enriches the experience."
+                "question": "How do I avoid the crowds at Amber Fort?",
+                "answer": "Arrive when the gates open at 8:00 AM and head straight through Jaleb Chowk to the Sheesh Mahal, which gets the heaviest crowds from mid-morning. Leave Man Singh's palace at the back for last, as it is usually quieter."
             }
         ],
         "keywords": [
@@ -200,7 +195,7 @@ export const PLACES: Place[] = [
         "category": "Palace",
         "subcategory": "Wind Palace",
         "description": "Hawa Mahal, the 'Palace of Winds', is Jaipur's most iconic landmark featuring 953 small windows (jharokhas) decorated with intricate latticework. Built from red and pink sandstone, it allowed royal women to observe street life without being seen.",
-        "history": "<p>The story of <strong>Hawa Mahal</strong> begins in <strong>1799 AD</strong>, when <strong>Maharaja Sawai Pratap Singh</strong> envisioned a structure that would embody the grandeur of Rajputana and define the skyline of Jaipur for generations. Hawa Mahal, the 'Palace of Winds', is Jaipur's most iconic landmark featuring 953 small windows (jharokhas) decorated with intricate latticework. Built from red and pink sandstone, it allowed royal women to observe street life without being seen. Over the decades that followed, the monument evolved into a complex of extraordinary sophistication, drawing master craftsmen and artisans from across the Indian subcontinent who dedicated their finest skills to every stone, pillar, and archway.</p>\n          \n          <h3>Architecture and Design of Hawa Mahal</h3><p>Architecturally, <strong>Hawa Mahal</strong> is a masterwork of the <strong>Rajputana (Red & Pink Sandstone)</strong> tradition. The structural ingenuity displayed throughout speaks volumes about the engineering knowledge of craftsmen who brought the vision of <strong>Maharaja Sawai Pratap Singh</strong> to life in <strong>Jaipur</strong>. Ornate jali screens, perfectly proportioned arches, and meticulously planned courtyards work together to create an environment that is simultaneously grand in scale and exquisitely refined in detail — a balance rarely achieved in any era of construction.</p>\n          \n          <p>Over the generations following its construction in <strong>1799 AD</strong>, <strong>Hawa Mahal</strong> evolved from the personal project of <strong>Maharaja Sawai Pratap Singh</strong> into a living institution at the heart of Jaipur's cultural identity. Successive rulers added their own contributions; scholars gathered within its precincts to learn and debate; artists found inspiration in its ornate corridors; and ordinary citizens looked to it as an enduring symbol of stability and civic pride. This layered history elevates Hawa Mahal from a mere monument into a true landmark of human civilisation.</p>\n          \n          <h3>What to Expect at Hawa Mahal</h3><p>Visitors to <strong>Hawa Mahal</strong> are treated to an experience that combines visual splendour, historical depth, and cultural immersion in equal measure. The iconic <strong>953 Jharokha Windows</strong> never fails to impress, drawing admiration from first-time visitors and seasoned travellers alike. The <strong>Honeycomb Architecture</strong> offers a contrasting but equally compelling perspective on the artistry that defines this landmark. Those wishing to engage more deeply will find that taking photos of the facade from the rooftop cafes across the street provides an especially rewarding way to appreciate its many layers.</p>\n          \n          <h3>Hawa Mahal — A Living Heritage</h3><p>In an age of constant change, <strong>Hawa Mahal</strong> stands as a reassuring constant — a living connection to the remarkable civilisation that flourished in <strong>Jaipur</strong> under the stewardship of rulers like <strong>Maharaja Sawai Pratap Singh</strong>. Modern visitors who pass through its gates join a distinguished line of travellers stretching back over <strong>227 years</strong> of history, each finding in this extraordinary palace something that speaks to their own curiosity or historical imagination. Stand across the street for the full facade view. Early morning light makes it glow pink. Allow <strong>1-1.5 Hours</strong> for a visit that will linger long in the memory.</p>",
+        "history": "<h3>A Poet-King's Screen for the Zenana</h3><p>Hawa Mahal was built in <strong>1799 AD by Maharaja Sawai Pratap Singh</strong>, grandson of Jaipur's founder Sawai Jai Singh II. Pratap Singh was a poet and a devoted follower of Krishna, and the design is generally credited to the architect <strong>Lal Chand Ustad</strong>. The building was never meant to be lived in. It was an extension of the women's quarters of the City Palace: a tall screen from which royal women, who observed purdah, could watch festival processions and everyday life on the main street without being seen themselves. Its tapering outline, rising to a point at the centre, is often said to echo the crown worn by Krishna.</p><h3>953 Windows and Almost No Depth</h3><p>The famous front on Hawa Mahal Road, close to Badi Choupad, is a five-storey wall of pink and red sandstone pierced by <strong>953 small jharokhas</strong>, most of them closed with carved stone lattice. Seen from the street it looks like a honeycomb. What surprises visitors once they are inside is how shallow the building is: the upper storeys are little more than narrow galleries running behind the screen, which is why the facade looks so dramatic and the interior so slight. The lattice let breezes pass through while hiding whoever stood behind it, which is where the name 'Palace of Winds' comes from. The pink wash that gives the old city its nickname dates from 1876, when Maharaja Ram Singh II had Jaipur painted to welcome the Prince of Wales.</p><h3>The Entrance Is Not Where You Expect</h3><p>There is no door on the famous front. Many first-time visitors walk up to the facade on Hawa Mahal Road and look for a way in, but the entrance is at the <strong>back of the building, on the City Palace side</strong>; follow the lane around to reach it. You come first into open courtyards at ground level, where the small <strong>museum</strong> is housed. Do not skip it on the way in or out, because it is the only place in the building where you get context for what you are climbing.</p><h3>Ramps Instead of Stairs, Floor by Floor</h3><p>The upper levels are reached by <strong>ramps rather than staircases</strong>, usually explained as a way to let palanquins be carried up. Each storey has its own name. The lower levels include the <strong>Sharad Mandir</strong> and the <strong>Ratan Mandir</strong>, whose windows are set with coloured glass that throws patches of red, green and yellow light across the floor on a sunny morning. Above them are the <strong>Vichitra Mandir</strong>, the <strong>Prakash Mandir</strong> and finally the <strong>Hawa Mandir</strong> at the top. The higher you go, the narrower the passages become, and the last floors can take only a few people at a time. This is where queues form on busy days, so be patient and let people come down before you go up.</p><h3>Looking Out Through the Jharokhas</h3><p>The reward for the climb is the view the royal women once had. Put your eye to the lattice on the upper floors and you look straight down onto the traffic, shops and cycle-rickshaws of the old city, with <strong>Johari Bazaar</strong> about 100 m away and Badi Choupad close by. From the open upper levels you can see over the rooftops to <strong>Jantar Mantar</strong> (400 m) and the <strong>City Palace</strong> (500 m), and on a clear day the walls of Nahargarh Fort along the ridge to the north. The lattice and window frames are old and delicate, so look through them without leaning on them.</p><h3>Morning Light on the Pink Front</h3><p>The facade faces east, so the sun lights it up in the early morning; the best light for photographs is roughly <strong>7–9 AM</strong>. The monument itself opens at <strong>9:00 AM</strong> and closes at <strong>4:30 PM</strong>, every day of the week. That gives you an easy plan: photograph the front from across the road first, then walk round to the rear entrance as the gates open and climb before the tour groups arrive. Entry costs <strong>₹50 for Indians and ₹200 for foreigners</strong>, plus ₹10 for a camera, and the ₹300 composite ticket for Indians covers 7 monuments over 2 days. Allow 1 to 1.5 hours, or around 2 hours if you spend time in the museum. Since Johari Bazaar, Jantar Mantar and the City Palace are all within a few minutes' walk, Hawa Mahal works best as the first stop of a morning on foot in the old city.</p>",
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/East_facade_Hawa_Mahal_Jaipur_from_ground_level_%28July_2022%29_-_img_01.jpg/960px-East_facade_Hawa_Mahal_Jaipur_from_ground_level_%28July_2022%29_-_img_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
         ],
@@ -290,17 +285,20 @@ export const PLACES: Place[] = [
         "district": "Jaipur",
         "designedBy": "Lal Chand Ustad",
         "activities": [
-            "Climbing up the narrow ramps to the top floor",
-            "Taking photos of the facade from the rooftop cafes across the street",
-            "Viewing the beautiful colored glass window reflections",
-            "Exploring the small archeological museum inside"
+            "Photograph the full facade from across Hawa Mahal Road, or from one of the rooftop cafes opposite, in the early-morning light before the 9:00 AM opening.",
+            "Walk round to the rear entrance on the City Palace side and climb the ramps floor by floor up to the Hawa Mandir.",
+            "Watch the coloured glass windows of the Ratan Mandir throw patches of light across the floor on a sunny morning.",
+            "Look down through the lattice jharokhas at the street life of Badi Choupad and Johari Bazaar, the way the royal women once did.",
+            "Spend time in the small museum in the ground-level courtyards before or after the climb.",
+            "Continue on foot to Johari Bazaar (100 m), Jantar Mantar (400 m) and the City Palace (500 m)."
         ],
         "accessibility": [
-            "Ramps are present inside instead of stairs (making climbing easier)",
-            "Narrow entries make wheelchair accessibility difficult on higher floors",
-            "Assistance is recommended for elderly visitors due to steepness"
+            "There are no staircases to the upper floors; the levels are connected by ramps, which are easier than steps but can be steep in places.",
+            "The ramps and corridors become noticeably narrower on the higher floors, so wheelchair access is realistically limited to the lower levels and courtyards.",
+            "The entrance is at the back of the building, reached by walking round from Hawa Mahal Road; parking is only available nearby, not at the monument itself, so expect a short walk through busy old-city streets.",
+            "Elderly visitors may want a companion on the upper ramps, where space is tight and people are moving in both directions."
         ],
-        "photography": "Photography allowed. Camera fees are minimal (approx ₹10-₹50). Excellent shots can be taken from wind windows and the street opposite.",
+        "photography": "The classic shot of the whole facade is from across Hawa Mahal Road, either at street level or from the rooftop cafes opposite, ideally around 7–9 AM when the morning sun lights the east-facing pink stone. Inside, the coloured glass of the Ratan Mandir and the framed street views through the lattice on the upper floors make the best pictures. A camera ticket costs ₹10; do not lean on the delicate windows to get an angle, and ask at the entrance before using a tripod or doing a professional shoot.",
         "relatedPlaces": [
             "City Palace Jaipur",
             "Jantar Mantar Jaipur",
@@ -308,52 +306,44 @@ export const PLACES: Place[] = [
         ],
         "faqs": [
             {
+                "question": "What are the timings and ticket prices for Hawa Mahal?",
+                "answer": "Hawa Mahal is open every day from 9:00 AM to 4:30 PM. Entry is ₹50 for Indians and ₹200 for foreigners, a camera ticket is ₹10, and the ₹300 composite ticket (Indians) covers 7 monuments over 2 days."
+            },
+            {
+                "question": "Where is the entrance to Hawa Mahal?",
+                "answer": "Not on the famous front. The entrance is at the back of the building on the City Palace side, so walk round from Hawa Mahal Road via the side lane."
+            },
+            {
                 "question": "Are there stairs to climb inside Hawa Mahal?",
-                "answer": "There are no stairs to go up; instead, there are long, narrow ramps (ढालू रास्ते) designed to allow royal women's palanquins to be carried easily."
+                "answer": "No, the upper floors are reached by ramps rather than stairs, commonly said to have been built so palanquins could be carried up. The ramps get narrower and steeper towards the top."
             },
             {
-                "question": "What is the best spot to take a photo of Hawa Mahal?",
-                "answer": "The best spot is from one of the cafes directly opposite the monument across the main road, especially during sunrise when the sun shines on the facade."
+                "question": "Why is Hawa Mahal called the Palace of Winds?",
+                "answer": "Its 953 small latticed windows let breezes flow through the building while hiding anyone standing behind them, so it stayed airy even in the Jaipur summer."
             },
             {
-                "question": "Why is Hawa Mahal called the 'Palace of Winds'?",
-                "answer": "It is named so because of its unique scientific design containing 953 small windows (jharokhas) that create a Venturi effect, blowing cool air throughout the interior during hot summers."
+                "question": "Why was Hawa Mahal built?",
+                "answer": "Maharaja Sawai Pratap Singh built it in 1799 AD as an extension of the City Palace women's quarters, so royal women in purdah could watch processions and street life without being seen."
             },
             {
-                "question": "Is there an entry ticket for Hawa Mahal?",
-                "answer": "Yes, the entry fee is ₹50 for Indian tourists and ₹200 for foreign tourists. Composite tickets are also available."
+                "question": "What is the best spot to photograph Hawa Mahal?",
+                "answer": "From directly across Hawa Mahal Road, either at street level or from one of the rooftop cafes opposite. Go early, around 7–9 AM, when the sun lights up the east-facing facade."
             },
             {
-                "question": "Can we see Hawa Mahal from the inside?",
-                "answer": "Yes, visitors can walk inside, climb to the top floor (Hawa Mandir), and look through the lattice windows to view the bustling street below."
+                "question": "What are the floors inside Hawa Mahal called?",
+                "answer": "The storeys include the Sharad Mandir, the Ratan Mandir with its coloured glass windows, the Vichitra Mandir, the Prakash Mandir and the Hawa Mandir at the top."
             },
             {
-                "question": "How long does it take to see Hawa Mahal?",
-                "answer": "It typically takes about 1 hour to explore the corridors, courtyards, and the small archeological museum inside."
+                "question": "Is the building as big inside as it looks from the street?",
+                "answer": "No. The upper floors are only narrow galleries behind the facade, so the inside feels small and the top levels get crowded quickly with just a few people."
             },
             {
-                "question": "What are the visiting hours for Hawa Mahal?",
-                "answer": "Hawa Mahal is open from 9 AM to 5 PM. Hawa Mahal is open all days of the week. It is advisable to visit early in the morning to avoid crowds and afternoon heat."
+                "question": "How long should I spend at Hawa Mahal?",
+                "answer": "Plan 1 to 1.5 hours to climb all the floors, or about 2 hours if you also go through the museum. Even a quick visit needs at least 30 minutes."
             },
             {
-                "question": "What is the entry fee at Hawa Mahal?",
-                "answer": "Entry to this place is completely free for all visitors. Children below a certain age are often admitted free of charge. Camera and video charges may apply separately."
-            },
-            {
-                "question": "Is photography allowed at Hawa Mahal?",
-                "answer": "Photography is generally permitted for personal use at Hawa Mahal. However, professional photography, videography, and drone flights may require special permission and an additional fee. Always check at the entrance."
-            },
-            {
-                "question": "Is Hawa Mahal accessible for people with disabilities?",
-                "answer": "Many heritage monuments in Rajasthan have limited accessibility for people with physical disabilities due to their ancient construction. Ramps and elevators may not be available at all sections. Contact the monument administration in advance for specific assistance."
-            },
-            {
-                "question": "Is there a guided tour available at Hawa Mahal?",
-                "answer": "Certified government guides are usually available for hire at the entrance of Hawa Mahal. Audio guides may also be available at major tourist sites. A knowledgeable guide significantly enriches the experience."
-            },
-            {
-                "question": "How do I reach Hawa Mahal?",
-                "answer": "Hawa Mahal is located in Rajasthan, Rajasthan. It is accessible by auto-rickshaw, taxi, or cab-hailing apps like Ola and Uber. The nearest railway station and bus stand will have regular local transport connections to the site."
+                "question": "What can I combine with a visit to Hawa Mahal?",
+                "answer": "Johari Bazaar is about 100 m away, Jantar Mantar 400 m and the City Palace 500 m, so all three can be covered on foot in the same morning."
             }
         ],
         "keywords": [
@@ -382,7 +372,7 @@ export const PLACES: Place[] = [
         "category": "Palace",
         "subcategory": "Royal Palace Complex",
         "description": "City Palace of Jaipur is a stunning royal complex in the heart of the old city, occupying one-seventh of the walled city. It houses museums, courtyards, gardens and the Maharaja's residence. The palace showcases a beautiful blend of Rajput, Mughal and European architecture.",
-        "history": "<p>Rising majestically in <strong>Jaipur</strong>, Rajasthan, <strong>City Palace Jaipur</strong> is a timeless tribute to its founder <strong>Maharaja Sawai Jai Singh II</strong>, who ordered its construction in <strong>1729-1732 AD</strong>. City Palace of Jaipur is a stunning royal complex in the heart of the old city, occupying one-seventh of the walled city. It houses museums, courtyards, gardens and the Maharaja's residence. The palace showcases a beautiful blend of Rajput, Mughal and European architecture. Recognised today as Royal residence of Jaipur Maharaja, one of India's finest palace museums, this remarkable structure has earned its place among the most celebrated destinations in all of India, drawing scholars, historians, and travellers from every corner of the globe.</p>\n          \n          <h3>City Palace Jaipur — Rajput-Mughal-European Blend Architecture at Its Finest</h3><p>What makes <strong>City Palace Jaipur</strong> architecturally extraordinary is the way its <strong>Rajput-Mughal-European Blend</strong> design traditions have been applied with such precision and artistry. The builders who worked under the patronage of <strong>Maharaja Sawai Jai Singh II</strong> were masters of their craft — every carved surface, every proportioned arch, and every perfectly planned courtyard speaks of decades of accumulated knowledge in stone-working and spatial design. The result continues to astonish architects and historians even by contemporary standards.</p>\n          \n          <p>The role of <strong>City Palace Jaipur</strong> in shaping Jaipur's cultural and political landscape cannot be overstated. From the moment <strong>Maharaja Sawai Jai Singh II</strong> unveiled it in <strong>1729-1732 AD</strong>, this palace became inseparable from the identity of the entire region. It served as the stage for royal coronations, grand durbars, and important religious ceremonies that defined the rhythms of Rajputana life for centuries. Even in times of conflict, City Palace Jaipur stood firm as a symbol of continuity and cultural resilience.</p>\n          \n          <h3>The Finest Features of City Palace Jaipur</h3><p>The range of extraordinary sights at <strong>City Palace Jaipur</strong> ensures that every visitor carries something unique away with them. The magnificent <strong>Chandra Mahal (7-story palace)</strong> has long been the centrepiece of the entire complex — so remarkable that it alone has been the subject of scholarly studies and artistic tributes for decades. The equally impressive <strong>Mubarak Mahal</strong> showcases a different facet of the <strong>Rajput-Mughal-European Blend</strong> tradition that makes City Palace Jaipur such a rich experience. The <strong>Diwan-e-Khas</strong> rounds off a trio of must-see attractions central to any thorough exploration of this iconic Jaipur landmark.</p>\n          \n          <h3>Planning Your Visit to City Palace Jaipur</h3><p>Today, <strong>City Palace Jaipur</strong> welcomes visitors from across India and around the world who come to experience the enduring magic of Jaipur's most cherished heritage. Combine with Hawa Mahal and Jantar Mantar as they are all walking distance. Plan to spend at least <strong>2-3 Hours</strong> to do justice to everything this remarkable palace has to offer — rushing through would mean missing the countless details that collectively make it one of Rajasthan's greatest treasures.</p>",
+        "history": "<h3>A Palace Planned Together with Jaipur Itself</h3><p>When Maharaja <strong>Sawai Jai Singh II</strong> moved his capital down from the hills of Amber in the late 1720s, he did not add a palace to an existing town. He planned the city and the palace together. The palace complex, built between <strong>1729 and 1732</strong>, sits at the centre of Jaipur's grid of streets and takes up roughly one-seventh of the walled city. The architect <strong>Vidyadhar Bhattacharya</strong>, who worked on the city plan, is usually credited with its arrangement of courtyards opening one into the next.</p><p>Later rulers kept building. What you walk through today is Jai Singh's original core plus additions made over the next two centuries, so Rajput, Mughal and later European details stand side by side. The complex is still a home: the former royal family of Jaipur lives in part of Chandra Mahal, and much of the rest is run as the Maharaja Sawai Man Singh II Museum.</p><h3>Mubarak Mahal: A Reception Hall Turned Textile Gallery</h3><p>The ticketed entrance brings you first into a courtyard with <strong>Mubarak Mahal</strong> at its centre, a compact, heavily carved building put up around 1900 under Maharaja Madho Singh II as a place to receive official guests. Its upper floor now holds the textile and costume gallery: royal robes, Pashmina shawls, Sanganeri block prints and ceremonial garments. Look for the outsized robes associated with <strong>Sawai Madho Singh I</strong>, whom palace tradition remembers as an unusually large man.</p><p>Across the same courtyard is the armoury, where swords, daggers and firearms are displayed in rooms with painted ceilings. Many visitors hurry through it to reach the famous courtyards beyond, but the craftsmanship on the hilts and scabbards is worth ten minutes.</p><h3>The Silver Gangajalis of the Diwan-e-Khas</h3><p>From the first courtyard you pass through <strong>Rajendra Pol</strong>, a gateway guarded by two marble elephants, into the courtyard of the <strong>Diwan-e-Khas</strong>, also called Sarvato Bhadra. This open-sided hall of pink-washed arches was where the ruler met nobles and ministers in private audience.</p><p>Inside stand the two giant sterling-silver urns known as <strong>Gangajalis</strong>. They were made for Maharaja Madho Singh II, a devout Hindu, so that he could carry Ganga water with him when he sailed to England in 1902 for the coronation of King Edward VII. Guinness World Records lists them among the largest objects ever made of silver. Stand beside one and the scale is clear: they are taller than most adults.</p><p>Next to the Diwan-e-Khas is <strong>Sabha Niwas</strong>, the hall of public audience, now a gallery of carpets, manuscripts and miniature paintings under a richly painted ceiling. Photography rules are stricter in some galleries like this one, so check the signs before raising your camera.</p><h3>The Four Seasonal Gates of Pitam Niwas Chowk</h3><p>The inner courtyard, <strong>Pitam Niwas Chowk</strong>, is the part of the palace most people have already seen in photographs. Its four small doorways each stand for a season:</p><ul><li><strong>Peacock Gate</strong> – autumn, with peacocks moulded in relief and painted in deep blues and greens</li><li><strong>Lotus Gate</strong> – summer, decorated with flower and petal patterns</li><li><strong>Green Gate</strong> (also called the Leheriya Gate) – spring</li><li><strong>Rose Gate</strong> – winter, with repeating floral motifs</li></ul><p>This is where crowds build. By late morning there is often a wait to photograph the Peacock Gate without strangers in the frame, so if it matters to you, walk here first and see the galleries afterwards.</p><h3>Chandra Mahal and the Flag and a Quarter</h3><p>Rising on one side of Pitam Niwas Chowk is <strong>Chandra Mahal</strong>, the seven-storey residence of the royal family. Each floor has its own name and character, from mirrored rooms to the small pavilion at the top. Most of the building is private; parts of its interior are shown only on a separately ticketed tour when it is running, so ask at the counter if you want to see inside.</p><p>Look up at the roof. When the head of the family is in residence, the Jaipur flag flies with a smaller quarter-size flag above it. It recalls the title <strong>Sawai</strong>, meaning one and a quarter, which the Mughal emperor Aurangzeb is said to have given the young Jai Singh II.</p><h3>Planning a Visit to the Palace</h3><p>The palace opens at <strong>9:30 AM</strong> and closes at <strong>5:00 PM</strong>, with last entry at 4:30 PM; it is open all days. A night tour runs on Tuesday and Friday evenings on a separate ticket. Entry is <strong>₹200 for Indian adults</strong> and <strong>₹700 for foreign adults</strong> (₹100 and ₹300 for children), museum entry included, and a camera ticket costs ₹200.</p><ul><li>Many group tours visit Amber Fort first and reach the old city later, so the first hour after opening is usually the calmest.</li><li>Allow 2–3 hours; if you want to read every gallery label, plan for about 4.</li><li>A guide adds a great deal here, because little of the palace's family history is written on the walls.</li><li>Jantar Mantar is about 200 m away and Hawa Mahal about 500 m, so the three fit comfortably into one morning on foot. October to March, when days are around 10°C–25°C, is the most comfortable season.</li></ul>",
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Chandra_Mahal%2C_City_Palace%2C_Jaipur%2C_20191218_0951_9043.jpg/960px-Chandra_Mahal%2C_City_Palace%2C_Jaipur%2C_20191218_0951_9043.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
         ],
@@ -474,16 +464,20 @@ export const PLACES: Place[] = [
         "district": "Jaipur",
         "designedBy": "Commissioned under Maharaja Sawai Jai Singh II",
         "activities": [
-            "Exploring the historic architecture and layouts",
-            "Taking scenic photographs of the ancient structures",
-            "Learning about the rich history and royal heritage of the site"
+            "Photograph the Peacock Gate and the three other seasonal doorways in Pitam Niwas Chowk before the late-morning crowds arrive",
+            "Stand beside the two silver Gangajali urns in the Diwan-e-Khas that Madho Singh II took to England in 1902",
+            "Browse royal robes, Pashmina shawls and block-printed textiles in the gallery on the upper floor of Mubarak Mahal",
+            "Study the carved hilts and blades in the armoury before moving on to the inner courtyards",
+            "Check the roof of Chandra Mahal for the flag with the extra quarter-flag, flown when the head of the royal family is in residence",
+            "Join the evening night tour on a Tuesday or Friday (separate ticket) to see the courtyards lit up"
         ],
         "accessibility": [
-            "General paths are accessible for visitors",
-            "Restrooms are available on-site or nearby",
-            "Guidance and assistance available at the ticket counter"
+            "The main route runs through a series of flat, paved courtyards, so most of the ground-level sights, including the Diwan-e-Khas and the Pitam Niwas Chowk gates, can be reached without long climbs.",
+            "Moving between courtyards means passing through gateways that may have raised thresholds or a few steps, and the textile gallery is on the upper floor of Mubarak Mahal, reached by stairs.",
+            "The courtyards are open to the sun with limited shade; in warmer months carry water and plan breaks in the covered halls.",
+            "Restrooms are available within the complex; ask at the ticket counter about the easiest route if you are using a wheelchair or walk with difficulty."
         ],
-        "photography": "Photography is allowed in most areas. Normal camera fees may apply inside the monument.",
+        "photography": "Photography is allowed in the courtyards with a camera ticket of ₹200; some galleries, such as the halls displaying carpets and manuscripts, have their own restrictions, so watch for signs. For the Peacock Gate, stand back near the centre of Pitam Niwas Chowk and shoot straight on, ideally within the first hour of opening before groups fill the frame. The pink arches of the Diwan-e-Khas look best when the morning light is still soft.",
         "relatedPlaces": [
             "Jantar Mantar",
             "Hawa Mahal",
@@ -491,52 +485,44 @@ export const PLACES: Place[] = [
         ],
         "faqs": [
             {
-                "question": "Is entry free for City Palace Jaipur?",
-                "answer": "No, the entry fee is ₹200 for Indians and ₹700 for foreign tourists."
+                "question": "What are the City Palace Jaipur timings and is there a night visit?",
+                "answer": "The palace is open every day from 9:30 AM to 5:00 PM, with last entry at 4:30 PM. A night tour runs on Tuesday and Friday evenings and needs a separate ticket."
             },
             {
-                "question": "What are the opening and closing hours of City Palace Jaipur?",
-                "answer": "City Palace Jaipur is open from 9:30 AM to 5:00 PM. It is open every day of the week."
+                "question": "How much is the City Palace Jaipur ticket?",
+                "answer": "Entry is ₹200 for Indian adults and ₹700 for foreign adults, ₹100 and ₹300 for children, and it includes museum entry. A camera ticket is ₹200."
             },
             {
-                "question": "What is the best season to visit City Palace Jaipur?",
-                "answer": "The best season to visit is during the Winter months (October - March) when the weather is Pleasant, 10°C - 25°C."
+                "question": "Where are the giant silver urns kept and why were they made?",
+                "answer": "The two silver Gangajalis stand inside the Diwan-e-Khas (Sarvato Bhadra). They were made for Maharaja Madho Singh II so he could carry Ganga water with him on his 1902 journey to England for the coronation of King Edward VII."
             },
             {
-                "question": "What are the visiting hours for City Palace Jaipur?",
-                "answer": "City Palace Jaipur is open from 9 AM to 5 PM. City Palace Jaipur is open all days of the week. It is advisable to visit early in the morning to avoid crowds and afternoon heat."
+                "question": "What do the four gates in Pitam Niwas Chowk represent?",
+                "answer": "Each doorway stands for a season: the Peacock Gate for autumn, the Lotus Gate for summer, the Green (Leheriya) Gate for spring and the Rose Gate for winter."
             },
             {
-                "question": "What is the entry fee at City Palace Jaipur?",
-                "answer": "Entry to this place is completely free for all visitors. Children below a certain age are often admitted free of charge. Camera and video charges may apply separately."
+                "question": "Does the royal family still live in City Palace?",
+                "answer": "Yes. The former royal family lives in part of Chandra Mahal, the seven-storey building in the inner courtyard, while much of the rest of the complex is run as a museum."
             },
             {
-                "question": "How long does it take to explore City Palace Jaipur completely?",
-                "answer": "A thorough visit to City Palace Jaipur typically takes around 2-3 Hours. If you are interested in the history and want to explore every section carefully, consider allocating an additional hour."
+                "question": "What does the small extra flag on top of Chandra Mahal mean?",
+                "answer": "When the head of the family is in residence, a quarter-size flag flies above the Jaipur flag. It refers to the title Sawai, meaning one and a quarter, associated with Jai Singh II."
             },
             {
-                "question": "Is photography allowed at City Palace Jaipur?",
-                "answer": "Photography is generally permitted for personal use at City Palace Jaipur. However, professional photography, videography, and drone flights may require special permission and an additional fee. Always check at the entrance."
+                "question": "Can I go inside Chandra Mahal?",
+                "answer": "Most of Chandra Mahal is a private residence. Parts of its interior are shown only on a separately ticketed tour when it is running, so ask at the ticket counter."
             },
             {
-                "question": "Is City Palace Jaipur accessible for people with disabilities?",
-                "answer": "Many heritage monuments in Rajasthan have limited accessibility for people with physical disabilities due to their ancient construction. Ramps and elevators may not be available at all sections. Contact the monument administration in advance for specific assistance."
+                "question": "Which part of City Palace gets the most crowded?",
+                "answer": "Pitam Niwas Chowk, home of the Peacock Gate, fills up from late morning. Go there first if you want clear photos, then see the galleries."
             },
             {
-                "question": "Is there a guided tour available at City Palace Jaipur?",
-                "answer": "Certified government guides are usually available for hire at the entrance of City Palace Jaipur. Audio guides may also be available at major tourist sites. A knowledgeable guide significantly enriches the experience."
+                "question": "Can I combine City Palace with Jantar Mantar and Hawa Mahal on foot?",
+                "answer": "Yes. Jantar Mantar is about 200 m away and Hawa Mahal about 500 m, so all three fit easily into a single morning on foot."
             },
             {
-                "question": "How do I reach City Palace Jaipur?",
-                "answer": "City Palace Jaipur is located in Rajasthan, Rajasthan. It is accessible by auto-rickshaw, taxi, or cab-hailing apps like Ola and Uber. The nearest railway station and bus stand will have regular local transport connections to the site."
-            },
-            {
-                "question": "Is parking available near City Palace Jaipur?",
-                "answer": "A designated parking area is usually available near major tourist attractions in Rajasthan. The parking fee is nominal. It is advisable to arrive early to secure a parking spot, especially during peak season and weekends."
-            },
-            {
-                "question": "Are there food and water facilities available at City Palace Jaipur?",
-                "answer": "Small canteens, tea stalls, or government-approved food courts are available near or inside most major monuments. However, it is always recommended to carry your own water bottle, especially during summer months."
+                "question": "How much time should I keep for City Palace?",
+                "answer": "Two to three hours covers the courtyards and main galleries. Keep about four hours if you want to go through every gallery properly."
             }
         ],
         "keywords": [
@@ -565,7 +551,7 @@ export const PLACES: Place[] = [
         "category": "Heritage",
         "subcategory": "Astronomical Observatory",
         "description": "Jantar Mantar is the world's largest stone astronomical observatory, built in 1734. It contains 19 major astronomical instruments that can measure time, track celestial bodies, and predict eclipses. It remains fully functional and is a UNESCO World Heritage Site.",
-        "history": "<p>Few places in India carry the weight of history as powerfully as <strong>Jantar Mantar Jaipur</strong>, a magnificent heritage in <strong>Jaipur</strong> commissioned by <strong>Maharaja Sawai Jai Singh II</strong> in <strong>1734 AD</strong>. Jantar Mantar is the world's largest stone astronomical observatory, built in 1734. It contains 19 major astronomical instruments that can measure time, track celestial bodies, and predict eclipses. It remains fully functional and is a UNESCO World Heritage Site. Since its inception, this extraordinary structure has stood as a testament to Rajasthan's unparalleled architectural heritage, inviting visitors and scholars to unravel the stories etched into every corridor, courtyard, and carved facade.</p>\n          \n          <h3>The Geometric Stone Structures Legacy at Jantar Mantar Jaipur</h3><p>The <strong>Geometric Stone Structures</strong> architectural language of <strong>Jantar Mantar Jaipur</strong> is immediately apparent to any visitor who passes through its grand entrance. Shaped by the cultural vision of <strong>Maharaja Sawai Jai Singh II</strong>, the monument demonstrates a profound understanding of space, light, and proportion that was centuries ahead of its time. Intricate stone carvings, delicately perforated screens, and thoughtfully positioned water features all contribute to an architectural composition that speaks to both the aesthetic sensibility and practical intelligence of its creators.</p>\n          \n          <p>Few landmarks in Rajasthan carry as rich a historical narrative as <strong>Jantar Mantar Jaipur</strong>. Since its foundation in <strong>1734 AD</strong>, this heritage has stood witness to the rise and fall of empires, the flourishing of arts and trade, and the gradual evolution of <strong>Jaipur</strong> from a medieval stronghold into a vibrant modern city. Successive rulers who added their contributions left not just architectural imprints but also cultural legacies — traditions, artistic styles, and governance practices — that continue to shape the spirit of Jaipur and its people to this day.</p>\n          \n          <h3>Key Attractions at Jantar Mantar Jaipur</h3><p>Among the many wonders at <strong>Jantar Mantar Jaipur</strong>, the <strong>Samrat Yantra (World's Largest Sundial)</strong> consistently stands out as one of the most memorable experiences. The <strong>19 Astronomical Instruments</strong> is equally impressive, offering a window into the extraordinary craftsmanship that defines this monument. Visitors also delight in the opportunity to exploring the historic architecture and layouts, as well as the experience of taking scenic photographs of the ancient structures. These encounters combine to create a visit that is rich in sensory impressions, historical insight, and lasting memories.</p>\n          \n          <h3>Visiting Jantar Mantar Jaipur Today</h3><p>A visit to <strong>Jantar Mantar Jaipur</strong> in <strong>Jaipur</strong> is an experience that resonates long after you leave its precincts. The monument's careful preservation ensures that visitors encounter the same splendours that have awed travellers for centuries, now complemented by modern amenities and expert guided interpretation. Visit with a guide - without explanation the instruments are just stone structures. Allow <strong>1-1.5 Hours</strong> to explore at a comfortable pace — this is a destination where every minute of exploration is richly rewarded.</p>",
+        "history": "<h3>Why Sawai Jai Singh II Built His Instruments in Stone</h3><p><strong>Sawai Jai Singh II</strong> (1688–1743), the ruler who founded Jaipur, was a serious astronomer as well as a statesman. He found that the astronomical tables of his day, both Indian and Persian, no longer matched what could be seen in the sky. His conclusion was that small brass instruments were the problem: they wore out, shifted and were too small to read finely. His answer was to build instruments out of masonry and stone, on a scale large enough that a shadow could be read to fine divisions.</p><p>He built observatories at five places: Delhi, Jaipur, Ujjain, Varanasi and Mathura. The one in Jaipur, completed in <strong>1734</strong> right beside his new palace, is the largest and the best preserved. Its observations fed into a set of astronomical tables Jai Singh dedicated to the Mughal emperor Muhammad Shah, known as the Zij-i Muhammad Shahi. The site's <strong>19</strong> instruments were restored in the early 20th century, and in 2010 Jantar Mantar was inscribed as a UNESCO World Heritage Site.</p><h3>The Samrat Yantra and Its 27-Degree Slope</h3><p>The structure that dominates the courtyard is the <strong>Samrat Yantra</strong>, the supreme instrument, often called the world's largest sundial. Its triangular gnomon rises about 27 metres, and the slope of its long edge is not arbitrary: it is set at the same angle as Jaipur's latitude, roughly 27 degrees, so that the edge points at the celestial north pole and runs parallel to the Earth's axis.</p><p>On each side of the gnomon a huge curved quadrant is marked with time divisions. In the morning the shadow falls on the western quadrant, in the afternoon on the eastern one, and it creeps visibly along the markings while you watch. Do not expect it to agree with your phone. The sundial shows local solar time, and because Jaipur lies well west of the meridian used for Indian Standard Time, its solar time runs behind IST by roughly half an hour, with the gap shifting through the year. A guide will show you how the correction is worked out. A smaller instrument built on the same principle, the <strong>Laghu Samrat Yantra</strong>, lets you see the same effect at close range.</p><h3>Jai Prakash Yantra: A Map of the Sky Sunk into the Ground</h3><p>The <strong>Jai Prakash Yantra</strong>, named after Jai Singh himself, consists of two hollow hemispheres set into the ground, each like a giant bowl. Their inner surfaces are carved with lines that form an upside-down map of the sky. Wires stretched across the rim carry a small ring, and the ring's shadow on the marked surface shows the sun's position. The two bowls are complementary halves: where one has a gap for an observer to walk and take readings, the other has marked surface, so between them the whole sky is covered.</p><h3>Twelve Rashivalaya Instruments for Twelve Zodiac Signs</h3><p>Grouped together near the Samrat Yantra are the <strong>Rashivalaya Yantras</strong>, twelve smaller instruments, one for each sign of the zodiac. Each is tilted at a different angle, because each was designed to be used at the moment its own sign crossed the meridian. They show how closely astronomy and astrology were tied together at Jai Singh's court. Many visitors make a point of finding the one for their own sign.</p><p>Other instruments worth finding:</p><ul><li><strong>Ram Yantra</strong> – a pair of open cylindrical structures used to measure the altitude and direction of a celestial body</li><li><strong>Narivalaya Yantra</strong> – a round dial with two faces, one facing north and one south, each used during a different half of the year</li><li><strong>Dhruva Darshak Pattika</strong> – a sloping stone strip used to locate the pole star</li><li><strong>Chakra Yantra</strong> – large metal rings used to find a celestial body's position against the celestial equator</li></ul><h3>Reading the Shadows: How to Plan Your Visit</h3><p>Jantar Mantar stands just across the lane from City Palace, about 200 m away, with Hawa Mahal about 400 m and Johari Bazaar about 300 m. It is open every day from <strong>9:00 AM to 4:30 PM</strong>. Tickets are <strong>₹50 for Indian visitors</strong> and <strong>₹200 for foreign visitors</strong>, with no charge listed for children, and a camera ticket is ₹30.</p><ul><li><strong>Hire a guide or read up first.</strong> Without an explanation the instruments look like abstract stone sculpture; with one, each becomes a working tool.</li><li><strong>Go on a sunny day.</strong> Almost everything here works by shadow, so a clear sky matters far more than the time of day. Under heavy cloud the sundials do nothing.</li><li><strong>Expect sun and stone.</strong> The courtyard is open with very little shade, and the stone reflects heat; mornings are easier, especially outside the October–March season.</li><li><strong>Plan 1 to 1.5 hours.</strong> 45 minutes covers the main instruments; allow up to 2 hours if astronomy is your interest.</li></ul><p>Since City Palace is next door, most visitors see the two together: an early start at the palace when it opens, then Jantar Mantar while the shadows are still sharp.</p>",
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Jantar_Mantar_at_Jaipur.jpg/960px-Jantar_Mantar_at_Jaipur.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
         ],
@@ -652,16 +638,19 @@ export const PLACES: Place[] = [
         "district": "Jaipur",
         "designedBy": "Commissioned under Maharaja Sawai Jai Singh II",
         "activities": [
-            "Exploring the historic architecture and layouts",
-            "Taking scenic photographs of the ancient structures",
-            "Learning about the rich history and royal heritage of the site"
+            "Watch the shadow of the Samrat Yantra move along its marked quadrant and compare the sundial's local time with Indian Standard Time",
+            "Find the Rashivalaya instrument for your own zodiac sign among the twelve tilted dials",
+            "Look into the two sunken bowls of the Jai Prakash Yantra and trace the ring's shadow on the carved sky map",
+            "Compare the north and south faces of the Narivalaya Yantra and work out which one is in use in the current season",
+            "Walk across the lane to City Palace, about 200 m away, to see the palace built by the same ruler"
         ],
         "accessibility": [
-            "General paths are accessible for visitors",
-            "Restrooms are available on-site or nearby",
-            "Guidance and assistance available at the ticket counter"
+            "The observatory is a single, largely flat open courtyard, so the instruments can be viewed from ground level without climbing.",
+            "Paths between instruments are a mix of paved walkways and open ground, and some instruments have low edges and steps around their bases; take care when walking near the sunken Jai Prakash and Ram Yantra structures.",
+            "There is very little shade across the courtyard and the stone reflects heat, so carry water and a hat, especially outside the October–March season.",
+            "Restrooms are available on site, and parking is nearby rather than at the gate, so expect a short walk through busy old-city streets."
         ],
-        "photography": "Photography is allowed in most areas. Normal camera fees may apply inside the monument.",
+        "photography": "A camera ticket costs ₹30. Morning sunlight gives the strongest shadow lines across the Samrat Yantra and the Jai Prakash bowls; a low angle from the base of the Samrat Yantra looking up its staircase conveys the 27-metre height best. Visitors are generally not allowed to climb on the instruments, so shoot from the paths and avoid stepping on the marked surfaces.",
         "relatedPlaces": [
             "City Palace",
             "Hawa Mahal",
@@ -669,52 +658,44 @@ export const PLACES: Place[] = [
         ],
         "faqs": [
             {
-                "question": "Is entry free for Jantar Mantar Jaipur?",
-                "answer": "No, the entry fee is ₹50 for Indians and ₹200 for foreign tourists."
+                "question": "What are the Jantar Mantar Jaipur timings?",
+                "answer": "Jantar Mantar is open every day from 9:00 AM to 4:30 PM."
             },
             {
-                "question": "What are the opening and closing hours of Jantar Mantar Jaipur?",
-                "answer": "Jantar Mantar Jaipur is open from 9:00 AM to 4:30 PM. It is open every day of the week."
+                "question": "How much is the Jantar Mantar Jaipur ticket?",
+                "answer": "Entry is ₹50 for Indian visitors and ₹200 for foreign visitors, with no charge listed for children. A camera ticket costs ₹30."
             },
             {
-                "question": "What is the best season to visit Jantar Mantar Jaipur?",
-                "answer": "The best season to visit is during the Winter months (October - March) when the weather is Pleasant."
+                "question": "How tall is the Samrat Yantra and why is it tilted?",
+                "answer": "Its gnomon rises about 27 metres. The long edge is set at Jaipur's latitude, roughly 27 degrees, so it points to the celestial north pole and runs parallel to the Earth's axis."
             },
             {
-                "question": "What are the visiting hours for Jantar Mantar Jaipur?",
-                "answer": "Jantar Mantar Jaipur is open from 9 AM to 5 PM. Jantar Mantar Jaipur is open all days of the week. It is advisable to visit early in the morning to avoid crowds and afternoon heat."
+                "question": "Why doesn't the sundial time match my phone?",
+                "answer": "The Samrat Yantra shows local solar time. Jaipur lies west of the meridian used for Indian Standard Time, so solar time here runs behind IST by roughly half an hour, and the gap changes slightly through the year."
             },
             {
-                "question": "What is the entry fee at Jantar Mantar Jaipur?",
-                "answer": "Entry to this place is completely free for all visitors. Children below a certain age are often admitted free of charge. Camera and video charges may apply separately."
+                "question": "What are the Rashivalaya Yantras?",
+                "answer": "They are twelve instruments, one for each zodiac sign, each tilted at a different angle so it could be used when its sign crossed the meridian. Many visitors look for the one matching their own sign."
             },
             {
-                "question": "How long does it take to explore Jantar Mantar Jaipur completely?",
-                "answer": "A thorough visit to Jantar Mantar Jaipur typically takes around 1-1.5 Hours. If you are interested in the history and want to explore every section carefully, consider allocating an additional hour."
+                "question": "How many observatories did Sawai Jai Singh II build?",
+                "answer": "He built five, at Delhi, Jaipur, Ujjain, Varanasi and Mathura. The Jaipur observatory, completed in 1734, is the largest and best preserved."
             },
             {
-                "question": "Is photography allowed at Jantar Mantar Jaipur?",
-                "answer": "Photography is generally permitted for personal use at Jantar Mantar Jaipur. However, professional photography, videography, and drone flights may require special permission and an additional fee. Always check at the entrance."
+                "question": "Is it worth visiting Jantar Mantar on a cloudy day?",
+                "answer": "Less so. Almost every instrument works by casting a shadow, so on an overcast day you will see the structures but not how they work."
             },
             {
-                "question": "Is Jantar Mantar Jaipur accessible for people with disabilities?",
-                "answer": "Many heritage monuments in Rajasthan have limited accessibility for people with physical disabilities due to their ancient construction. Ramps and elevators may not be available at all sections. Contact the monument administration in advance for specific assistance."
+                "question": "Do I need a guide at Jantar Mantar?",
+                "answer": "It is strongly recommended. Guides are available at the site, and without an explanation the instruments are hard to make sense of."
             },
             {
-                "question": "Is there a guided tour available at Jantar Mantar Jaipur?",
-                "answer": "Certified government guides are usually available for hire at the entrance of Jantar Mantar Jaipur. Audio guides may also be available at major tourist sites. A knowledgeable guide significantly enriches the experience."
+                "question": "When did Jantar Mantar become a UNESCO World Heritage Site?",
+                "answer": "Jantar Mantar was inscribed on the UNESCO World Heritage List in 2010."
             },
             {
-                "question": "How do I reach Jantar Mantar Jaipur?",
-                "answer": "Jantar Mantar Jaipur is located in Jaipur, Rajasthan. It is accessible by auto-rickshaw, taxi, or cab-hailing apps like Ola and Uber. The nearest railway station and bus stand will have regular local transport connections to the site."
-            },
-            {
-                "question": "Is parking available near Jantar Mantar Jaipur?",
-                "answer": "A designated parking area is usually available near major tourist attractions in Rajasthan. The parking fee is nominal. It is advisable to arrive early to secure a parking spot, especially during peak season and weekends."
-            },
-            {
-                "question": "Are there food and water facilities available at Jantar Mantar Jaipur?",
-                "answer": "Small canteens, tea stalls, or government-approved food courts are available near or inside most major monuments. However, it is always recommended to carry your own water bottle, especially during summer months."
+                "question": "How long does a visit to Jantar Mantar take?",
+                "answer": "About 45 minutes covers the main instruments, and 1 to 1.5 hours is ideal. Keep up to 2 hours if you are keen on astronomy."
             }
         ],
         "keywords": [
@@ -743,7 +724,7 @@ export const PLACES: Place[] = [
         "category": "Fort",
         "subcategory": "Hill Fort",
         "description": "Nahargarh Fort stands on the edge of the Aravalli Hills offering the most spectacular panoramic views of Jaipur city. Known as the 'Abode of Tigers', it is a popular viewpoint for sunset and night city views. The fort was never attacked in its history.",
-        "history": "<p>When <strong>Maharaja Sawai Jai Singh II</strong> commissioned the construction of <strong>Nahargarh Fort</strong> in <strong>1734 AD</strong>, the ambition was to create a monument that would reflect the power and cultural sophistication of Jaipur for generations to come. Nahargarh Fort stands on the edge of the Aravalli Hills offering the most spectacular panoramic views of Jaipur city. Known as the 'Abode of Tigers', it is a popular viewpoint for sunset and night city views. The fort was never attacked in its history. Centuries later, this vision stands magnificently fulfilled — Nahargarh Fort now welcomes hundreds of thousands of visitors annually who come to experience the extraordinary fusion of history, art, and architecture that defines this incomparable landmark.</p>\n          \n          <h3>Structural Wonders of Nahargarh Fort</h3><p>The <strong>Rajputana (Stone)</strong> heritage visible throughout <strong>Nahargarh Fort</strong> represents one of Rajasthan's finest contributions to world architecture. Commissioned by <strong>Maharaja Sawai Jai Singh II</strong> in <strong>1734 AD</strong>, this fort was designed not merely as a functional space but as an architectural statement — a declaration in stone of the sophistication and cultural refinement of Jaipur's ruling dynasty. The craftsmanship in every corner reflects the extraordinary talent of artisans who were drawn from across Rajputana to contribute their finest skills to this ambitious royal project.</p>\n          \n          <p>Through the centuries, <strong>Nahargarh Fort</strong> has witnessed the full arc of Rajasthan's history — periods of great prosperity, times of political upheaval, and the gradual transformation of Jaipur from a medieval royal capital into a modern metropolis. The fort served as the backdrop for countless significant events and royal ceremonies that shaped the destiny of the region. Its walls carry the silent memory of rulers, nobles, and common people whose lives intersected with this remarkable landmark across many generations.</p>\n          \n          <h3>Must-See Features of Nahargarh Fort</h3><p>No visit to <strong>Nahargarh Fort</strong> is complete without experiencing its most iconic features. The <strong>Panoramic Jaipur City Views</strong> is widely regarded as the crown jewel of the entire complex, leaving countless visitors speechless with its beauty and craftsmanship. Equally remarkable is the <strong>Madhavendra Bhawan (12 Queen Suites)</strong>, which showcases the extraordinary technical skill and artistic vision that <strong>Maharaja Sawai Jai Singh II</strong> inspired in the craftsmen of Jaipur. The unforgettable experience of exploring the historic architecture and layouts adds yet another dimension to what is already a deeply enriching visit.</p>\n          \n          <h3>Your Nahargarh Fort Experience Awaits</h3><p>The heritage authorities responsible for <strong>Nahargarh Fort</strong> have worked diligently to ensure visitors receive a world-class experience honouring both the monument's historical importance and the expectations of modern tourism. Visit just before sunset at 4:30-5:00 PM for the most breathtaking views of Jaipur. For those wishing to engage most deeply with its history and architecture, guided tours by certified local experts are available and strongly recommended. Plan your visit for <strong>2-3 Hours</strong> and bring a sense of curiosity — Nahargarh Fort consistently rewards those who look closely and ask questions.</p>",
+        "history": "<h3>Sudarshangarh: A Lookout for the New Capital</h3><p>In the 1720s Maharaja Sawai Jai Singh II began moving his court down from Amber to the plain where he was laying out Jaipur. A city built on open ground needed eyes on the ridge above it, and in 1734 he finished a fort on the crest of the Aravallis directly north of the new streets. It was first called <strong>Sudarshangarh</strong>. Together with Jaigarh, further along the same ridge and linked to it by a wall about 1 km long, it closed the hills behind the capital. Its walls run down the slope to meet the walled city's own fortifications, and from the ramparts you can still trace that line.</p><p>Nahargarh never had to withstand a siege. Its history is quieter: in the 18th century it was the setting for treaties with the Maratha forces who were fighting Jaipur, and during the 1857 uprising Sawai Ram Singh II sent the Europeans living in the city, including the wife of the British Resident, up to the fort for their safety.</p><h3>The Legend of Nahar Singh Bhomia</h3><p>Nahargarh is often translated as 'abode of tigers', but the story told on the ridge is about a man, not an animal. According to local legend, the spirit of a Rathore prince named Nahar Singh Bhomia claimed this hilltop, and whatever the masons built by day was found undone by morning. The work went on only after a small shrine was raised for him within the fort and the fort took his name. The shrine is still there, and you will often see Jaipur families stopping to pray at it before they head for the viewpoints.</p><h3>Madhavendra Bhawan and Its Matching Queens' Suites</h3><p>Most of what you walk through today is later than Jai Singh's walls. Sawai Ram Singh II extended the fort in 1868, and between 1883 and 1892 Sawai Madho Singh II added <strong>Madhavendra Bhawan</strong>, a two-storey palace built as a set of matching suites for the queens, with the Maharaja's own apartment at the head. The suites repeat the same plan around the courtyards, and corridors on the upper level connect them to the king's rooms. Guides like to say this let the king visit any queen without the others knowing; treat that as palace lore. What is certain is the decoration: painted floral panels and frescoes on lime plaster, arched openings and small windows that frame slices of the city below. Walk the upper corridor slowly. Because the suites look so alike, it is easy to lose track of which one you are in, which tells you something about how the palace was meant to work.</p><h3>The Stepwell, the Wax Museum and the Rooftop Tables</h3><p>Near the parking area a large stepwell drops in tiers of stone steps to the water level. Many Indian visitors recognise it straight away from the 2006 film <strong>Rang De Basanti</strong>, and it is one of the most photographed corners of the fort. Close by is the Jaipur Wax Museum, a newer addition that is run separately and charges its own ticket, so ask at its counter rather than assuming the fort ticket covers it. The restaurant and cafe can be used without a fort ticket, which is why the terraces stay busy long after the palace rooms have shut.</p><h3>Getting Up the Ridge</h3><p>The fort is about 6 km from the city centre, but the last stretch is all climbing. The motor road leaves the Amber road and winds up the back of the ridge in tight, narrow bends; drive slowly, use your horn on blind corners and expect heavy two-wheeler traffic in the evening, when everyone heads up for sunset and comes down in the dark. Vehicle entry costs ₹50 extra. Fit walkers sometimes take the old footpath that climbs from the walled-city side instead; it is steep and exposed, so attempt it only in the cool of the morning and with water.</p><h3>Planning Around the Light</h3><p>The palace and ticketed areas are open <strong>10:00 AM to 5:30 PM</strong>, every day. Entry is ₹50 for Indians and ₹200 for foreigners, children enter free, and a camera costs ₹30. The road itself stays open until late in the evening and needs no ticket, so the smartest plan is to see Madhavendra Bhawan in the afternoon and then settle onto the ramparts around <strong>4:30 to 5:00 PM</strong>. From there you watch the sun drop over the hills while the grid of Jaipur below turns gold, then switches to lights. Allow at least an hour, two to three hours for a relaxed visit, and four to five if you want to stay on for dinner.</p><ul><li>October to March is the comfortable season, with days around 10°C to 25°C; summer afternoons on the bare stone are punishing.</li><li>Weekend evenings are the most crowded, both on the road and at the sunset spots; a weekday visit is noticeably calmer.</li><li>Jaigarh is 1 km away along the ridge and Amber Fort 8 km, so the three hill forts fit into one long day, with Nahargarh saved for last for the sunset. Jal Mahal, 4 km away, is a quick stop on the way down.</li></ul>",
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Nahargarh_13.jpg/960px-Nahargarh_13.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
         ],
@@ -834,16 +815,20 @@ export const PLACES: Place[] = [
         "district": "Jaipur",
         "designedBy": "Commissioned under Maharaja Sawai Jai Singh II",
         "activities": [
-            "Exploring the historic architecture and layouts",
-            "Taking scenic photographs of the ancient structures",
-            "Learning about the rich history and royal heritage of the site"
+            "Claim a spot on the city-facing ramparts around 4:30 PM, watch the sunset, and stay as Jaipur's street grid lights up below",
+            "Walk the upper corridors of Madhavendra Bhawan that link the matching queens' suites to the Maharaja's apartment, and look closely at the painted plaster panels",
+            "Look down into the tiered stepwell near the parking area, the one seen in the film Rang De Basanti",
+            "Stop at the small shrine of Nahar Singh Bhomia, the spirit the fort is named after in local legend",
+            "Have an evening meal or tea at the rooftop restaurant or cafe, which you can use without a fort ticket",
+            "Continue 1 km along the ridge to Jaigarh Fort, or plan a full hill-fort day with Amber Fort and end it here"
         ],
         "accessibility": [
-            "General paths are accessible for visitors",
-            "Restrooms are available on-site or nearby",
-            "Guidance and assistance available at the ticket counter"
+            "The fort sits on a ridge reached by a narrow, steep road with sharp bends; most visitors come up by car, taxi or two-wheeler, and walking up from the city is a strenuous climb.",
+            "Madhavendra Bhawan is two storeys high and the upper corridors and terraces are reached only by stone stairs; floors are old and uneven in places, with raised thresholds between rooms.",
+            "The ramparts and viewpoints have uneven stone surfaces and low parapets in places, so keep children close, especially in the dark after sunset.",
+            "The parking area, stepwell and some courtyards are at a more manageable level, so visitors with limited mobility can still enjoy the views and part of the fort with a companion's help."
         ],
-        "photography": "Photography is allowed in most areas. Normal camera fees may apply inside the monument.",
+        "photography": "For the classic shot of Jaipur spread out below, stand on the ramparts facing the city in the last hour before sunset, then stay on for the blue-hour and night view as the lights come on. Madhavendra Bhawan's corridors photograph best in soft afternoon light, when the arches frame the painted walls, and the stepwell is easiest to shoot when the sun is high enough to light the lower steps. A camera ticket costs ₹30; on weekend evenings the best rampart spots fill up early, so arrive before 4:30 PM if you want space for a tripod.",
         "relatedPlaces": [
             "Jaigarh Fort",
             "Amber Fort",
@@ -851,52 +836,44 @@ export const PLACES: Place[] = [
         ],
         "faqs": [
             {
-                "question": "Is entry free for Nahargarh Fort?",
-                "answer": "No, the entry fee is ₹50 for Indians and ₹200 for foreign tourists."
+                "question": "Why is it called Nahargarh?",
+                "answer": "The name is often read as 'abode of tigers', but local legend links it to Nahar Singh Bhomia, a Rathore prince whose spirit is said to have disrupted construction until a shrine was built for him and the fort was named after him. The fort was originally called Sudarshangarh."
             },
             {
-                "question": "What are the opening and closing hours of Nahargarh Fort?",
-                "answer": "Nahargarh Fort is open from 10:00 AM to 5:30 PM. It is open every day of the week."
+                "question": "How much is the entry ticket for Nahargarh Fort?",
+                "answer": "Entry is ₹50 for Indians and ₹200 for foreigners, and children enter free. A camera costs ₹30 and vehicle entry is ₹50 extra."
             },
             {
-                "question": "What is the best season to visit Nahargarh Fort?",
-                "answer": "The best season to visit is during the Winter months (October - March) when the weather is Pleasant, 10°C - 25°C."
+                "question": "The fort closes at 5:30 PM. Can I still watch the sunset and night view?",
+                "answer": "Yes. The fort's ticketed areas are open 10:00 AM to 5:30 PM every day, but the road up stays open until late evening and needs no ticket. The restaurant and cafe can also be used without a fort ticket, which is why many people come for sunset and stay for dinner."
             },
             {
-                "question": "What are the visiting hours for Nahargarh Fort?",
-                "answer": "Nahargarh Fort is open from 9 AM to 5 PM. Nahargarh Fort is open all days of the week. It is advisable to visit early in the morning to avoid crowds and afternoon heat."
+                "question": "Was Nahargarh Fort ever attacked?",
+                "answer": "No, it never came under siege. It was the scene of treaties with the Marathas in the 18th century, and in 1857 Sawai Ram Singh II sheltered the city's European residents here during the uprising."
             },
             {
-                "question": "What is the entry fee at Nahargarh Fort?",
-                "answer": "Entry to this place is completely free for all visitors. Children below a certain age are often admitted free of charge. Camera and video charges may apply separately."
+                "question": "What is Madhavendra Bhawan?",
+                "answer": "It is the palace inside the fort, built by Sawai Madho Singh II between 1883 and 1892 as a set of matching suites for the queens, with the Maharaja's apartment at the head. Upper-floor corridors link the suites, and the walls carry painted plaster decoration."
             },
             {
-                "question": "How long does it take to explore Nahargarh Fort completely?",
-                "answer": "A thorough visit to Nahargarh Fort typically takes around 2-3 Hours. If you are interested in the history and want to explore every section carefully, consider allocating an additional hour."
+                "question": "Where is the Rang De Basanti stepwell?",
+                "answer": "It is the large tiered stepwell close to the parking area at Nahargarh. It was used as a location in the 2006 film and is one of the fort's most photographed spots."
             },
             {
-                "question": "Is photography allowed at Nahargarh Fort?",
-                "answer": "Photography is generally permitted for personal use at Nahargarh Fort. However, professional photography, videography, and drone flights may require special permission and an additional fee. Always check at the entrance."
+                "question": "Is the Wax Museum included in the fort ticket?",
+                "answer": "No, the Jaipur Wax Museum at Nahargarh is run separately and charges its own ticket, so check prices at its counter."
             },
             {
-                "question": "Is Nahargarh Fort accessible for people with disabilities?",
-                "answer": "Many heritage monuments in Rajasthan have limited accessibility for people with physical disabilities due to their ancient construction. Ramps and elevators may not be available at all sections. Contact the monument administration in advance for specific assistance."
+                "question": "How far is Nahargarh from Jaigarh and Amber Fort?",
+                "answer": "Jaigarh Fort is about 1 km away and connected by a wall along the ridge, and Amber Fort is 8 km away. Many visitors see Amber and Jaigarh first and finish at Nahargarh for sunset."
             },
             {
-                "question": "Is there a guided tour available at Nahargarh Fort?",
-                "answer": "Certified government guides are usually available for hire at the entrance of Nahargarh Fort. Audio guides may also be available at major tourist sites. A knowledgeable guide significantly enriches the experience."
+                "question": "Is the road up to Nahargarh difficult to drive?",
+                "answer": "It is narrow and winding with several sharp bends, and it gets busy with two-wheelers around sunset. Drive slowly, especially on the way down after dark."
             },
             {
-                "question": "How do I reach Nahargarh Fort?",
-                "answer": "Nahargarh Fort is located in Rajasthan, Rajasthan. It is accessible by auto-rickshaw, taxi, or cab-hailing apps like Ola and Uber. The nearest railway station and bus stand will have regular local transport connections to the site."
-            },
-            {
-                "question": "Is parking available near Nahargarh Fort?",
-                "answer": "A designated parking area is usually available near major tourist attractions in Rajasthan. The parking fee is nominal. It is advisable to arrive early to secure a parking spot, especially during peak season and weekends."
-            },
-            {
-                "question": "Are there food and water facilities available at Nahargarh Fort?",
-                "answer": "Small canteens, tea stalls, or government-approved food courts are available near or inside most major monuments. However, it is always recommended to carry your own water bottle, especially during summer months."
+                "question": "How much time should I plan for Nahargarh?",
+                "answer": "One hour covers the viewpoints, but two to three hours lets you see Madhavendra Bhawan and the stepwell properly. If you stay for sunset and dinner, plan for four to five hours."
             }
         ],
         "keywords": [
@@ -925,7 +902,7 @@ export const PLACES: Place[] = [
         "category": "Museum",
         "subcategory": "State Museum",
         "description": "Albert Hall Museum is Rajasthan's oldest museum, housed in a stunning Indo-Saracenic building in Ram Niwas Garden. It contains an impressive collection of paintings, ivory work, stone sculpture, metal artifacts, crystal works, natural specimens and a famous Egyptian mummy.",
-        "history": "<p><strong>Albert Hall Museum</strong> is one of <strong>Jaipur</strong>'s most celebrated museums, built in <strong>1876-1887 AD</strong> by <strong>Sir Samuel Swinton Jacob</strong>. Albert Hall Museum is Rajasthan's oldest museum, housed in a stunning Indo-Saracenic building in Ram Niwas Garden. It contains an impressive collection of paintings, ivory work, stone sculpture, metal artifacts, crystal works, natural specimens and a famous Egyptian mummy. Its construction marked a defining chapter in Rajasthan's architectural history, establishing Jaipur as an enduring centre of power, culture, and artistic brilliance that would captivate visitors for centuries to come.</p>\n          \n          <h3>Architectural Brilliance of Albert Hall Museum</h3><p>The <strong>Indo-Saracenic</strong> style that defines <strong>Albert Hall Museum</strong> is one of its most captivating characteristics. Every element — from soaring gateways and intricately carved pillars to domed pavilions and ornate inner chambers — reflects the sophisticated design principles that <strong>Sir Samuel Swinton Jacob</strong> brought to life in Jaipur. The seamless integration of diverse architectural traditions gives Albert Hall Museum a visual depth that rewards careful observation, revealing new layers of artistry with every visit to this extraordinary museum.</p>\n          \n          <p>The historical significance of <strong>Albert Hall Museum</strong> extends far beyond its architectural beauty. During its heyday, this museum in <strong>Jaipur</strong> functioned as a dynamic hub of political power, cultural patronage, and vibrant social life. Courts within its walls made decisions that impacted thousands; festivals celebrated in its courtyards reflected the rich traditions of Rajputana; and diplomatic meetings conducted in its grand halls shaped relationships between powerful kingdoms across the Indian subcontinent.</p>\n          \n          <h3>Highlights of a Visit to Albert Hall Museum</h3><p>A visit to <strong>Albert Hall Museum</strong> in Jaipur offers a succession of remarkable experiences that paint a vivid picture of Rajasthan's glorious heritage. The <strong>Egyptian Mummy</strong> alone justifies the journey — its intricate details and sheer visual impact have made it one of the most photographed features in all of Rajasthan. The <strong>Rajasthani Miniature Paintings</strong> provides yet another unforgettable moment, while the chance to exploring the historic architecture and layouts gives visitors a direct, personal connection to the living history of this extraordinary place.</p>\n          \n          <h3>Making the Most of Albert Hall Museum</h3><p>For travellers seeking an authentic encounter with Rajasthan's royal heritage, <strong>Albert Hall Museum</strong> in <strong>Jaipur</strong> is an unmissable destination. The monument has been thoughtfully managed to balance accessibility with conservation, ensuring that the craftsmanship of <strong>1876-1887 AD</strong> remains as impactful today as when <strong>Sir Samuel Swinton Jacob</strong> first presented it to the world. Visit at night when the building is beautifully illuminated - one of Jaipur's most photogenic sights. A recommended visit of <strong>2 Hours</strong> gives ample time to appreciate both grand architectural gestures and subtle artistic details.</p>",
+        "history": "<h3>A Foundation Stone Laid Before Anyone Knew Its Purpose</h3><p>The building owes its name to a royal visit. In 1876 Albert Edward, Prince of Wales, came to Jaipur during the reign of Sawai Ram Singh II and laid the foundation stone of a hall to be named after him. What the hall would actually hold was left open for some time; a town hall was one of the ideas discussed. The design was entrusted to <strong>Samuel Swinton Jacob</strong>, the engineer who shaped much of Jaipur's public building in the late 19th century, and construction ran from 1876 to 1887.</p><p>The push to turn it into a museum came from <strong>Thomas Holbein Hendley</strong>, a surgeon in the service of the Jaipur state who had organised the Jaipur Exhibition of 1883 and wanted the region's crafts collected, preserved and shown to the people who made them. The museum opened in 1887, in the time of Sawai Madho Singh II, and that makes it the oldest museum in Rajasthan. Much of what you see in the cases today, from brassware to pottery to textiles, reflects that original idea of recording the skills of local workshops.</p><h3>Why a Museum Ended Up in Ram Niwas Garden</h3><p>Before the museum, there was the garden. Sawai Ram Singh II laid out <strong>Ram Niwas Garden</strong> in 1868, partly as famine-relief work, just south of the walled city. Placing the new hall in the middle of it gave Jaipur a public building set among lawns and trees rather than packed into the bazaar streets, and the same garden now also holds the Jaipur Zoo, right next door. That setting explains how the museum is used today: during the day it is a quiet visit, but in the evening the open square in front fills with families, pigeon-feeders and street vendors, and the building becomes a backdrop as much as a destination.</p><h3>Reading the Indo-Saracenic Facade</h3><p>Jacob's design is a textbook example of the <strong>Indo-Saracenic</strong> style that British engineers used across India in this period. Stand in the square and look up: the outline is crowded with domed chhatris, the facade is lined with cusped arches and deep verandas, and projecting balconies echo the jharokhas of Rajput palaces. Inside, the plan is far more European, with galleries arranged around open courtyards, and the corridors carry painted decoration that is worth a look between the exhibits. Notice how the verandas keep direct sunlight off the gallery walls, a practical choice for a building meant to hold paintings and textiles.</p><h3>Tutu, the Mummy in the Basement</h3><p>The exhibit almost everyone asks for is the <strong>Egyptian mummy</strong>, brought to Jaipur from Egypt in the late 19th century. The museum's labels identify her as Tutu, a woman from Akhmim of the Ptolemaic period. She lies in a glass case in a lower-level gallery along with her painted coffin, and the panels around the case explain the mummification process. Because it is the star attraction, this small room is where crowds build, especially at midday and on holidays; if it is packed, finish the upper galleries first and come back to it.</p><h3>Galleries Worth Slowing Down For</h3><p>It is tempting to see the mummy and leave, but the rest of the collection is the real reason the museum was built. Spend time on:</p><ul><li><strong>Rajasthani miniature paintings</strong>, where you can compare court styles side by side.</li><li><strong>Ivory carvings</strong> and <strong>metal artefacts</strong>, including brass and enamel work from Jaipur's own workshops.</li><li>Stone sculpture, crystal works and arms and armour, along with pottery and textiles.</li><li>The natural-history specimens and a series of small clay figures showing yoga postures, which children usually enjoy.</li></ul><p>Do not skip the ground-floor galleries on the way in; many visitors rush past them to reach the mummy and miss some of the strongest pieces. The museum also has a Durbar Hall with a carpet collection, which includes a celebrated Persian garden carpet from the 17th century.</p><h3>Day Visit or Night Viewing?</h3><p>The museum is open every day from <strong>9:00 AM to 5:00 PM</strong>. Tickets are ₹40 for Indian adults and ₹20 for Indian children, ₹300 for foreign adults and ₹150 for foreign children, and a camera costs ₹50. On Tuesday, Thursday and Saturday there is also a <strong>night viewing from 7:00 PM to 10:00 PM</strong>, with a separate ₹100 ticket. Allow at least an hour; two hours is comfortable and three if you read the labels.</p><p>The best plan for many people is to do both: see the galleries in the morning when they are calmer, then return after dark, when the whole facade is lit and the square in front turns into one of Jaipur's liveliest evening spots. The museum is about 2 km from the city centre and from Jaipur Junction, and City Palace and Hawa Mahal are both 2 km away, so it fits easily at the start or end of a day in the old city. October to March is the most pleasant time to walk around the garden.</p>",
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Albert_Hall_%28_Jaipur_%29.jpg/960px-Albert_Hall_%28_Jaipur_%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
         ],
@@ -1015,16 +992,20 @@ export const PLACES: Place[] = [
         "district": "Jaipur",
         "designedBy": "Commissioned under Sir Samuel Swinton Jacob",
         "activities": [
-            "Exploring the historic architecture and layouts",
-            "Taking scenic photographs of the ancient structures",
-            "Learning about the rich history and royal heritage of the site"
+            "Head down to the lower-level gallery to see Tutu, the Ptolemaic-era Egyptian mummy, and read the panels on how mummification was done",
+            "Compare the Rajasthani miniature paintings in the painting galleries, then look at the ivory carvings and Jaipur brass and enamel work",
+            "Find the series of small clay figures showing yoga postures, a favourite with children",
+            "Come back on a Tuesday, Thursday or Saturday evening for the night viewing, and see the illuminated facade from the square in front",
+            "Walk through Ram Niwas Garden around the building, and combine the visit with the adjacent Jaipur Zoo",
+            "Stand in the square and pick out the chhatris, cusped arches and jharokha-style balconies of Samuel Swinton Jacob's Indo-Saracenic design"
         ],
         "accessibility": [
-            "General paths are accessible for visitors",
-            "Restrooms are available on-site or nearby",
-            "Guidance and assistance available at the ticket counter"
+            "The main entrance is raised above the square and reached by a flight of steps, so wheelchair users should ask staff on arrival about the easiest way in.",
+            "Galleries are spread across more than one level, and the mummy is displayed in a lower-level gallery reached by stairs; plan your route if climbing is difficult.",
+            "The paths in Ram Niwas Garden and the square in front are mostly flat, so the exterior and illuminated facade can be enjoyed without any climbing.",
+            "The mummy gallery is small and gets crowded at peak times, which can be uncomfortable for visitors who need space; early morning is quieter."
         ],
-        "photography": "Photography is allowed in most areas. Normal camera fees may apply inside the monument.",
+        "photography": "For the whole facade, stand at the far side of the square in front of the entrance; after dark on illuminated evenings this is one of Jaipur's most photogenic views, and a low angle lets you include the pigeons and the evening crowd. Inside, the courtyard corridors and painted ceilings are best in the softer light of the morning. Photography is allowed in most areas with a ₹50 camera ticket; keep the flash off around paintings and the mummy, and follow any no-photography signs on specific galleries.",
         "relatedPlaces": [
             "Jaipur Zoo",
             "City Palace",
@@ -1032,52 +1013,44 @@ export const PLACES: Place[] = [
         ],
         "faqs": [
             {
-                "question": "Is entry free for Albert Hall Museum?",
-                "answer": "No, the entry fee is ₹40 for Indians and ₹300 for foreign tourists."
+                "question": "Whose mummy is at Albert Hall Museum?",
+                "answer": "The museum's labels identify her as Tutu, a woman from Akhmim in Egypt who lived in the Ptolemaic period. She was brought to Jaipur in the late 19th century and lies with her painted coffin in a lower-level gallery."
             },
             {
-                "question": "What are the opening and closing hours of Albert Hall Museum?",
-                "answer": "Albert Hall Museum is open from 9:00 AM to 5:00 PM. It is open every day of the week."
+                "question": "Why is it called Albert Hall?",
+                "answer": "It is named after Albert Edward, Prince of Wales, who laid its foundation stone during his visit to Jaipur in 1876."
             },
             {
-                "question": "What is the best season to visit Albert Hall Museum?",
-                "answer": "The best season to visit is during the Winter months (October - March) when the weather is Pleasant."
+                "question": "How much is the ticket for Albert Hall Museum?",
+                "answer": "Indian adults pay ₹40 and Indian children ₹20; foreign adults pay ₹300 and foreign children ₹150. A camera costs ₹50."
             },
             {
-                "question": "What are the visiting hours for Albert Hall Museum?",
-                "answer": "Albert Hall Museum is open from 9 AM to 5 PM. Albert Hall Museum is open all days of the week. It is advisable to visit early in the morning to avoid crowds and afternoon heat."
+                "question": "When is the night viewing and how much does it cost?",
+                "answer": "The museum is open daily from 9:00 AM to 5:00 PM, and night viewing runs from 7:00 PM to 10:00 PM on Tuesday, Thursday and Saturday with a separate ₹100 ticket."
             },
             {
-                "question": "What is the entry fee at Albert Hall Museum?",
-                "answer": "Entry to this place is completely free for all visitors. Children below a certain age are often admitted free of charge. Camera and video charges may apply separately."
+                "question": "Can I see the illuminated building without buying a ticket?",
+                "answer": "Yes, the lit facade is clearly visible from the square and road in front of the museum. The ticket is only needed to go inside the galleries."
             },
             {
-                "question": "How long does it take to explore Albert Hall Museum completely?",
-                "answer": "A thorough visit to Albert Hall Museum typically takes around 2 Hours. If you are interested in the history and want to explore every section carefully, consider allocating an additional hour."
+                "question": "Who designed the Albert Hall Museum?",
+                "answer": "It was designed by Samuel Swinton Jacob in the Indo-Saracenic style and built between 1876 and 1887. Thomas Holbein Hendley played a leading role in turning it into a museum of local crafts."
             },
             {
-                "question": "Is photography allowed at Albert Hall Museum?",
-                "answer": "Photography is generally permitted for personal use at Albert Hall Museum. However, professional photography, videography, and drone flights may require special permission and an additional fee. Always check at the entrance."
+                "question": "Is it the oldest museum in Rajasthan?",
+                "answer": "Yes. It opened as a museum in 1887 and is regarded as the oldest museum in the state."
             },
             {
-                "question": "Is Albert Hall Museum accessible for people with disabilities?",
-                "answer": "Many heritage monuments in Rajasthan have limited accessibility for people with physical disabilities due to their ancient construction. Ramps and elevators may not be available at all sections. Contact the monument administration in advance for specific assistance."
+                "question": "What should I see apart from the mummy?",
+                "answer": "Look for the Rajasthani miniature paintings, ivory carvings, metal artefacts, stone sculpture and the clay yoga figures, and don't skip the ground-floor galleries. The Durbar Hall's carpet collection is also worth finding."
             },
             {
-                "question": "Is there a guided tour available at Albert Hall Museum?",
-                "answer": "Certified government guides are usually available for hire at the entrance of Albert Hall Museum. Audio guides may also be available at major tourist sites. A knowledgeable guide significantly enriches the experience."
+                "question": "Is the Jaipur Zoo part of the museum?",
+                "answer": "No, but both stand in Ram Niwas Garden and the zoo is right next door, with its own entry, so the two are easy to combine."
             },
             {
-                "question": "How do I reach Albert Hall Museum?",
-                "answer": "Albert Hall Museum is located in Rajasthan, Rajasthan. It is accessible by auto-rickshaw, taxi, or cab-hailing apps like Ola and Uber. The nearest railway station and bus stand will have regular local transport connections to the site."
-            },
-            {
-                "question": "Is parking available near Albert Hall Museum?",
-                "answer": "A designated parking area is usually available near major tourist attractions in Rajasthan. The parking fee is nominal. It is advisable to arrive early to secure a parking spot, especially during peak season and weekends."
-            },
-            {
-                "question": "Are there food and water facilities available at Albert Hall Museum?",
-                "answer": "Small canteens, tea stalls, or government-approved food courts are available near or inside most major monuments. However, it is always recommended to carry your own water bottle, especially during summer months."
+                "question": "How far is Albert Hall from Hawa Mahal and City Palace?",
+                "answer": "Both are about 2 km away inside the walled city. Jaipur Junction is also about 2 km from the museum."
             }
         ],
         "keywords": [
@@ -1106,7 +1079,7 @@ export const PLACES: Place[] = [
         "category": "Fort",
         "subcategory": "Hill Fort",
         "description": "Mehrangarh Fort is one of the largest and most magnificent forts in India, rising 410 feet above Jodhpur city on a rocky cliff. The fort's museum houses one of the finest collections of Rajput art, palanquins, musical instruments, costumes, and furniture.",
-        "history": "<p>The story of <strong>Mehrangarh Fort</strong> begins in <strong>1459 AD</strong>, when <strong>Rao Jodha</strong> envisioned a structure that would embody the grandeur of Rajputana and define the skyline of Jodhpur for generations. Mehrangarh Fort is one of the largest and most magnificent forts in India, rising 410 feet above Jodhpur city on a rocky cliff. The fort's museum houses one of the finest collections of Rajput art, palanquins, musical instruments, costumes, and furniture. Over the decades that followed, the monument evolved into a complex of extraordinary sophistication, drawing master craftsmen and artisans from across the Indian subcontinent who dedicated their finest skills to every stone, pillar, and archway.</p>\n          \n          <h3>Architecture and Design of Mehrangarh Fort</h3><p>Architecturally, <strong>Mehrangarh Fort</strong> is a masterwork of the <strong>Rajputana (Sandstone)</strong> tradition. The structural ingenuity displayed throughout speaks volumes about the engineering knowledge of craftsmen who brought the vision of <strong>Rao Jodha</strong> to life in <strong>Jodhpur</strong>. Ornate jali screens, perfectly proportioned arches, and meticulously planned courtyards work together to create an environment that is simultaneously grand in scale and exquisitely refined in detail — a balance rarely achieved in any era of construction.</p>\n          \n          <p>Over the generations following its construction in <strong>1459 AD</strong>, <strong>Mehrangarh Fort</strong> evolved from the personal project of <strong>Rao Jodha</strong> into a living institution at the heart of Jodhpur's cultural identity. Successive rulers added their own contributions; scholars gathered within its precincts to learn and debate; artists found inspiration in its ornate corridors; and ordinary citizens looked to it as an enduring symbol of stability and civic pride. This layered history elevates Mehrangarh Fort from a mere monument into a true landmark of human civilisation.</p>\n          \n          <h3>What to Expect at Mehrangarh Fort</h3><p>Visitors to <strong>Mehrangarh Fort</strong> are treated to an experience that combines visual splendour, historical depth, and cultural immersion in equal measure. The iconic <strong>Museum with Royal Artifacts</strong> never fails to impress, drawing admiration from first-time visitors and seasoned travellers alike. The <strong>Panoramic Blue City Views</strong> offers a contrasting but equally compelling perspective on the artistry that defines this landmark. Those wishing to engage more deeply will find that taking scenic photographs of the ancient structures provides an especially rewarding way to appreciate its many layers.</p>\n          \n          <h3>Mehrangarh Fort — A Living Heritage</h3><p>In an age of constant change, <strong>Mehrangarh Fort</strong> stands as a reassuring constant — a living connection to the remarkable civilisation that flourished in <strong>Jodhpur</strong> under the stewardship of rulers like <strong>Rao Jodha</strong>. Modern visitors who pass through its gates join a distinguished line of travellers stretching back over <strong>567 years</strong> of history, each finding in this extraordinary fort something that speaks to their own curiosity or historical imagination. Visit sunset time for stunning views of Blue City below. Evening Sound & Light Show is excellent. Allow <strong>3-4 Hours</strong> for a visit that will linger long in the memory.</p>",
+        "history": "<h3>Rao Jodha Leaves Mandore for Bhaurcheeria, the Hill of Birds</h3><p>In 1459 Rao Jodha, the Rathore ruler then based at Mandore, decided his old capital was too exposed and moved his seat a few kilometres south to a bare, steep-sided ridge called Bhaurcheeria, the mountain of birds. The stronghold he began there became Mehrangarh, and the city that spread out beneath it took his own name: Jodhpur. The walls now stand about 410 feet above the old town, and because the fort has stayed in the hands of the Rathore family for more than 560 years, it is far better kept than many Rajasthan forts that were abandoned.</p><p>Two stories from the founding are still told on the hill. The first concerns a hermit, Cheeria Nathji, known as the lord of birds, who lived on the ridge. Asked to make way for the fort, he is said to have cursed it with a shortage of water, and locals still connect the region's droughts to that curse. The second is the tale of Rajiya Bhambi, a man who, according to tradition, agreed to be buried in the foundations so the fort would be auspicious, and whose family was promised land and care by the rulers in return. Both are legends, but most guides tell them.</p><h3>Seven Gates and the Scars of the Jaipur Siege</h3><p>The approach is a zigzag ramp through a series of gates, each built for a reason. <strong>Jai Pol</strong>, where most visitors now enter, was added by Maharaja Man Singh in 1806 to mark victories over the armies of Jaipur and Bikaner. <strong>Fateh Pol</strong> was raised by Maharaja Ajit Singh in 1707 after Marwar threw off Mughal control. Look closely at the walls near the inner gates for the pitted marks of cannonballs fired during the Jaipur army's siege in the early 19th century. At <strong>Loha Pol</strong>, the last gate before the palaces, small handprints are set into the wall. They were left by royal widows of Maharaja Man Singh before they committed sati on his funeral pyre in 1843.</p><h3>Inside the Palaces: Shringar Chowk to Takhat Vilas</h3><p>Past Loha Pol the route opens into a sequence of courtyards and apartments built over roughly four centuries. In <strong>Shringar Chowk</strong> stands the white marble seat on which Jodhpur's rulers were crowned. <strong>Moti Mahal</strong>, the Pearl Palace, dates from the reign of Raja Sur Singh in the late 16th century and was the main hall of public audience; the women of the court could follow proceedings from behind the screened alcoves above. <strong>Phool Mahal</strong>, built in the 18th century under Maharaja Abhay Singh, is a smaller and far more ornate chamber with a ceiling worked in gold and walls lined with paintings of the ragas. <strong>Takhat Vilas</strong>, the private chamber of Maharaja Takhat Singh in the 19th century, is covered from floor to ceiling in painted figures, and its ceiling is hung with glass Christmas baubles, an unexpected European touch. The mirror-work <strong>Sheesh Mahal</strong> completes the circuit.</p><h3>Galleries Run by the Mehrangarh Museum Trust</h3><p>The fort's rooms double as a museum managed by the Mehrangarh Museum Trust, set up by Maharaja Gaj Singh II in 1972. A few of its themed galleries deserve extra time:</p><ul><li><strong>Howdah gallery</strong> with silver and gilded elephant seats used on processions.</li><li><strong>Palanquin gallery</strong> showing the covered litters in which royal women travelled.</li><li><strong>Daulat Khana</strong>, the old royal treasury, with arms, textiles and decorative objects.</li><li><strong>Armoury</strong> with swords, shields and matchlocks, many inlaid with gold or ivory.</li><li><strong>Turban gallery</strong>, which explains how the shape and tie of a turban signalled region, caste and occasion across Rajasthan.</li><li><strong>Painting gallery</strong> of Marwar-school miniatures.</li></ul><p>The audio guide follows this route stop by stop, which is the easiest way to know which room you are standing in.</p><h3>Chamunda Mata and the Southern Ramparts</h3><p>At the far southern end of the fort is the <strong>Chamunda Mataji Temple</strong>. Chamunda is the family goddess of the Rathores, and tradition says Rao Jodha brought her image here from Mandore soon after founding the fort. It is an active shrine, busiest during Navratri, so dress and behave as you would at any temple. The ramparts on the way are lined with old cannons and give the best view in Jodhpur: the blue-washed houses of the old city directly below, the white marble Jaswant Thada about 1 km away, and Umaid Bhawan Palace on Chittar Hill in the distance.</p><h3>Planning the Climb, the Lift and the Zip Line</h3><p>The fort is open from 9:00 AM to 5:00 PM every day, with last entry at 4:30 PM. Tickets cost ₹100 for Indian adults, ₹600 for foreign adults, ₹50 for Indian children and ₹300 for foreign children, with a ₹100 camera fee. The audio guide costs ₹180 in Hindi and ₹200 in English, and the Flying Fox zip line, which runs over the walls and the lakes below the fort between 9:00 AM and 5:00 PM, is booked separately from ₹650. Arrive close to opening time: tour groups usually build up through late morning, and the narrow passages around Phool Mahal and Takhat Vilas get congested first. Allow three to four hours if you want the galleries and the ramparts, and keep the southern ramparts for the end of the day when the light over the blue city is softer.</p>",
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Mehrangarh_Fort_sanhita.jpg/960px-Mehrangarh_Fort_sanhita.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
         ],
@@ -1201,16 +1174,20 @@ export const PLACES: Place[] = [
         "district": "Jodhpur",
         "designedBy": "Commissioned under Rao Jodha",
         "activities": [
-            "Exploring the historic architecture and layouts",
-            "Taking scenic photographs of the ancient structures",
-            "Learning about the rich history and royal heritage of the site"
+            "Look for the cannonball marks on the walls near the inner gates and the sati handprints at Loha Pol on the way up",
+            "Follow the audio guide (₹180 Hindi, ₹200 English) through Moti Mahal, Phool Mahal and Takhat Vilas",
+            "Spend time in the Turban gallery and the Howdah and Palanquin galleries of the museum",
+            "Walk the southern ramparts to the Chamunda Mataji Temple and look down over the blue houses of the old city",
+            "Ride the Flying Fox zip line over the fort walls and lakes (separate ticket, from ₹650)",
+            "Stay on for the evening Sound & Light Show after watching sunset from the ramparts"
         ],
         "accessibility": [
-            "General paths are accessible for visitors",
-            "Restrooms are available on-site or nearby",
-            "Guidance and assistance available at the ticket counter"
+            "The approach from Jai Pol is a long, steep, cobbled ramp through several gates; it is tiring in the afternoon heat and slippery-smooth in places.",
+            "A lift near the entrance takes visitors up to the palace level and avoids most of the climb; ask at the ticket counter about it.",
+            "Inside the palaces there are many narrow staircases, high thresholds and uneven floors between courtyards, so wheelchair users will only manage parts of the circuit.",
+            "Restrooms and a restaurant are available within the fort complex, which helps on a long visit."
         ],
-        "photography": "Photography is allowed in most areas. Normal camera fees may apply inside the monument.",
+        "photography": "The best wide shot of the blue city is from the southern ramparts near the Chamunda Mataji Temple in the late afternoon, when the light is behind you and the houses below turn deep blue. For the fort itself, photograph it from below in the old city lanes or from Jaswant Thada around sunset. A camera fee of ₹100 applies, and some galleries can be dark and crowded, so avoid flash and do not block the narrow passages around Phool Mahal.",
         "relatedPlaces": [
             "Jaswant Thada",
             "Clock Tower Market",
@@ -1218,52 +1195,44 @@ export const PLACES: Place[] = [
         ],
         "faqs": [
             {
-                "question": "Is entry free for Mehrangarh Fort?",
-                "answer": "No, the entry fee is ₹100 for Indians and ₹600 for foreign tourists."
+                "question": "What are the entry fees for Mehrangarh Fort?",
+                "answer": "Indian adults pay ₹100 and foreign adults ₹600; children pay ₹50 (Indian) and ₹300 (foreign). The camera fee is ₹100, the audio guide costs ₹180 in Hindi or ₹200 in English, and the zip line is a separate ticket from ₹650."
             },
             {
-                "question": "What are the opening and closing hours of Mehrangarh Fort?",
-                "answer": "Mehrangarh Fort is open from 9:00 AM to 5:00 PM. It is open every day of the week."
+                "question": "What are Mehrangarh Fort's timings and when is the last entry?",
+                "answer": "The fort is open from 9:00 AM to 5:00 PM on all days, with last entry at 4:30 PM. The Sound & Light Show runs in the evenings."
             },
             {
-                "question": "What is the best season to visit Mehrangarh Fort?",
-                "answer": "The best season to visit is during the Winter months (October - March) when the weather is Cool and pleasant, 8°C - 28°C."
+                "question": "Do I have to walk up the whole ramp from Jai Pol?",
+                "answer": "No. There is a lift near the entrance that takes you up to the palace level, so you can skip most of the steep climb. Walking up, however, is the only way to see the gates and the cannonball marks closely."
             },
             {
-                "question": "What are the visiting hours for Mehrangarh Fort?",
-                "answer": "Mehrangarh Fort is open from 9 AM to 5 PM. Mehrangarh Fort is open all days of the week. It is advisable to visit early in the morning to avoid crowds and afternoon heat."
+                "question": "What are the handprints at Loha Pol?",
+                "answer": "They were left by the widows of Maharaja Man Singh before they committed sati on his funeral pyre in 1843. They are a memorial, so visitors are asked to treat the spot with respect."
             },
             {
-                "question": "What is the entry fee at Mehrangarh Fort?",
-                "answer": "Entry to this place is completely free for all visitors. Children below a certain age are often admitted free of charge. Camera and video charges may apply separately."
+                "question": "Which galleries should I not miss if I am short on time?",
+                "answer": "Prioritise Phool Mahal, Takhat Vilas and the Turban gallery, then the Howdah and Palanquin galleries. With the audio guide this core route takes around two hours."
             },
             {
-                "question": "How long does it take to explore Mehrangarh Fort completely?",
-                "answer": "A thorough visit to Mehrangarh Fort typically takes around 3-4 Hours. If you are interested in the history and want to explore every section carefully, consider allocating an additional hour."
+                "question": "Where do I get the famous view of the blue city?",
+                "answer": "From the ramparts at the southern end of the fort, on the way to the Chamunda Mataji Temple. The blue houses of the old city sit directly below this side of the hill."
             },
             {
-                "question": "Is photography allowed at Mehrangarh Fort?",
-                "answer": "Photography is generally permitted for personal use at Mehrangarh Fort. However, professional photography, videography, and drone flights may require special permission and an additional fee. Always check at the entrance."
+                "question": "Is the Chamunda Mataji Temple inside the fort ticket area?",
+                "answer": "Yes, it stands at the southern tip of the fort. It is a working temple and the family shrine of the Rathores, so it gets very busy during Navratri."
             },
             {
-                "question": "Is Mehrangarh Fort accessible for people with disabilities?",
-                "answer": "Many heritage monuments in Rajasthan have limited accessibility for people with physical disabilities due to their ancient construction. Ramps and elevators may not be available at all sections. Contact the monument administration in advance for specific assistance."
+                "question": "How does the Flying Fox zip line work at Mehrangarh?",
+                "answer": "It is a series of zip lines strung over the fort walls and the lakes below, run between 9:00 AM and 5:00 PM. It is booked separately from the fort ticket, starting from ₹650."
             },
             {
-                "question": "Is there a guided tour available at Mehrangarh Fort?",
-                "answer": "Certified government guides are usually available for hire at the entrance of Mehrangarh Fort. Audio guides may also be available at major tourist sites. A knowledgeable guide significantly enriches the experience."
+                "question": "What else can I see nearby on the same day?",
+                "answer": "Jaswant Thada is about 1 km away, the Clock Tower market about 2 km, and Umaid Bhawan Palace about 5 km. Many visitors do the fort in the morning, Jaswant Thada after it, and the market in the evening."
             },
             {
-                "question": "How do I reach Mehrangarh Fort?",
-                "answer": "Mehrangarh Fort is located in Rajasthan, Rajasthan. It is accessible by auto-rickshaw, taxi, or cab-hailing apps like Ola and Uber. The nearest railway station and bus stand will have regular local transport connections to the site."
-            },
-            {
-                "question": "Is parking available near Mehrangarh Fort?",
-                "answer": "A designated parking area is usually available near major tourist attractions in Rajasthan. The parking fee is nominal. It is advisable to arrive early to secure a parking spot, especially during peak season and weekends."
-            },
-            {
-                "question": "Are there food and water facilities available at Mehrangarh Fort?",
-                "answer": "Small canteens, tea stalls, or government-approved food courts are available near or inside most major monuments. However, it is always recommended to carry your own water bottle, especially during summer months."
+                "question": "Who looks after Mehrangarh Fort today?",
+                "answer": "The fort is still owned by the former royal family of Jodhpur and run by the Mehrangarh Museum Trust, set up by Maharaja Gaj Singh II in 1972."
             }
         ],
         "keywords": [
@@ -1292,7 +1261,7 @@ export const PLACES: Place[] = [
         "category": "Palace",
         "subcategory": "Art Deco Palace",
         "description": "Umaid Bhawan Palace is one of the world's largest private residences, built in Art Deco style. Part of the palace is a luxury hotel (Taj Hotels), part is a museum, and part remains the residence of the Jodhpur royal family. It sits majestically on Chittar Hill overlooking Jodhpur city.",
-        "history": "<p>Rising majestically in <strong>Jodhpur</strong>, Rajasthan, <strong>Umaid Bhawan Palace</strong> is a timeless tribute to its founder <strong>Maharaja Umaid Singh</strong>, who ordered its construction in <strong>1928-1943 AD</strong>. Umaid Bhawan Palace is one of the world's largest private residences, built in Art Deco style. Part of the palace is a luxury hotel (Taj Hotels), part is a museum, and part remains the residence of the Jodhpur royal family. It sits majestically on Chittar Hill overlooking Jodhpur city. Recognised today as One of world's largest private residences, last great Indian palace, this remarkable structure has earned its place among the most celebrated destinations in all of India, drawing scholars, historians, and travellers from every corner of the globe.</p>\n          \n          <h3>Umaid Bhawan Palace — Art Deco (Chittar Sandstone) Architecture at Its Finest</h3><p>What makes <strong>Umaid Bhawan Palace</strong> architecturally extraordinary is the way its <strong>Art Deco (Chittar Sandstone)</strong> design traditions have been applied with such precision and artistry. The builders who worked under the patronage of <strong>Maharaja Umaid Singh</strong> were masters of their craft — every carved surface, every proportioned arch, and every perfectly planned courtyard speaks of decades of accumulated knowledge in stone-working and spatial design. The result continues to astonish architects and historians even by contemporary standards.</p>\n          \n          <p>The role of <strong>Umaid Bhawan Palace</strong> in shaping Jodhpur's cultural and political landscape cannot be overstated. From the moment <strong>Maharaja Umaid Singh</strong> unveiled it in <strong>1928-1943 AD</strong>, this palace became inseparable from the identity of the entire region. It served as the stage for royal coronations, grand durbars, and important religious ceremonies that defined the rhythms of Rajputana life for centuries. Even in times of conflict, Umaid Bhawan Palace stood firm as a symbol of continuity and cultural resilience.</p>\n          \n          <h3>The Finest Features of Umaid Bhawan Palace</h3><p>The range of extraordinary sights at <strong>Umaid Bhawan Palace</strong> ensures that every visitor carries something unique away with them. The magnificent <strong>Art Deco Architecture</strong> has long been the centrepiece of the entire complex — so remarkable that it alone has been the subject of scholarly studies and artistic tributes for decades. The equally impressive <strong>Vintage Car Museum</strong> showcases a different facet of the <strong>Art Deco (Chittar Sandstone)</strong> tradition that makes Umaid Bhawan Palace such a rich experience. The <strong>Palace Museum</strong> rounds off a trio of must-see attractions central to any thorough exploration of this iconic Jodhpur landmark.</p>\n          \n          <h3>Planning Your Visit to Umaid Bhawan Palace</h3><p>Today, <strong>Umaid Bhawan Palace</strong> welcomes visitors from across India and around the world who come to experience the enduring magic of Jodhpur's most cherished heritage. Combine with Mehrangarh Fort visit. Sunset from the palace garden is beautiful. Plan to spend at least <strong>2 Hours</strong> to do justice to everything this remarkable palace has to offer — rushing through would mean missing the countless details that collectively make it one of Rajasthan's greatest treasures.</p>",
+        "history": "<h3>A Famine-Relief Project That Took 15 Years</h3><p>In the 1920s Marwar went through a run of failed monsoons, and many farming families around Jodhpur were left without work or food. Maharaja Umaid Singh answered with a building project large enough to employ thousands of people for years: a new royal residence on Chittar Hill, the highest point on the city's eastern side. Work ran from 1928 to 1943, roughly fifteen years, and for much of that time the building was simply called Chittar Palace after the hill and the stone it was built from. It was the last of the great palaces built by an Indian ruler before independence, and it is the youngest major heritage building you will see in Jodhpur, a full five centuries after Rao Jodha founded Mehrangarh.</p><h3>Henry Lanchester's Art Deco on a Desert Hilltop</h3><p>The design came from the British architect Henry Vaughan Lanchester, who combined the clean lines and stepped forms of 1920s and 1930s Art Deco with Indian elements such as domed chhatris and a strong central axis. The result is often described as Indo-Deco. The whole building is faced in the pale, honey-coloured sandstone quarried on Chittar Hill itself, and a rail line was laid to haul the stone to the site. Its defining feature is the large central dome, which you can pick out from Mehrangarh's ramparts on the far side of the city. Inside, Art Deco furniture, geometric floors and murals painted by the Polish artist Stefan Norblin, who came to Jodhpur during the Second World War, give the rooms a look closer to a European ocean liner of the period than to an old Rajput fort.</p><h3>One Building, Three Owners: Home, Hotel and Museum</h3><p>Umaid Singh lived in his palace for only a few years; he died in 1947, months before independence. In the decades that followed, the building was divided into three parts, and understanding this split is the key to a visit:</p><ul><li><strong>The royal residence</strong>, still home to the former ruling family of Jodhpur. It is private and closed to visitors.</li><li><strong>The luxury hotel</strong>, run by Taj Hotels, which occupies a large share of the building, including its grand interiors and terraces. Only hotel guests, or diners with a reservation at the hotel restaurants, can enter it.</li><li><strong>The museum</strong>, the only part open on a regular ticket.</li></ul><p>Many visitors arrive expecting to walk through the domed hall they have seen in photos and are disappointed to learn it is part of the hotel. Your ticket covers the museum section only.</p><h3>Inside the Museum Wing</h3><p>The museum occupies a wing of the palace and is compact enough to see properly in an hour or so. It tells the story of the building and the family through photographs, and displays objects from royal daily life: miniature paintings, arms, crockery, glassware and a collection of decorative clocks, some of them shaped like buildings or machines. Take time over the photographs from the 1930s and 1940s, which show the palace being built and the court life of Umaid Singh's era; they explain more about the place than any plaque.</p><p>Outside, near the museum, the royal family's <strong>vintage car collection</strong> is displayed, with classic cars that the Jodhpur rulers used over the decades. It is a short stop but popular, and easy to miss if you head straight for the exit. From the museum lawns you also get a view across the city towards Mehrangarh on its ridge.</p><h3>Getting Up Chittar Hill and Planning Your Time</h3><p>The palace is about 4 km from central Jodhpur, about 4 km from Jodhpur Airport and about 3 km from Jodhpur Junction, so an auto-rickshaw or taxi is the simplest way to reach it. Vehicles stop at the gate at the base of the property, and from there a road climbs towards the museum entrance; keep to the signboards, because the separate hotel entrance is reserved for guests.</p><p>The museum is open from 9:00 AM to 5:00 PM every day. Entry costs ₹30 for Indian adults and ₹100 for foreign adults, children enter free, and there is a ₹50 camera fee. Dining at the hotel is separate and is not included in the museum ticket. Plan around one to two hours, or up to three if you want to linger over the cars and the garden.</p><p>The neatest way to see Jodhpur's two great royal buildings is on the same day: Mehrangarh Fort is about 5 km away, so do the fort in the cooler morning and come here in the afternoon, finishing on the lawns as the light softens. That pairing also shows the full arc of Rathore history, from a 15th-century hill fortress to a 20th-century Art Deco palace.</p>",
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/1996_-218-20A_Jodhpur_Hotel_Umaid_Bhawan_Palace_%282233393509%29.jpg/960px-1996_-218-20A_Jodhpur_Hotel_Umaid_Bhawan_Palace_%282233393509%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
         ],
@@ -1383,16 +1352,19 @@ export const PLACES: Place[] = [
         "district": "Jodhpur",
         "designedBy": "Commissioned under Maharaja Umaid Singh",
         "activities": [
-            "Exploring the historic architecture and layouts",
-            "Taking scenic photographs of the ancient structures",
-            "Learning about the rich history and royal heritage of the site"
+            "Walk through the museum wing and study the 1930s and 1940s photographs of the palace being built",
+            "Look over the royal collection of decorative clocks, miniature paintings and crockery",
+            "See the vintage cars of the Jodhpur royal family displayed near the museum",
+            "Pick out Mehrangarh Fort on its ridge across the city from the museum lawns",
+            "Book a meal at one of the hotel restaurants (separate from the museum ticket) if you want to see the hotel interiors",
+            "Pair the visit with Mehrangarh Fort, 5 km away, on the same day"
         ],
         "accessibility": [
-            "General paths are accessible for visitors",
-            "Restrooms are available on-site or nearby",
-            "Guidance and assistance available at the ticket counter"
+            "The palace sits on Chittar Hill and the walk from the gate to the museum entrance is uphill; visitors with limited mobility should arrive by vehicle and confirm at the gate how far cars may go.",
+            "The museum is a single wing and fairly compact, but expect a few steps between sections rather than fully level access.",
+            "The vintage cars and the lawns are outdoors with little shade, which matters in the hotter months; October to March is the most comfortable time."
         ],
-        "photography": "Photography is allowed in most areas. Normal camera fees may apply inside the monument.",
+        "photography": "The classic full-frontal shot of the palace and its central dome is from the lawns and approach on the museum side, best in late afternoon when the sandstone glows warm. For the wider view, photograph Umaid Bhawan from the ramparts of Mehrangarh Fort, where it stands alone on Chittar Hill across the city. A camera fee of ₹50 applies; the hotel areas and the private residence are off limits, so do not wander past the museum boundary for pictures.",
         "relatedPlaces": [
             "Mehrangarh Fort",
             "Jodhpur Airport",
@@ -1400,52 +1372,44 @@ export const PLACES: Place[] = [
         ],
         "faqs": [
             {
-                "question": "Is entry free for Umaid Bhawan Palace?",
-                "answer": "No, the entry fee is ₹30 for Indians and ₹100 for foreign tourists."
+                "question": "What is the ticket price for the Umaid Bhawan Palace museum?",
+                "answer": "Entry is ₹30 for Indian adults and ₹100 for foreign adults, and children enter free. There is a ₹50 camera fee, and hotel dining is charged separately."
             },
             {
-                "question": "What are the opening and closing hours of Umaid Bhawan Palace?",
-                "answer": "Umaid Bhawan Palace is open from 9:00 AM to 5:00 PM. It is open every day of the week."
+                "question": "What are the museum timings?",
+                "answer": "The museum section is open from 9:00 AM to 5:00 PM on all days."
             },
             {
-                "question": "What is the best season to visit Umaid Bhawan Palace?",
-                "answer": "The best season to visit is during the Winter months (October - March) when the weather is Cool, 8°C - 25°C."
+                "question": "Can I see the inside of the palace hotel with a museum ticket?",
+                "answer": "No. The museum ticket covers only the museum section. The hotel, run by Taj Hotels, is open only to staying guests and diners with a reservation."
             },
             {
-                "question": "What are the visiting hours for Umaid Bhawan Palace?",
-                "answer": "Umaid Bhawan Palace is open from 9 AM to 5 PM. Umaid Bhawan Palace is open all days of the week. It is advisable to visit early in the morning to avoid crowds and afternoon heat."
+                "question": "Does the royal family still live in Umaid Bhawan Palace?",
+                "answer": "Yes. Part of the palace remains the private residence of the former royal family of Jodhpur, and that section is closed to the public."
             },
             {
-                "question": "What is the entry fee at Umaid Bhawan Palace?",
-                "answer": "Entry to this place is completely free for all visitors. Children below a certain age are often admitted free of charge. Camera and video charges may apply separately."
+                "question": "Why was Umaid Bhawan Palace built?",
+                "answer": "Maharaja Umaid Singh began it in the late 1920s after years of drought in Marwar, partly to give work to people hit by famine. Construction lasted from 1928 to 1943."
             },
             {
-                "question": "How long does it take to explore Umaid Bhawan Palace completely?",
-                "answer": "A thorough visit to Umaid Bhawan Palace typically takes around 2 Hours. If you are interested in the history and want to explore every section carefully, consider allocating an additional hour."
+                "question": "Who designed the palace and what style is it?",
+                "answer": "It was designed by the British architect Henry Vaughan Lanchester in an Art Deco style blended with Indian elements such as domes and chhatris, and it is built of local Chittar sandstone."
             },
             {
-                "question": "Is photography allowed at Umaid Bhawan Palace?",
-                "answer": "Photography is generally permitted for personal use at Umaid Bhawan Palace. However, professional photography, videography, and drone flights may require special permission and an additional fee. Always check at the entrance."
+                "question": "Where are the vintage cars displayed?",
+                "answer": "The royal family's vintage cars are displayed near the museum, and seeing them is included in a museum visit. They are worth a stop before you leave."
             },
             {
-                "question": "Is Umaid Bhawan Palace accessible for people with disabilities?",
-                "answer": "Many heritage monuments in Rajasthan have limited accessibility for people with physical disabilities due to their ancient construction. Ramps and elevators may not be available at all sections. Contact the monument administration in advance for specific assistance."
+                "question": "Is it worth visiting if I am not staying at the hotel?",
+                "answer": "Yes, if you know what to expect: the museum, the car collection and the view of the building are open to all, but the grand hotel interiors are not. Plan around one to two hours."
             },
             {
-                "question": "Is there a guided tour available at Umaid Bhawan Palace?",
-                "answer": "Certified government guides are usually available for hire at the entrance of Umaid Bhawan Palace. Audio guides may also be available at major tourist sites. A knowledgeable guide significantly enriches the experience."
+                "question": "How far is Umaid Bhawan Palace from Mehrangarh Fort?",
+                "answer": "About 5 km. The two are easy to cover on one day, with the fort in the morning and the palace in the afternoon."
             },
             {
-                "question": "How do I reach Umaid Bhawan Palace?",
-                "answer": "Umaid Bhawan Palace is located in Rajasthan, Rajasthan. It is accessible by auto-rickshaw, taxi, or cab-hailing apps like Ola and Uber. The nearest railway station and bus stand will have regular local transport connections to the site."
-            },
-            {
-                "question": "Is parking available near Umaid Bhawan Palace?",
-                "answer": "A designated parking area is usually available near major tourist attractions in Rajasthan. The parking fee is nominal. It is advisable to arrive early to secure a parking spot, especially during peak season and weekends."
-            },
-            {
-                "question": "Are there food and water facilities available at Umaid Bhawan Palace?",
-                "answer": "Small canteens, tea stalls, or government-approved food courts are available near or inside most major monuments. However, it is always recommended to carry your own water bottle, especially during summer months."
+                "question": "How do I get there from the railway station or airport?",
+                "answer": "The palace is about 3 km from Jodhpur Junction and about 4 km from Jodhpur Airport, so an auto-rickshaw or taxi is the easiest option. Tell the driver you want the museum entrance, not the hotel."
             }
         ],
         "keywords": [
@@ -1474,7 +1438,7 @@ export const PLACES: Place[] = [
         "category": "Palace",
         "subcategory": "Royal Palace Complex",
         "description": "City Palace of Udaipur is the largest palace complex in Rajasthan, built over 400 years by successive Mewar rulers on the banks of Lake Pichola. It seamlessly blends Rajasthani and Mughal architectural styles with stunning lake views.",
-        "history": "<p>Few places in India carry the weight of history as powerfully as <strong>City Palace Udaipur</strong>, a magnificent palace in <strong>Udaipur</strong> commissioned by <strong>Maharana Udai Singh II</strong> in <strong>1559 AD</strong>. City Palace of Udaipur is the largest palace complex in Rajasthan, built over 400 years by successive Mewar rulers on the banks of Lake Pichola. It seamlessly blends Rajasthani and Mughal architectural styles with stunning lake views. Since its inception, this extraordinary structure has stood as a testament to Rajasthan's unparalleled architectural heritage, inviting visitors and scholars to unravel the stories etched into every corridor, courtyard, and carved facade.</p>\n          \n          <h3>The Rajasthani-Mughal Blend Legacy at City Palace Udaipur</h3><p>The <strong>Rajasthani-Mughal Blend</strong> architectural language of <strong>City Palace Udaipur</strong> is immediately apparent to any visitor who passes through its grand entrance. Shaped by the cultural vision of <strong>Maharana Udai Singh II</strong>, the monument demonstrates a profound understanding of space, light, and proportion that was centuries ahead of its time. Intricate stone carvings, delicately perforated screens, and thoughtfully positioned water features all contribute to an architectural composition that speaks to both the aesthetic sensibility and practical intelligence of its creators.</p>\n          \n          <p>Few landmarks in Rajasthan carry as rich a historical narrative as <strong>City Palace Udaipur</strong>. Since its foundation in <strong>1559 AD</strong>, this palace has stood witness to the rise and fall of empires, the flourishing of arts and trade, and the gradual evolution of <strong>Udaipur</strong> from a medieval stronghold into a vibrant modern city. Successive rulers who added their contributions left not just architectural imprints but also cultural legacies — traditions, artistic styles, and governance practices — that continue to shape the spirit of Udaipur and its people to this day.</p>\n          \n          <h3>Key Attractions at City Palace Udaipur</h3><p>Among the many wonders at <strong>City Palace Udaipur</strong>, the <strong>Mor Chowk (Peacock Courtyard)</strong> consistently stands out as one of the most memorable experiences. The <strong>Crystal Gallery</strong> is equally impressive, offering a window into the extraordinary craftsmanship that defines this monument. Visitors also delight in the opportunity to exploring the historic architecture and layouts, as well as the experience of taking scenic photographs of the ancient structures. These encounters combine to create a visit that is rich in sensory impressions, historical insight, and lasting memories.</p>\n          \n          <h3>Visiting City Palace Udaipur Today</h3><p>A visit to <strong>City Palace Udaipur</strong> in <strong>Udaipur</strong> is an experience that resonates long after you leave its precincts. The monument's careful preservation ensures that visitors encounter the same splendours that have awed travellers for centuries, now complemented by modern amenities and expert guided interpretation. Visit during sunset for magical Lake Pichola views. Post-monsoon (Sept-Nov) lake is fullest. Allow <strong>3-4 Hours</strong> to explore at a comfortable pace — this is a destination where every minute of exploration is richly rewarded.</p>",
+        "history": "<h3>Udai Singh II and the Sage on the Hill</h3><p>The palace begins with a story the guides at the gate love to tell. Maharana Udai Singh II of Mewar was hunting in the hills west of Chittorgarh when he came upon a hermit, Goswami Prem Giri, meditating on a ridge above Lake Pichola. The sage told him to build on that spot, and in <strong>1559 AD</strong> Udai Singh did. The advice proved well timed: in 1568 Akbar's army took Chittorgarh, and the Sisodia court moved for good to the new city that carried Udai Singh's name. The place where the hermit is said to have sat is still honoured inside the complex at the small <strong>Dhuni Mata</strong> shrine, near the start of the museum route.</p><p>What you walk through today is not a single building but roughly four centuries of additions. Successive Maharanas attached new palaces, courtyards and towers along the ridge, each one joined to the last, until the complex became the largest palace in Rajasthan. Because the builders worked around the rock instead of levelling it, floors rise and fall constantly: you climb into one courtyard, then step down into the next, and a room that feels like a basement may open onto a balcony high above the water.</p><h3>Badi Pol, Tripolia and the Weighing Arches</h3><p>Most visitors walk up from the Jagdish Temple, about 200 metres away, and enter through the <strong>Badi Pol</strong>, the great gate. A long forecourt then leads to the <strong>Tripolia</strong>, a three-arched gate usually dated to 1725. Between the two gates stand eight carved marble arches; tradition holds that Maharanas were weighed here against gold and silver that was then given away. Beyond Tripolia opens <strong>Manek Chowk</strong>, the broad ceremonial courtyard facing the main palace front, where elephants once assembled.</p><p>Tickets cost ₹300 for Indian adults, ₹100 for Indian children, ₹700 for foreign adults and ₹350 for foreign children, plus ₹250 for a camera. The palace is open every day from 9:30 AM to 5:30 PM, with last entry at 5:00 PM. Guides can be hired for ₹200–400, and in a building this layered they earn their fee, because the rooms are lightly labelled and the stories behind them are much of the interest.</p><h3>Mor Chowk, Manak Mahal and the Rooms of Glass</h3><p>The museum occupies the oldest parts of the complex and follows a one-way path of tight stairways, low doorways and small chambers, built narrow on purpose so the palace could be held room by room. Along the way, look out for:</p><ul><li><strong>Mor Chowk</strong>, the Peacock Courtyard, where three peacocks worked in coloured glass mosaic are said to represent summer, winter and the monsoon. Stand back from the wall to see the full fanned tails, then step close to see how the tiny pieces are set.</li><li><strong>Manak Mahal</strong>, the Ruby Palace, lined with glass and mirror inlay that catches whatever light comes through the windows.</li><li><strong>Sheesh Mahal</strong>, the mirror palace, where a single lamp was meant to multiply across every surface.</li><li><strong>Krishna Vilas</strong>, a chamber of miniature paintings named after Princess Krishna Kumari, daughter of Maharana Bhim Singh, who took poison in 1810 when rival suitors from Jaipur and Jodhpur threatened war over her hand.</li></ul><p>Throughout these rooms the Mughal influence is plain in the arches, inlay and painted ceilings, yet the motifs remain Mewari, with the sun emblem of the Sisodias appearing again and again.</p><h3>Amar Vilas, a Garden on the Rooftop</h3><p>The surprise of the route is <strong>Amar Vilas</strong>, a raised courtyard garden built on the highest point of the rock ridge. Trees, a central pool and arcaded walkways sit at roof level, so after a long climb through dim corridors you emerge into open air with the lake spread out below. It is the best place in the palace to rest for ten minutes, and the arched openings on its western side frame the water and the island palaces.</p><h3>Fateh Prakash and the Crystal That Waited a Century</h3><p>The <strong>Crystal Gallery</strong>, in the Fateh Prakash wing, needs a separate ticket: ₹500 for Indians and ₹700 for foreigners, with its own hours of 10:00 AM to 7:30 PM. Maharana Sajjan Singh ordered the collection from F&amp;C Osler of Birmingham in 1877, but he died before it was unpacked, and the crates stayed sealed for more than a hundred years. The pieces include crystal chairs, tables and even a bed. The gallery looks down onto the Durbar Hall with its large chandeliers. The <strong>vintage car collection</strong> listed among the palace's attractions is housed separately in the old Garden Hotel, a short drive away, and is ticketed on its own.</p><h3>Planning the Walk Through the Palace</h3><p>Allow at least 2 hours; 3–4 hours lets you see the museum properly, and 5–6 hours covers the Crystal Gallery and a boat ride from the palace jetty as well. Arrive close to 9:30 AM: tour groups build up by late morning, and once they do, the single-file stairs before Mor Chowk move slowly. September to March is the most comfortable season. Do not touch the displays, many of which are within arm's reach. Afterwards, Jagdish Temple and Bagore Ki Haveli are both within walking distance. Udaipur City Railway Station is about 3 km away and Maharana Pratap Airport about 24 km.</p>",
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Udaipur_City_Palace.jpg/960px-Udaipur_City_Palace.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
         ],
@@ -1566,16 +1530,19 @@ export const PLACES: Place[] = [
         "district": "Udaipur",
         "designedBy": "Commissioned under Maharana Udai Singh II",
         "activities": [
-            "Exploring the historic architecture and layouts",
-            "Taking scenic photographs of the ancient structures",
-            "Learning about the rich history and royal heritage of the site"
+            "Follow the museum route from the Dhuni Mata shrine through Mor Chowk, Manak Mahal and Sheesh Mahal, comparing the glass and mirror work in each",
+            "Rest in the Amar Vilas rooftop garden and look out over Lake Pichola from its arched openings",
+            "Look for the eight marble weighing arches between Badi Pol and Tripolia, and hear the tula daan tradition from a guide",
+            "Buy the add-on ticket for the Crystal Gallery in Fateh Prakash to see the Osler crystal furniture and the Durbar Hall below",
+            "Find the Krishna Vilas chamber and its miniature paintings, and learn the story of Princess Krishna Kumari",
+            "Finish with a boat from the palace jetty, or walk 200 metres to Jagdish Temple"
         ],
         "accessibility": [
-            "General paths are accessible for visitors",
-            "Restrooms are available on-site or nearby",
-            "Guidance and assistance available at the ticket counter"
+            "The approach from Jagdish Temple to Badi Pol is an uphill lane, and the forecourt and Manek Chowk are wide, open stone courtyards that are easier to cross than the interior.",
+            "The museum route is a one-way sequence of steep, narrow staircases, low doorways and changing floor levels; it is hard going for anyone who cannot manage many steps, and there is little room to pass slower walkers.",
+            "Stone floors in the inner rooms can be smooth and dim. Wear shoes with grip and plan a pause in the Amar Vilas garden, roughly midway through the climb."
         ],
-        "photography": "Photography is allowed in most areas. Normal camera fees may apply inside the monument.",
+        "photography": "A camera ticket costs ₹250. Mor Chowk photographs best early in the day, before the courtyard fills, and the arches of Amar Vilas frame the lake well in late-afternoon light. Photography rules in the Crystal Gallery are separate, so ask at its entrance before taking out a camera. For the full lake-facing front of the palace, you need to be across the water at Ambrai Ghat around sunset.",
         "relatedPlaces": [
             "Lake Pichola",
             "Jagdish Temple",
@@ -1583,52 +1550,40 @@ export const PLACES: Place[] = [
         ],
         "faqs": [
             {
-                "question": "Is entry free for City Palace Udaipur?",
-                "answer": "No, the entry fee is ₹300 for Indians and ₹700 for foreign tourists."
+                "question": "What does a City Palace Udaipur ticket cost, and what are the hours?",
+                "answer": "Entry is ₹300 for Indian adults, ₹100 for Indian children, ₹700 for foreign adults and ₹350 for foreign children, plus ₹250 for a camera. The palace is open daily from 9:30 AM to 5:30 PM, with last entry at 5:00 PM."
             },
             {
-                "question": "What are the opening and closing hours of City Palace Udaipur?",
-                "answer": "City Palace Udaipur is open from 9:30 AM to 5:30 PM. It is open every day of the week."
+                "question": "Is the Crystal Gallery included in the main ticket?",
+                "answer": "No. It costs an extra ₹500 for Indians and ₹700 for foreigners and keeps its own hours, 10:00 AM to 7:30 PM."
             },
             {
-                "question": "What is the best season to visit City Palace Udaipur?",
-                "answer": "The best season to visit is during the Winter / Post-Monsoon months (September - March) when the weather is Pleasant, 10°C - 30°C."
+                "question": "Which gate should I enter from?",
+                "answer": "Most visitors walk up from Jagdish Temple, about 200 metres away, and enter through Badi Pol, then pass through Tripolia into Manek Chowk."
             },
             {
-                "question": "What are the visiting hours for City Palace Udaipur?",
-                "answer": "City Palace Udaipur is open from 9 AM to 5 PM. City Palace Udaipur is open all days of the week. It is advisable to visit early in the morning to avoid crowds and afternoon heat."
+                "question": "What is special about Mor Chowk?",
+                "answer": "Mor Chowk, the Peacock Courtyard, has three peacocks in coloured glass mosaic that are said to stand for summer, winter and the monsoon. It is the room most visitors come to see, so it gets crowded by late morning."
             },
             {
-                "question": "What is the entry fee at City Palace Udaipur?",
-                "answer": "Entry to this place is completely free for all visitors. Children below a certain age are often admitted free of charge. Camera and video charges may apply separately."
+                "question": "Why are the staircases and passages inside so narrow?",
+                "answer": "The old palace was built for defence, with tight, twisting stairs and low doorways that made it easy to hold. The museum route still uses these passages, so expect to climb a lot and move in single file."
             },
             {
-                "question": "How long does it take to explore City Palace Udaipur completely?",
-                "answer": "A thorough visit to City Palace Udaipur typically takes around 3-4 Hours. If you are interested in the history and want to explore every section carefully, consider allocating an additional hour."
+                "question": "Who was Krishna Kumari, and why is a room named after her?",
+                "answer": "She was the daughter of Maharana Bhim Singh. In 1810, with the rulers of Jaipur and Jodhpur close to war over her marriage, she took poison. Krishna Vilas, a chamber of miniature paintings in the palace, carries her name."
             },
             {
-                "question": "Is photography allowed at City Palace Udaipur?",
-                "answer": "Photography is generally permitted for personal use at City Palace Udaipur. However, professional photography, videography, and drone flights may require special permission and an additional fee. Always check at the entrance."
+                "question": "Does the royal family still use the palace?",
+                "answer": "Yes. Parts of the complex remain the residence of the former Mewar royal family, parts are heritage hotels such as Shiv Niwas and Fateh Prakash, and the oldest section is the museum that visitors tour."
             },
             {
-                "question": "Is City Palace Udaipur accessible for people with disabilities?",
-                "answer": "Many heritage monuments in Rajasthan have limited accessibility for people with physical disabilities due to their ancient construction. Ramps and elevators may not be available at all sections. Contact the monument administration in advance for specific assistance."
+                "question": "Is the vintage car collection inside the City Palace?",
+                "answer": "No. It is housed separately in the old Garden Hotel, a short drive from the palace, and has its own ticket."
             },
             {
-                "question": "Is there a guided tour available at City Palace Udaipur?",
-                "answer": "Certified government guides are usually available for hire at the entrance of City Palace Udaipur. Audio guides may also be available at major tourist sites. A knowledgeable guide significantly enriches the experience."
-            },
-            {
-                "question": "How do I reach City Palace Udaipur?",
-                "answer": "City Palace Udaipur is located in Rajasthan, Rajasthan. It is accessible by auto-rickshaw, taxi, or cab-hailing apps like Ola and Uber. The nearest railway station and bus stand will have regular local transport connections to the site."
-            },
-            {
-                "question": "Is parking available near City Palace Udaipur?",
-                "answer": "A designated parking area is usually available near major tourist attractions in Rajasthan. The parking fee is nominal. It is advisable to arrive early to secure a parking spot, especially during peak season and weekends."
-            },
-            {
-                "question": "Are there food and water facilities available at City Palace Udaipur?",
-                "answer": "Small canteens, tea stalls, or government-approved food courts are available near or inside most major monuments. However, it is always recommended to carry your own water bottle, especially during summer months."
+                "question": "How much time should I set aside?",
+                "answer": "Allow at least 2 hours; 3–4 hours is better for the museum. With the Crystal Gallery and a boat ride, plan for 5–6 hours."
             }
         ],
         "keywords": [
@@ -1657,7 +1612,7 @@ export const PLACES: Place[] = [
         "category": "Lake",
         "subcategory": "Artificial Lake",
         "description": "Lake Pichola is one of India's most picturesque artificial lakes, surrounded by hills, palaces, temples, and ghats. The famous Lake Palace (Jag Niwas) and Jag Mandir palace appear to float on the water, making it one of India's most romantic locations.",
-        "history": "<p>When <strong>Pichhu Banjara</strong> commissioned the construction of <strong>Lake Pichola</strong> in <strong>1362 AD</strong>, the ambition was to create a monument that would reflect the power and cultural sophistication of Udaipur for generations to come. Lake Pichola is one of India's most picturesque artificial lakes, surrounded by hills, palaces, temples, and ghats. The famous Lake Palace (Jag Niwas) and Jag Mandir palace appear to float on the water, making it one of India's most romantic locations. Centuries later, this vision stands magnificently fulfilled — Lake Pichola now welcomes hundreds of thousands of visitors annually who come to experience the extraordinary fusion of history, art, and architecture that defines this incomparable landmark.</p>\n          \n          <h3>Structural Wonders of Lake Pichola</h3><p>The <strong>Natural & Artificial Lake</strong> heritage visible throughout <strong>Lake Pichola</strong> represents one of Rajasthan's finest contributions to world architecture. Commissioned by <strong>Pichhu Banjara</strong> in <strong>1362 AD</strong>, this lake was designed not merely as a functional space but as an architectural statement — a declaration in stone of the sophistication and cultural refinement of Udaipur's ruling dynasty. The craftsmanship in every corner reflects the extraordinary talent of artisans who were drawn from across Rajputana to contribute their finest skills to this ambitious royal project.</p>\n          \n          <p>Through the centuries, <strong>Lake Pichola</strong> has witnessed the full arc of Rajasthan's history — periods of great prosperity, times of political upheaval, and the gradual transformation of Udaipur from a medieval royal capital into a modern metropolis. The lake served as the backdrop for countless significant events and royal ceremonies that shaped the destiny of the region. Its walls carry the silent memory of rulers, nobles, and common people whose lives intersected with this remarkable landmark across many generations.</p>\n          \n          <h3>Must-See Features of Lake Pichola</h3><p>No visit to <strong>Lake Pichola</strong> is complete without experiencing its most iconic features. The <strong>Sunset Boat Ride</strong> is widely regarded as the crown jewel of the entire complex, leaving countless visitors speechless with its beauty and craftsmanship. Equally remarkable is the <strong>Lake Palace (Jag Niwas) View</strong>, which showcases the extraordinary technical skill and artistic vision that <strong>Pichhu Banjara</strong> inspired in the craftsmen of Udaipur. The unforgettable experience of enjoying scenic views and natural landscapes adds yet another dimension to what is already a deeply enriching visit.</p>\n          \n          <h3>Your Lake Pichola Experience Awaits</h3><p>The heritage authorities responsible for <strong>Lake Pichola</strong> have worked diligently to ensure visitors receive a world-class experience honouring both the monument's historical importance and the expectations of modern tourism. Lake is fullest after monsoon (Sept-Nov). Book sunset boat cruise in advance. For those wishing to engage most deeply with its history and architecture, guided tours by certified local experts are available and strongly recommended. Plan your visit for <strong>2-3 Hours (with boat ride)</strong> and bring a sense of curiosity — Lake Pichola consistently rewards those who look closely and ask questions.</p>",
+        "history": "<h3>Pichhu Banjara's Embankment, 1362</h3><p>Lake Pichola is older than Udaipur by roughly two centuries. In <strong>1362 AD</strong> a Banjara grain trader remembered as Pichhu Banjara built an embankment across a stream in this valley so that the monsoon rains would collect behind it, giving water to the bullock caravans that carried goods through the Aravalli hills. The name is usually connected with the nearby village of Picholi. When Maharana Udai Singh II chose these hills for his new capital in 1559, the lake was a large part of the attraction, and he and later rulers enlarged and strengthened it. A city with a reliable store of water, ringed by hills, was a good refuge for a dynasty that had just been pushed out of Chittorgarh.</p><h3>Jag Mandir, Where Prince Khurram Hid</h3><p>The larger of the two island palaces, <strong>Jag Mandir</strong>, was begun in the early seventeenth century and completed under Maharana Jagat Singh I, whose name it carries. Its best-known guest was a fugitive. In the 1620s Prince Khurram, the future emperor Shah Jahan, rebelled against his father Jahangir, and Maharana Karan Singh II gave him shelter on the island. The domed <strong>Gul Mahal</strong> is associated with his stay. A popular local story claims that the inlay and domes he saw here stayed with him when he later built the Taj Mahal; treat that as a legend rather than history. Jag Mandir served as a refuge again in 1857, when Maharana Swarup Singh is said to have sheltered British women and children on the island during the uprising.</p><p>Today the island can be visited by boat for an extra charge on top of the basic ride. Look for the row of stone elephants that stand at the water's edge as if wading in, and the courtyard gardens behind them. There is a café on the island, which makes it a pleasant place to sit and watch the city from the water.</p><h3>Jag Niwas, the Palace That Fills Its Island</h3><p>Closer to the eastern shore sits <strong>Jag Niwas</strong>, built between 1743 and 1746 by Maharana Jagat Singh II as a summer retreat. It covers almost its entire island, so from a distance the white walls seem to rise straight out of the water. In the 1960s Maharana Bhagwat Singh turned it into a hotel, and it now operates as the Taj Lake Palace. Non-residents cannot simply walk in, and public boat rides pass around it rather than stopping. Film fans will know it from the 1983 James Bond film <strong>Octopussy</strong>, which used both the Lake Palace and the City Palace shoreline.</p><h3>Gangaur Ghat, Ambrai Ghat and the Shoreline</h3><p>The lake is not only something to look at from a boat. Its stepped ghats are where Udaipur still meets the water every day:</p><ul><li><strong>Gangaur Ghat</strong>, beside Bagore Ki Haveli, has a triple-arched gateway and is the stage for the Gangaur festival in spring, when women carry images of the goddess Gauri down to the lake. In the morning you will see people bathing, washing and feeding pigeons on the steps.</li><li><strong>Ambrai Ghat</strong>, on the western shore, faces the full length of the City Palace across the water. It is the classic place to watch the sun go down, and by late afternoon the steps fill up.</li><li>A pedestrian bridge north of Gangaur Ghat links the old city to the Hanuman Ghat side, so you can walk from one ghat to the other in a loop.</li></ul><p>Behind the western shore rise the Aravalli hills; on clear, still evenings their outline reflects on the surface. The Karni Mata temple on Machla Magra hill, reached by ropeway, gives a bird's-eye view of the whole lake with both island palaces in one frame.</p><h3>Getting Out on the Water</h3><p>You do not need a ticket to see Lake Pichola; the ghats and shoreline are open at all hours, every day. Boat rides run from 10:00 AM to 5:00 PM and cost ₹400–800 per person, while sunset cruises cost ₹700–1200. Sunset departures are the most popular, so book in advance. Most boats leave from jetties near the City Palace on the eastern shore, and a typical ride loops past Jag Niwas, out to Jag Mandir and back along the palace walls.</p><p>Water levels change with the monsoon. The lake is fullest from September to November, when the ghats are partly submerged and the reflections are at their best; after a weak monsoon the water drops noticeably and the steps run further down to meet it. Swimming is not allowed, and nothing should be thrown into the water, which the city still relies on.</p><h3>A Day by the Lake</h3><p>One hour is enough to sit on a ghat, but 2–3 hours lets you add a boat ride, and half a day covers the ghats and the temples near them. A good order is an early walk along Gangaur Ghat, a mid-afternoon boat ride with a stop at Jag Mandir, then the walk round to Ambrai Ghat for sunset. Jagdish Temple is about 500 metres from the lakefront. Udaipur City Railway Station is about 3 km away and Maharana Pratap Airport about 24 km.</p>",
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Udaipur_Lake_India.JPG/960px-Udaipur_Lake_India.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
         ],
@@ -1750,16 +1705,19 @@ export const PLACES: Place[] = [
         "district": "Udaipur",
         "designedBy": "Commissioned under Pichhu Banjara",
         "activities": [
-            "Enjoying scenic views and natural landscapes",
-            "Watching native birds and wildlife in their habitat",
-            "Capturing photographs of beautiful sunset/sunrise views"
+            "Take a boat ride past Jag Niwas and out to Jag Mandir, and get off on the island to see the stone elephants and Gul Mahal",
+            "Watch the sunset from the steps of Ambrai Ghat, facing the City Palace across the water",
+            "Walk Gangaur Ghat in the early morning, when locals bathe and feed pigeons below the triple-arched gate",
+            "Cross the pedestrian bridge from Gangaur Ghat to the Hanuman Ghat side and loop back along the shore",
+            "Ride the ropeway to Karni Mata temple on Machla Magra for a view of the whole lake and both island palaces",
+            "Time a visit for the Gangaur festival in spring to see processions carry the goddess Gauri to the ghats"
         ],
         "accessibility": [
-            "General paths are accessible for visitors",
-            "Restrooms are available on-site or nearby",
-            "Guidance and assistance available at the ticket counter"
+            "The ghats are flights of stone steps down to the water, often without handrails and sometimes wet near the edge; take extra care at Gangaur and Ambrai ghats, especially when they are crowded at sunset.",
+            "Getting into a boat means stepping down from a jetty into a hull that moves with the water. Ask the crew for a hand, and think twice if you have trouble with balance.",
+            "The lanes leading to the ghats in the old city are narrow, sloping and shared with scooters, so short distances on the map can take a while on foot."
         ],
-        "photography": "Photography is allowed in most areas. Normal camera fees may apply inside the monument.",
+        "photography": "There is no camera fee for photographing the lake from the shore. For the classic shot of the City Palace reflected in the water, stand on Ambrai Ghat in the hour before sunset; Gangaur Ghat is better early in the morning, when the light is soft and the steps are busy with local life. From a boat, Jag Niwas looks best in morning or late-afternoon light, and the ropeway to Karni Mata gives a wide view with both islands in frame. Do not photograph Lake Palace hotel guests at close range from boats; keep to the architecture.",
         "relatedPlaces": [
             "City Palace",
             "Jagdish Temple",
@@ -1767,52 +1725,40 @@ export const PLACES: Place[] = [
         ],
         "faqs": [
             {
-                "question": "Is entry free for Lake Pichola?",
-                "answer": "Yes, entry is completely free for all visitors."
+                "question": "Do I need a ticket to see Lake Pichola, and how much is a boat ride?",
+                "answer": "Viewing the lake from the ghats and shore is free. Boat rides cost ₹400–800 per person and sunset cruises ₹700–1200, with a visit to Jag Mandir island charged extra."
             },
             {
-                "question": "What are the opening and closing hours of Lake Pichola?",
-                "answer": "Lake Pichola is open from All Day to All Night. It is open every day of the week."
+                "question": "What time do the boats run?",
+                "answer": "Boat rides run from 10:00 AM to 5:00 PM. Sunset rides are the most popular, so book them in advance. The lakeshore itself is open all day and night, every day."
             },
             {
-                "question": "What is the best season to visit Lake Pichola?",
-                "answer": "The best season to visit is during the Post-Monsoon / Winter months (September - March) when the weather is Pleasant, 12°C - 28°C."
+                "question": "Can I go inside the Lake Palace on a boat ride?",
+                "answer": "No. Jag Niwas is now the Taj Lake Palace hotel, so the public boats circle it without stopping. You can get off at Jag Mandir instead."
             },
             {
-                "question": "What are the visiting hours for Lake Pichola?",
-                "answer": "Lake Pichola is open from 9 AM to 5 PM. Lake Pichola is open all days of the week. It is advisable to visit early in the morning to avoid crowds and afternoon heat."
+                "question": "What is there to see on Jag Mandir island?",
+                "answer": "Jag Mandir has a row of stone elephants at the water's edge, courtyard gardens and the domed Gul Mahal, linked to Prince Khurram's stay in the 1620s. There is also a café where you can sit before taking the boat back."
             },
             {
-                "question": "What is the entry fee at Lake Pichola?",
-                "answer": "Entry to this place is completely free for all visitors. Children below a certain age are often admitted free of charge. Camera and video charges may apply separately."
+                "question": "Who made Lake Pichola?",
+                "answer": "It was created in 1362 by Pichhu Banjara, a grain trader who dammed a stream to store monsoon water. Udai Singh II and later Maharanas enlarged it after Udaipur was founded in 1559."
             },
             {
-                "question": "How long does it take to explore Lake Pichola completely?",
-                "answer": "A thorough visit to Lake Pichola typically takes around 2-3 Hours (with boat ride). If you are interested in the history and want to explore every section carefully, consider allocating an additional hour."
+                "question": "Where is the best place on shore to watch the sunset?",
+                "answer": "Ambrai Ghat on the western shore looks straight across at the City Palace and catches the evening light. Get there early, because the steps fill up well before sunset."
             },
             {
-                "question": "Is photography allowed at Lake Pichola?",
-                "answer": "Photography is generally permitted for personal use at Lake Pichola. However, professional photography, videography, and drone flights may require special permission and an additional fee. Always check at the entrance."
+                "question": "When does the lake have the most water?",
+                "answer": "September to November, just after the monsoon. After a weak monsoon the level drops and the ghats look very different."
             },
             {
-                "question": "Is Lake Pichola accessible for people with disabilities?",
-                "answer": "Many heritage monuments in Rajasthan have limited accessibility for people with physical disabilities due to their ancient construction. Ramps and elevators may not be available at all sections. Contact the monument administration in advance for specific assistance."
+                "question": "Which James Bond film was shot on Lake Pichola?",
+                "answer": "Octopussy (1983) used the Lake Palace and the lakeside around the City Palace as locations."
             },
             {
-                "question": "Is there a guided tour available at Lake Pichola?",
-                "answer": "Certified government guides are usually available for hire at the entrance of Lake Pichola. Audio guides may also be available at major tourist sites. A knowledgeable guide significantly enriches the experience."
-            },
-            {
-                "question": "How do I reach Lake Pichola?",
-                "answer": "Lake Pichola is located in Rajasthan, Rajasthan. It is accessible by auto-rickshaw, taxi, or cab-hailing apps like Ola and Uber. The nearest railway station and bus stand will have regular local transport connections to the site."
-            },
-            {
-                "question": "Is parking available near Lake Pichola?",
-                "answer": "A designated parking area is usually available near major tourist attractions in Rajasthan. The parking fee is nominal. It is advisable to arrive early to secure a parking spot, especially during peak season and weekends."
-            },
-            {
-                "question": "Are there food and water facilities available at Lake Pichola?",
-                "answer": "Small canteens, tea stalls, or government-approved food courts are available near or inside most major monuments. However, it is always recommended to carry your own water bottle, especially during summer months."
+                "question": "Can I swim in the lake?",
+                "answer": "No. Swimming is not allowed, and you should not throw anything into the water, which the city still depends on."
             }
         ],
         "keywords": [
@@ -1841,7 +1787,7 @@ export const PLACES: Place[] = [
         "category": "Palace",
         "subcategory": "Monsoon Palace",
         "description": "Sajjangarh Palace, also known as the Monsoon Palace, sits atop Bansdara mountain at 944 meters offering breathtaking panoramic views of Udaipur, its lakes, and the Aravalli Mountains. It appears to float among the clouds during monsoon.",
-        "history": "<p><strong>Sajjangarh Palace</strong> is one of <strong>Udaipur</strong>'s most celebrated palaces, built in <strong>1884 AD</strong> by <strong>Maharana Sajjan Singh</strong>. Sajjangarh Palace, also known as the Monsoon Palace, sits atop Bansdara mountain at 944 meters offering breathtaking panoramic views of Udaipur, its lakes, and the Aravalli Mountains. It appears to float among the clouds during monsoon. Its construction marked a defining chapter in Rajasthan's architectural history, establishing Udaipur as an enduring centre of power, culture, and artistic brilliance that would captivate visitors for centuries to come.</p>\n          \n          <h3>Architectural Brilliance of Sajjangarh Palace</h3><p>The <strong>Rajputana Style</strong> style that defines <strong>Sajjangarh Palace</strong> is one of its most captivating characteristics. Every element — from soaring gateways and intricately carved pillars to domed pavilions and ornate inner chambers — reflects the sophisticated design principles that <strong>Maharana Sajjan Singh</strong> brought to life in Udaipur. The seamless integration of diverse architectural traditions gives Sajjangarh Palace a visual depth that rewards careful observation, revealing new layers of artistry with every visit to this extraordinary palace.</p>\n          \n          <p>The historical significance of <strong>Sajjangarh Palace</strong> extends far beyond its architectural beauty. During its heyday, this palace in <strong>Udaipur</strong> functioned as a dynamic hub of political power, cultural patronage, and vibrant social life. Courts within its walls made decisions that impacted thousands; festivals celebrated in its courtyards reflected the rich traditions of Rajputana; and diplomatic meetings conducted in its grand halls shaped relationships between powerful kingdoms across the Indian subcontinent.</p>\n          \n          <h3>Highlights of a Visit to Sajjangarh Palace</h3><p>A visit to <strong>Sajjangarh Palace</strong> in Udaipur offers a succession of remarkable experiences that paint a vivid picture of Rajasthan's glorious heritage. The <strong>Panoramic Views of Udaipur</strong> alone justifies the journey — its intricate details and sheer visual impact have made it one of the most photographed features in all of Rajasthan. The <strong>James Bond Film Location (Octopussy)</strong> provides yet another unforgettable moment, while the chance to exploring the historic architecture and layouts gives visitors a direct, personal connection to the living history of this extraordinary place.</p>\n          \n          <h3>Making the Most of Sajjangarh Palace</h3><p>For travellers seeking an authentic encounter with Rajasthan's royal heritage, <strong>Sajjangarh Palace</strong> in <strong>Udaipur</strong> is an unmissable destination. The monument has been thoughtfully managed to balance accessibility with conservation, ensuring that the craftsmanship of <strong>1884 AD</strong> remains as impactful today as when <strong>Maharana Sajjan Singh</strong> first presented it to the world. Monsoon visit is magical when palace is shrouded in clouds. Sunset is always spectacular. A recommended visit of <strong>1.5-2 Hours</strong> gives ample time to appreciate both grand architectural gestures and subtle artistic details.</p>",
+        "history": "<h3>Maharana Sajjan Singh and His Cloud-Watching Palace</h3><p>Sajjangarh was the idea of <strong>Maharana Sajjan Singh</strong>, who came to the throne of Mewar in 1874 as a teenager and died in 1884 while still in his mid-twenties. He was a ruler with a taste for poetry, gardens and new ideas, and he wanted a building on the highest ridge west of Udaipur from which the arrival of the monsoon could be watched: cloud banks rolling over the Aravalli ranges long before they reached the city and its lakes. Accounts describe his original scheme as a taller astronomical and observation tower; what stands today is the palace begun in 1884, the year of his death, and finished under his successor, Maharana Fateh Singh. The name simply means Sajjan's fort, but the English name, <strong>Monsoon Palace</strong>, explains far better why it was built where it is.</p><h3>The Drive Up Bansdara Through the Sanctuary</h3><p>The palace crowns <strong>Bansdara hill</strong>, about 944 metres high and around 7 km from the city centre. The slopes below are protected as the <strong>Sajjangarh Wildlife Sanctuary</strong>, so the visit starts at the forest gate at the foot of the hill, not at the palace door. Tickets are bought here: entry is ₹80 for both Indian and foreign visitors, children are free, there is no camera fee, and a car going up the hill pays a separate vehicle entry of ₹120. Visitors without their own car generally use the shared vehicles that run from the gate, whose fare is charged separately. From there a narrow road climbs through dry scrub forest in a series of tight bends. Leopard, sambar and wild boar live in the sanctuary, but spotting one from the road is luck, not something to plan a trip around. The Sajjangarh Biological Park near the base is a different attraction with its own ticket, so don't mistake one gate for the other.</p><h3>What You Actually Find at the Top</h3><p>The palace is compact: a pale, multi-storey block with arched balconies, small domed chhatris on the roofline and an inner court, built in the Rajput style of late nineteenth-century Mewar. Many of its rooms are now bare or hold only a few photographs and information panels, so do not expect a furnished museum. The real reason to come is the view from the terraces and parapets. Looking east and north-east, the water of <strong>Fateh Sagar</strong> and <strong>Lake Pichola</strong> lies below with the whitewashed city spread between them; to the west and south, ridge after ridge of the Aravallis fades into haze. Walk the full circuit of the outer terrace before settling in one spot, because each side shows a completely different landscape.</p><h3>Kamal Khan's Hideout in Octopussy</h3><p>Sajjangarh reached a worldwide audience in 1983, when the James Bond film <strong>Octopussy</strong> used it as the hilltop palace of the villain Kamal Khan. Bond fans still come to match the outline of the building against stills from the film, and the long shots of the palace above the city are easy to recognise from the approach road. The film is part of why so many foreign visitors put this hill on their Udaipur list.</p><h3>Beating the Sunset Crowd</h3><p>Most people time their visit for sunset, and the site's own advice is to reach the top about 30 minutes before the sun goes down. The listed hours are 8:00 AM to 6:00 PM, every day of the week. In winter the sun sets before 6:00 PM, but in the summer months it sets later, so confirm at the gate how late you can stay before planning a summer sunset. The western parapet fills up fast in the last half-hour, and once the light goes, every vehicle heads down the same single road, so the descent can be slow. If you want the terraces almost to yourself and clearer, cooler air, come in the morning instead and plan a sunset elsewhere in the city.</p><h3>Coming in the Monsoon</h3><p>The palace was built for the rains, and between July and September it can disappear inside passing cloud, then reappear minutes later with the lakes glittering below. That is also the season when the view can vanish entirely for an hour, so check the weather before setting out and avoid going up during heavy rain, when the hill road becomes slippery. The recommended window is July to March, with post-monsoon months bringing the sharpest views after the dust has been washed out of the air. Allow about one and a half to two hours, or two to three hours if you are staying for sunset, and pair it with an evening at Fateh Sagar Lake, about 4 km away.</p>",
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/2/20/Monsoon_Palace.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
         ],
@@ -1930,16 +1876,20 @@ export const PLACES: Place[] = [
         "district": "Udaipur",
         "designedBy": "Commissioned under Maharana Sajjan Singh",
         "activities": [
-            "Exploring the historic architecture and layouts",
-            "Taking scenic photographs of the ancient structures",
-            "Learning about the rich history and royal heritage of the site"
+            "Walk the full circuit of the outer terrace to see Fateh Sagar and Lake Pichola on one side and the Aravalli ridges on the other",
+            "Claim a spot on the western parapet about 30 minutes before sunset and watch the light drop behind the hills",
+            "Go up in the monsoon (July to September) to watch cloud banks roll over Bansdara hill and the lakes below",
+            "Look out for sambar, wild boar and birds of the sanctuary scrub on the winding drive up from the forest gate",
+            "Line up the palace silhouette with stills from the 1983 Bond film Octopussy, in which it played Kamal Khan's palace",
+            "Combine the visit with an evening walk at Fateh Sagar Lake, about 4 km from the hill"
         ],
         "accessibility": [
-            "General paths are accessible for visitors",
-            "Restrooms are available on-site or nearby",
-            "Guidance and assistance available at the ticket counter"
+            "The palace sits on a 944-metre hilltop reached by a narrow road with many tight bends; visitors go up by car or by the shared vehicles from the forest gate, not on foot.",
+            "From the drop-off point there is a short uphill approach to the palace, and moving between the courtyard and the upper terraces involves steps.",
+            "The terraces are open, unshaded stone surfaces that become slippery in rain; on wet monsoon days the hill road itself can be slippery too.",
+            "Restrooms and parking are listed among the facilities, but there are few seats on the terraces at sunset, when space at the parapet is tight."
         ],
-        "photography": "Photography is allowed in most areas. Normal camera fees may apply inside the monument.",
+        "photography": "There is no camera fee at Sajjangarh. The best frames are from the eastern terrace in the late afternoon, when Fateh Sagar and Lake Pichola are lit from behind you, and from the western parapet at sunset looking across the Aravalli ridges. For a shot of the palace itself floating above the city, photograph it from Fateh Sagar's shore or the approach road rather than from the hill. In the monsoon, wait a few minutes when cloud rolls in, as it often clears suddenly.",
         "relatedPlaces": [
             "Fateh Sagar Lake",
             "Sas Bahu Temples",
@@ -1947,52 +1897,44 @@ export const PLACES: Place[] = [
         ],
         "faqs": [
             {
-                "question": "Is entry free for Sajjangarh Palace?",
-                "answer": "No, the entry fee is ₹80 for Indians and ₹80 for foreign tourists."
+                "question": "What does it cost to enter Sajjangarh, and is there a charge for my car?",
+                "answer": "Entry is ₹80 for both Indian and foreign visitors, children are free and there is no camera fee. Taking a vehicle up the hill costs a separate ₹120 vehicle entry, paid at the gate at the foot of the hill."
             },
             {
-                "question": "What are the opening and closing hours of Sajjangarh Palace?",
-                "answer": "Sajjangarh Palace is open from 8:00 AM to 6:00 PM. It is open every day of the week."
+                "question": "What are the opening hours, and when should I arrive for sunset?",
+                "answer": "Sajjangarh is open from 8:00 AM to 6:00 PM on all days. Plan to reach the top about 30 minutes before sunset; in summer, when the sun sets after 6:00 PM, check at the gate how late you can stay."
             },
             {
-                "question": "What is the best season to visit Sajjangarh Palace?",
-                "answer": "The best season to visit is during the Monsoon/Post-Monsoon/Winter months (July - March) when the weather is Cool/Misty during monsoon, pleasant in winter."
+                "question": "Why is Sajjangarh called the Monsoon Palace?",
+                "answer": "Maharana Sajjan Singh built it on the high Bansdara hill so the monsoon clouds could be watched as they approached over the Aravallis. Construction began in 1884, the year he died, and it was finished under Maharana Fateh Singh."
             },
             {
-                "question": "What are the visiting hours for Sajjangarh Palace?",
-                "answer": "Sajjangarh Palace is open from 9 AM to 5 PM. Sajjangarh Palace is open all days of the week. It is advisable to visit early in the morning to avoid crowds and afternoon heat."
+                "question": "Was Sajjangarh really in a James Bond film?",
+                "answer": "Yes. In Octopussy (1983) the palace appears as the hilltop residence of the villain Kamal Khan."
             },
             {
-                "question": "What is the entry fee at Sajjangarh Palace?",
-                "answer": "Entry to this place is completely free for all visitors. Children below a certain age are often admitted free of charge. Camera and video charges may apply separately."
+                "question": "Is there much to see inside the palace?",
+                "answer": "Not a great deal. Many rooms are bare or hold only a few photographs, and the main attraction is the view from the terraces over the lakes, the city and the Aravalli hills."
             },
             {
-                "question": "How long does it take to explore Sajjangarh Palace completely?",
-                "answer": "A thorough visit to Sajjangarh Palace typically takes around 1.5-2 Hours. If you are interested in the history and want to explore every section carefully, consider allocating an additional hour."
+                "question": "Is it worth going up on a rainy day in the monsoon?",
+                "answer": "Light rain and drifting cloud make the visit memorable, but during heavy rain the hill road is slippery and the view can disappear completely. Check the weather before you go and choose a break between showers."
             },
             {
-                "question": "Is photography allowed at Sajjangarh Palace?",
-                "answer": "Photography is generally permitted for personal use at Sajjangarh Palace. However, professional photography, videography, and drone flights may require special permission and an additional fee. Always check at the entrance."
+                "question": "Will I see animals on the way up?",
+                "answer": "The hill is part of the Sajjangarh Wildlife Sanctuary, home to leopard, sambar and wild boar, but sightings from the road are a matter of luck. Birds and the occasional deer or boar are the most likely encounters."
             },
             {
-                "question": "Is Sajjangarh Palace accessible for people with disabilities?",
-                "answer": "Many heritage monuments in Rajasthan have limited accessibility for people with physical disabilities due to their ancient construction. Ramps and elevators may not be available at all sections. Contact the monument administration in advance for specific assistance."
+                "question": "Is the Sajjangarh Biological Park the same as the palace?",
+                "answer": "No. The biological park near the base of the hill is a separate attraction with its own ticket; the palace is at the top of the hill, reached through the sanctuary gate."
             },
             {
-                "question": "Is there a guided tour available at Sajjangarh Palace?",
-                "answer": "Certified government guides are usually available for hire at the entrance of Sajjangarh Palace. Audio guides may also be available at major tourist sites. A knowledgeable guide significantly enriches the experience."
+                "question": "How long should I plan for Sajjangarh?",
+                "answer": "About one and a half to two hours covers the drive up, the terraces and the drive down. If you stay for sunset, allow two to three hours because of the crowd and the slow descent."
             },
             {
-                "question": "How do I reach Sajjangarh Palace?",
-                "answer": "Sajjangarh Palace is located in Rajasthan, Rajasthan. It is accessible by auto-rickshaw, taxi, or cab-hailing apps like Ola and Uber. The nearest railway station and bus stand will have regular local transport connections to the site."
-            },
-            {
-                "question": "Is parking available near Sajjangarh Palace?",
-                "answer": "A designated parking area is usually available near major tourist attractions in Rajasthan. The parking fee is nominal. It is advisable to arrive early to secure a parking spot, especially during peak season and weekends."
-            },
-            {
-                "question": "Are there food and water facilities available at Sajjangarh Palace?",
-                "answer": "Small canteens, tea stalls, or government-approved food courts are available near or inside most major monuments. However, it is always recommended to carry your own water bottle, especially during summer months."
+                "question": "What can I combine with Sajjangarh on the same trip?",
+                "answer": "Fateh Sagar Lake is about 4 km away and makes a good stop after sunset. The City Palace is about 7 km away and the Sas Bahu temples about 6 km."
             }
         ],
         "keywords": [
@@ -2021,7 +1963,7 @@ export const PLACES: Place[] = [
         "category": "Fort",
         "subcategory": "Living Fort",
         "description": "Jaisalmer Fort (Sonar Quila/Golden Fort) is one of the world's few living forts where 3,000+ people still reside. Built entirely of golden-yellow sandstone, it glows like gold at sunrise and sunset, earning its name.",
-        "history": "<p>The story of <strong>Jaisalmer Fort</strong> begins in <strong>1156 AD</strong>, when <strong>Rawal Jaisal</strong> envisioned a structure that would embody the grandeur of Rajputana and define the skyline of Jaisalmer for generations. Jaisalmer Fort (Sonar Quila/Golden Fort) is one of the world's few living forts where 3,000+ people still reside. Built entirely of golden-yellow sandstone, it glows like gold at sunrise and sunset, earning its name. Over the decades that followed, the monument evolved into a complex of extraordinary sophistication, drawing master craftsmen and artisans from across the Indian subcontinent who dedicated their finest skills to every stone, pillar, and archway.</p>\n          \n          <h3>Architecture and Design of Jaisalmer Fort</h3><p>Architecturally, <strong>Jaisalmer Fort</strong> is a masterwork of the <strong>Rajputana (Golden Sandstone)</strong> tradition. The structural ingenuity displayed throughout speaks volumes about the engineering knowledge of craftsmen who brought the vision of <strong>Rawal Jaisal</strong> to life in <strong>Jaisalmer</strong>. Ornate jali screens, perfectly proportioned arches, and meticulously planned courtyards work together to create an environment that is simultaneously grand in scale and exquisitely refined in detail — a balance rarely achieved in any era of construction.</p>\n          \n          <p>Over the generations following its construction in <strong>1156 AD</strong>, <strong>Jaisalmer Fort</strong> evolved from the personal project of <strong>Rawal Jaisal</strong> into a living institution at the heart of Jaisalmer's cultural identity. Successive rulers added their own contributions; scholars gathered within its precincts to learn and debate; artists found inspiration in its ornate corridors; and ordinary citizens looked to it as an enduring symbol of stability and civic pride. This layered history elevates Jaisalmer Fort from a mere monument into a true landmark of human civilisation.</p>\n          \n          <h3>What to Expect at Jaisalmer Fort</h3><p>Visitors to <strong>Jaisalmer Fort</strong> are treated to an experience that combines visual splendour, historical depth, and cultural immersion in equal measure. The iconic <strong>Golden Sandstone Architecture</strong> never fails to impress, drawing admiration from first-time visitors and seasoned travellers alike. The <strong>Living Fort (3000+ residents)</strong> offers a contrasting but equally compelling perspective on the artistry that defines this landmark. Those wishing to engage more deeply will find that taking scenic photographs of the ancient structures provides an especially rewarding way to appreciate its many layers.</p>\n          \n          <h3>Jaisalmer Fort — A Living Heritage</h3><p>In an age of constant change, <strong>Jaisalmer Fort</strong> stands as a reassuring constant — a living connection to the remarkable civilisation that flourished in <strong>Jaisalmer</strong> under the stewardship of rulers like <strong>Rawal Jaisal</strong>. Modern visitors who pass through its gates join a distinguished line of travellers stretching back over <strong>870 years</strong> of history, each finding in this extraordinary fort something that speaks to their own curiosity or historical imagination. Visit sunrise or sunset - the golden sandstone literally glows. Stay inside the fort for sunset. Allow <strong>3-4 Hours</strong> for a visit that will linger long in the memory.</p>",
+        "history": "<h3>Rawal Jaisal and the Trikuta Ridge</h3><p>In <strong>1156 AD</strong> the Bhati Rajput ruler <strong>Rawal Jaisal</strong> abandoned his old capital at Lodurva, a short ride to the north-west, and began a new stronghold on Trikuta, a low ridge rising out of the flat Thar. The town that spread around its base took his name. Jaisalmer sat on the camel-caravan routes that carried goods between India, Sindh and Persia, and for centuries the Bhati rulers drew their wealth from taxing that traffic. Bards of the region remember the fort for its sieges, above all the long blockade by Alauddin Khalji's army at the end of the 13th century. Local tradition holds that Jaisalmer saw <strong>dhai saka</strong>, two and a half sakas: two full rounds of jauhar by the women and a last charge by the men, and a third that was only half completed. Treat the details as legend, but it is the story you will hear from every guide on the ramparts.</p><h3>From Akhai Pol Up to the Raj Mahal</h3><p>Cars stop at <strong>Gopa Chowk</strong>, the market square below the walls; from there you walk. The way in passes through <strong>Akhai Pol</strong>, the outer gate, and then climbs a paved, zig-zagging ramp through Ganesh Pol, Suraj Pol and Hawa Pol, each turn designed to slow an attacking force. Look up at the ramparts and you will see round boulders lined along the parapets: these were rolled down on attackers. The fort is ringed by layered walls and close to a hundred bastions, most of them added in the 17th century. The ramp opens into <strong>Dussehra Chowk</strong>, the main square, where the royal family once reviewed festivals and where today guides, puppet sellers and cafes crowd together. This square gets busiest from late morning, so arrive early if you want it quiet.</p><p>The <strong>Raj Mahal</strong>, the palace of the Maharawals, towers over Dussehra Chowk and now works as the Fort Palace Museum. Inside, narrow stairs lead up through small rooms with carved stone balconies, tiled and mirrored chambers, royal objects and, at the top, terraces that look straight down onto the town and out to the desert. Unlike the palaces of Jodhpur or Jaipur, the scale is intimate, built for a desert court that measured wealth in stone carving rather than size. Expect steep, uneven steps and low doorways all the way up.</p><h3>Seven Jain Temples in the Upper Lanes</h3><p>A few minutes' walk from the palace is a cluster of seven interconnected <strong>Jain temples</strong>, built between roughly the 12th and 15th centuries by the wealthy Jain merchants who financed much of Jaisalmer's trade. The <strong>Parshvanath temple</strong> is the largest, and the pillars, ceilings and toranas across the group are carved in the same yellow stone as the fort, dense with dancers, musicians and tirthankara figures. Shoes must come off at the entrance and leather items are not allowed inside. The temples are working places of worship and usually admit visitors only for part of the day, generally the morning, so many people go here first and leave the palace and lanes for later.</p><h3>Three Thousand Residents Inside Sonar Qila</h3><p>What sets <strong>Sonar Qila</strong> apart is that it was never emptied out. More than <strong>3,000 people</strong> still live inside, many of them descendants of families who served the court. Their houses, guesthouses, small Hindu shrines such as the Laxminath temple, school-children and cows share lanes barely wide enough for two people. The fort became a pilgrimage for Bengali travellers after Satyajit Ray filmed <strong>Sonar Kella</strong> here in 1974, and you will still hear the name used fondly. Remember that these are homes: ask before photographing people, keep doorways clear and dress modestly.</p><h3>Why the Golden Walls Are Under Strain</h3><p>The fort was designed for a desert town that used little water. Today, piped water, restaurants and hotels inside the walls release far more than the old drainage can carry, and water seeping into the hill weakens the foundations. Sections of wall and some houses have collapsed after heavy rain, and conservation bodies have repeatedly warned about the fort's condition. Since 2013 it has been part of the UNESCO World Heritage listing of the <strong>Hill Forts of Rajasthan</strong>. Visitors can help by staying in hotels outside the walls, avoiding plastic, and not leaning on or scratching the soft sandstone.</p><h3>Jain Temples by Morning, Western Ramparts by Sunset</h3><ul><li><strong>Timing:</strong> 9:00 AM to 6:00 PM, open all days; the lanes inside are open 24 hours, while the Palace Museum keeps fixed hours.</li><li><strong>Ticket:</strong> walking inside the fort is free. The ticket for the Palace Museum and Jain temples is ₹50 for Indians and ₹250 for foreigners, with children free; a camera costs ₹100.</li><li><strong>Route:</strong> Jain temples first, then the Raj Mahal, then the western ramparts for sunset, when the walls turn gold.</li><li><strong>Season:</strong> November to February, when days are around 5°C to 25°C. Allow 3 to 4 hours, or a full day for every lane and shop.</li></ul>",
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Jaisalmer_forteresse.jpg/960px-Jaisalmer_forteresse.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
         ],
@@ -2114,16 +2056,18 @@ export const PLACES: Place[] = [
         "district": "Jaisalmer",
         "designedBy": "Commissioned under Rawal Jaisal",
         "activities": [
-            "Exploring the historic architecture and layouts",
-            "Taking scenic photographs of the ancient structures",
-            "Learning about the rich history and royal heritage of the site"
+            "Walk the ramp from Akhai Pol up through Ganesh Pol, Suraj Pol and Hawa Pol to Dussehra Chowk",
+            "Climb the Raj Mahal (Fort Palace Museum) to its top terraces for views over the town and desert",
+            "See the carved pillars and ceilings of the Parshvanath and other Jain temples in the morning",
+            "Watch sunset from the western ramparts beside the old cannons and stacked rolling stones",
+            "Wander the residential lanes and eat at a rooftop cafe looking out over Jaisalmer"
         ],
         "accessibility": [
-            "General paths are accessible for visitors",
-            "Restrooms are available on-site or nearby",
-            "Guidance and assistance available at the ticket counter"
+            "The entry is a steep, polished stone ramp through four gates; vehicles stop at Gopa Chowk below, so everyone walks up.",
+            "Lanes inside are narrow, uneven and shared with two-wheelers and cows; there are no ramps or lifts.",
+            "The Raj Mahal and the Jain temples involve steep, narrow staircases and low doorways that are hard for wheelchair users or anyone with knee trouble."
         ],
-        "photography": "Photography is allowed in most areas. Normal camera fees may apply inside the monument.",
+        "photography": "The best wide shots of the fort are from outside, looking up from around Gopa Chowk or from Gadisar side at sunrise and sunset. Inside, the western ramparts and the Raj Mahal terraces give views over the town. A camera ticket is ₹100. Ask before photographing residents, and check with temple staff before taking pictures inside the Jain temples.",
         "relatedPlaces": [
             "Patwon Ki Haveli",
             "Gadisar Lake",
@@ -2131,52 +2075,44 @@ export const PLACES: Place[] = [
         ],
         "faqs": [
             {
-                "question": "Is entry free for Jaisalmer Fort?",
-                "answer": "No, the entry fee is ₹50 for Indians and ₹250 for foreign tourists."
+                "question": "Do I need a ticket just to walk around inside Jaisalmer Fort?",
+                "answer": "No. Walking through the gates and lanes inside the fort is free. The ticket is for the Palace Museum and the Jain temples: ₹50 for Indians, ₹250 for foreigners, children free, plus ₹100 for a camera."
             },
             {
-                "question": "What are the opening and closing hours of Jaisalmer Fort?",
-                "answer": "Jaisalmer Fort is open from 9:00 AM to 6:00 PM. It is open every day of the week."
+                "question": "What are the timings of Jaisalmer Fort?",
+                "answer": "9:00 AM to 6:00 PM, open all days. The streets inside are open 24 hours because people live there, but the Palace Museum keeps fixed timings."
             },
             {
-                "question": "What is the best season to visit Jaisalmer Fort?",
-                "answer": "The best season to visit is during the Winter months (November - February) when the weather is Cool, 5°C - 25°C."
+                "question": "Do people really live inside Jaisalmer Fort?",
+                "answer": "Yes. More than 3,000 residents live inside, with homes, guesthouses, shops and temples in the lanes. Treat the lanes as a neighbourhood and ask before photographing anyone."
             },
             {
-                "question": "What are the visiting hours for Jaisalmer Fort?",
-                "answer": "Jaisalmer Fort is open from 9 AM to 5 PM. Jaisalmer Fort is open all days of the week. It is advisable to visit early in the morning to avoid crowds and afternoon heat."
+                "question": "When should I visit the Jain temples inside the fort?",
+                "answer": "Go in the morning. The temples are active places of worship and usually open to visitors for only part of the day, so check the hours at the temple and plan the palace for later."
             },
             {
-                "question": "What is the entry fee at Jaisalmer Fort?",
-                "answer": "Entry to this place is completely free for all visitors. Children below a certain age are often admitted free of charge. Camera and video charges may apply separately."
+                "question": "What can't I take into the Jain temples?",
+                "answer": "Remove your shoes at the entrance, and leave leather items such as belts and wallets outside. Dress with shoulders and knees covered."
             },
             {
-                "question": "How long does it take to explore Jaisalmer Fort completely?",
-                "answer": "A thorough visit to Jaisalmer Fort typically takes around 3-4 Hours. If you are interested in the history and want to explore every section carefully, consider allocating an additional hour."
+                "question": "Can I drive up to the fort?",
+                "answer": "No. Vehicles stop at Gopa Chowk below the walls, and you walk up the ramp through Akhai Pol and the other gates. Jaisalmer Railway Station is about 1 km away."
             },
             {
-                "question": "Is photography allowed at Jaisalmer Fort?",
-                "answer": "Photography is generally permitted for personal use at Jaisalmer Fort. However, professional photography, videography, and drone flights may require special permission and an additional fee. Always check at the entrance."
+                "question": "Where is the best place to watch sunset from Jaisalmer Fort?",
+                "answer": "The western ramparts and the rooftop cafes inside the fort face the setting sun, when the sandstone turns gold. For a view of the whole fort glowing, watch from outside the walls instead."
             },
             {
-                "question": "Is Jaisalmer Fort accessible for people with disabilities?",
-                "answer": "Many heritage monuments in Rajasthan have limited accessibility for people with physical disabilities due to their ancient construction. Ramps and elevators may not be available at all sections. Contact the monument administration in advance for specific assistance."
+                "question": "Should I stay in a hotel inside the fort?",
+                "answer": "Many conservationists ask visitors not to, because the extra water used by hotels and restaurants inside seeps into the hill and weakens the foundations. Staying outside the walls is the kinder choice."
             },
             {
-                "question": "Is there a guided tour available at Jaisalmer Fort?",
-                "answer": "Certified government guides are usually available for hire at the entrance of Jaisalmer Fort. Audio guides may also be available at major tourist sites. A knowledgeable guide significantly enriches the experience."
+                "question": "Why is Jaisalmer Fort called Sonar Qila?",
+                "answer": "Sonar Qila means Golden Fort, from the yellow sandstone that glows at sunrise and sunset. The name became famous after Satyajit Ray's 1974 film Sonar Kella was shot here."
             },
             {
-                "question": "How do I reach Jaisalmer Fort?",
-                "answer": "Jaisalmer Fort is located in Rajasthan, Rajasthan. It is accessible by auto-rickshaw, taxi, or cab-hailing apps like Ola and Uber. The nearest railway station and bus stand will have regular local transport connections to the site."
-            },
-            {
-                "question": "Is parking available near Jaisalmer Fort?",
-                "answer": "A designated parking area is usually available near major tourist attractions in Rajasthan. The parking fee is nominal. It is advisable to arrive early to secure a parking spot, especially during peak season and weekends."
-            },
-            {
-                "question": "Are there food and water facilities available at Jaisalmer Fort?",
-                "answer": "Small canteens, tea stalls, or government-approved food courts are available near or inside most major monuments. However, it is always recommended to carry your own water bottle, especially during summer months."
+                "question": "How much time do I need inside Jaisalmer Fort?",
+                "answer": "At least 2 hours, but 3 to 4 hours lets you see the temples, the Raj Mahal and the ramparts. Lane-wandering and shopping can easily fill a full day."
             }
         ],
         "keywords": [
@@ -2205,7 +2141,7 @@ export const PLACES: Place[] = [
         "category": "Desert",
         "subcategory": "Sand Dunes",
         "description": "Sam Sand Dunes is the most popular desert destination in Rajasthan, 42 km from Jaisalmer. The golden dunes rise 30-60 meters offering camel safaris, jeep rides, desert camping, folk music and dance under a sky blazing with stars.",
-        "history": "<p>Rising majestically in <strong>Jaisalmer</strong>, Rajasthan, <strong>Sam Sand Dunes</strong> is a timeless tribute to its founder <strong>Nature (Thar Desert)</strong>, who ordered its construction in <strong>Natural Formation</strong>. Sam Sand Dunes is the most popular desert destination in Rajasthan, 42 km from Jaisalmer. The golden dunes rise 30-60 meters offering camel safaris, jeep rides, desert camping, folk music and dance under a sky blazing with stars. Recognised today as Most popular desert safari destination in India, this remarkable structure has earned its place among the most celebrated destinations in all of India, drawing scholars, historians, and travellers from every corner of the globe.</p>\n          \n          <h3>Sam Sand Dunes — Natural Desert Landscape Architecture at Its Finest</h3><p>What makes <strong>Sam Sand Dunes</strong> architecturally extraordinary is the way its <strong>Natural Desert Landscape</strong> design traditions have been applied with such precision and artistry. The builders who worked under the patronage of <strong>Nature (Thar Desert)</strong> were masters of their craft — every carved surface, every proportioned arch, and every perfectly planned courtyard speaks of decades of accumulated knowledge in stone-working and spatial design. The result continues to astonish architects and historians even by contemporary standards.</p>\n          \n          <p>The role of <strong>Sam Sand Dunes</strong> in shaping Jaisalmer's cultural and political landscape cannot be overstated. From the moment <strong>Nature (Thar Desert)</strong> unveiled it in <strong>Natural Formation</strong>, this desert became inseparable from the identity of the entire region. It served as the stage for royal coronations, grand durbars, and important religious ceremonies that defined the rhythms of Rajputana life for centuries. Even in times of conflict, Sam Sand Dunes stood firm as a symbol of continuity and cultural resilience.</p>\n          \n          <h3>The Finest Features of Sam Sand Dunes</h3><p>The range of extraordinary sights at <strong>Sam Sand Dunes</strong> ensures that every visitor carries something unique away with them. The magnificent <strong>Camel Safari at Sunset</strong> has long been the centrepiece of the entire complex — so remarkable that it alone has been the subject of scholarly studies and artistic tributes for decades. The equally impressive <strong>Desert Camping Under Stars</strong> showcases a different facet of the <strong>Natural Desert Landscape</strong> tradition that makes Sam Sand Dunes such a rich experience. The <strong>Folk Music & Dance</strong> rounds off a trio of must-see attractions central to any thorough exploration of this iconic Jaisalmer landmark.</p>\n          \n          <h3>Planning Your Visit to Sam Sand Dunes</h3><p>Today, <strong>Sam Sand Dunes</strong> welcomes visitors from across India and around the world who come to experience the enduring magic of Jaisalmer's most cherished heritage. Stay overnight at a desert camp for the full experience. Avoid summer (45-50°C+). Plan to spend at least <strong>Overnight (desert camping)</strong> to do justice to everything this remarkable desert has to offer — rushing through would mean missing the countless details that collectively make it one of Rajasthan's greatest treasures.</p>",
+        "history": "<h3>A Belt of Moving Sand West of Jaisalmer</h3><p>Sam is a small village 42 km west of Jaisalmer, and its name has come to mean the belt of loose, wind-shaped dunes beside it. Much of the Thar around Jaisalmer is flat, stony ground with thorny scrub, so this stretch of proper ridged dunes, rippled on one face and steep on the other, is what most travellers picture when they think of the Rajasthan desert. Nobody built anything here. The wind keeps rearranging the crests from season to season, and the ripples left on the sand in the morning are often gone by afternoon. What you come for is the sand itself, the open western horizon, the camels, and a night sky that turns properly dark once the camp lights go off.</p><h3>The Drive Out from Jaisalmer</h3><p>There is no train or flight that gets you closer than Jaisalmer itself: the nearest railway station is Jaisalmer (42 km) and the nearest airport is Jaisalmer Airport (55 km). Most people leave town in the early afternoon by taxi, hired jeep or a camp's own pick-up, and the drive takes around an hour. Many visitors add the abandoned village of <strong>Kuldhara</strong> on the way out. If you are not staying the night, fix the return time and fare with your driver before you leave town, because the road back is dark and empty after sunset and you will not find a ride waiting at the dunes.</p><h3>Camels, Jeeps and the Sunset Ridge</h3><p>The dunes are open all day and all night, every day, and there is no entry fee. The site's own advice is to arrive from about 3:30 PM onwards for a camel ride and the sunset. As you reach the main dune area, camel owners wait along the roadside; a ride usually costs somewhere between ₹300 and ₹800 depending on length, and a jeep safari over the dunes runs between ₹1000 and ₹2000. Agree the route, the time on the camel and the price before you climb on, since this is where most arguments happen. Jeep drives are fast and bumpy, racing up the faces and dropping down the other side, so skip them if you have back trouble. By late afternoon the highest ridge fills up with riders, tea and snack sellers and children singing for tips, and everyone settles to watch the sun go down over the empty land to the west.</p><h3>A Night in the Desert Camps</h3><p>Staying overnight is what turns a two-hour outing into the real experience. The camps sit along the approach road and around the dunes, from plain tents with shared facilities to large tents with attached bathrooms; prices given on the site run from ₹1500 to ₹5000 a night. A typical stay includes tea on arrival, a camel ride to the dunes, an evening of Rajasthani folk music and dance around a fire, and a dinner with dal-bati-churma. Winter nights fall to about 5°C, so pack a jacket, a cap and warm socks even if the afternoon felt hot. For the stars, walk a few minutes away from the camp lights; for the sunrise, be on the sand before first light, when the dunes are cold and almost empty.</p><h3>Desert National Park Next Door</h3><p>The <strong>Desert National Park</strong>, about 20 km from Sam, protects a large tract of the Thar and is one of the last places where the Great Indian Bustard, the godawan and Rajasthan's state bird, still survives. With luck you may also see chinkara, desert foxes and, in winter, birds of prey. It is a separate visit from the dunes: arrangements are made through the forest department in Jaisalmer, and park charges are paid separately. Ask at your camp or hotel a day ahead rather than turning up at the gate.</p><h3>Escaping the Busy Strip</h3><p>Be honest with yourself about what you want. The main stretch at Sam is lively and loud at sunset, with music, vendors, jeeps and camel strings all on the same few ridges. If that is not your idea of the desert, there are ways around it:</p><ul><li>Come at sunrise, when only campers are out and the sand is unmarked.</li><li>Ask your camel handler to ride on past the main ridge; a short distance further the crowd thins out.</li><li>Choose a camp set back from the busiest cluster near the dunes.</li><li>Visit between November and February; in summer the desert crosses 45 to 50°C and is genuinely dangerous.</li></ul><p>A few basics apply wherever you go. The sand burns bare feet in the middle of the day, so keep your shoes on until evening. Plastic bottles and wrappers left on the dunes do not decompose, so carry yours back to the camp. And plan for at least three to four hours for an evening visit, or a full night if you can spare it.</p>",
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Thar_desert_Rajasthan_India.jpg/960px-Thar_desert_Rajasthan_India.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
         ],
@@ -2299,16 +2235,20 @@ export const PLACES: Place[] = [
         "district": "Jaisalmer",
         "designedBy": "Commissioned under Nature (Thar Desert)",
         "activities": [
-            "Enjoying scenic views and natural landscapes",
-            "Watching native birds and wildlife in their habitat",
-            "Capturing photographs of beautiful sunset/sunrise views"
+            "Ride a camel out to the dunes from around 3:30 PM and watch the sunset from the ridge (rides usually ₹300-800)",
+            "Take a jeep safari racing over the dune faces (around ₹1000-2000)",
+            "Spend a night at a desert camp with folk music, dance and a dal-bati-churma dinner",
+            "Walk away from the camp lights after dinner for stargazing in a dark sky",
+            "Get up before first light to watch the sunrise over unmarked sand",
+            "Arrange a separate trip to the Desert National Park, about 20 km away, to look for the Great Indian Bustard and chinkara"
         ],
         "accessibility": [
-            "General paths are accessible for visitors",
-            "Restrooms are available on-site or nearby",
-            "Guidance and assistance available at the ticket counter"
+            "There are no paths on the dunes: everything is soft, deep sand, and climbing a ridge on foot is tiring even for fit visitors.",
+            "Wheelchairs cannot be used on the sand; visitors with limited mobility can watch the sunset from the flatter ground near the road or from a camp.",
+            "Getting on and off a camel involves a sharp lurch forward and back as it stands and kneels; tell the handler in advance if you have back or knee problems.",
+            "Jeep safaris are rough and jolting and are not advisable for pregnant women or anyone with back or neck injuries."
         ],
-        "photography": "Photography is allowed in most areas. Normal camera fees may apply inside the monument.",
+        "photography": "There is no camera fee at the dunes. The best light is in the hour before sunset, when low sun throws long shadows across the ripples and camel strings show up as silhouettes on the ridge, and again at sunrise when the sand is still unmarked. Protect your camera from blowing sand, avoid changing lenses in the wind, and ask before photographing camel handlers and folk performers.",
         "relatedPlaces": [
             "Jaisalmer Fort",
             "Desert National Park",
@@ -2316,52 +2256,44 @@ export const PLACES: Place[] = [
         ],
         "faqs": [
             {
-                "question": "Is entry free for Sam Sand Dunes?",
-                "answer": "Yes, entry is completely free for all visitors."
+                "question": "How far is Sam Sand Dunes from Jaisalmer and how do I get there?",
+                "answer": "Sam is 42 km from Jaisalmer city, roughly an hour's drive. Most people go by taxi, hired jeep or a camp's pick-up; fix your return ride in advance if you are not staying the night."
             },
             {
-                "question": "What are the opening and closing hours of Sam Sand Dunes?",
-                "answer": "Sam Sand Dunes is open from All Day to All Night. It is open every day of the week."
+                "question": "Is there an entry fee, and when are the dunes open?",
+                "answer": "There is no entry fee and the dunes are open all day and all night, every day. As a guide, camel rides cost about ₹300-800, jeep safaris about ₹1000-2000 and a camp night ₹1500-5000; agree the price before you start."
             },
             {
-                "question": "What is the best season to visit Sam Sand Dunes?",
-                "answer": "The best season to visit is during the Winter months (November - February) when the weather is Cool nights 5°C, warm days 25°C."
+                "question": "Should I choose a camel ride or a jeep safari?",
+                "answer": "A camel ride is slow and quiet and lets you watch the sunset from the ridge; a jeep safari is a fast, bumpy thrill ride over the dune faces. Many visitors do the camel for the sunset and skip the jeep if they have back trouble."
             },
             {
-                "question": "What are the visiting hours for Sam Sand Dunes?",
-                "answer": "Sam Sand Dunes is open from 9 AM to 5 PM. Sam Sand Dunes is open all days of the week. It is advisable to visit early in the morning to avoid crowds and afternoon heat."
+                "question": "What time should I reach Sam for the sunset?",
+                "answer": "Arrive from around 3:30 PM so you have time for a camel ride before the sun goes down. In winter the sun sets early, so leaving Jaisalmer late in the afternoon can mean missing it."
             },
             {
-                "question": "What is the entry fee at Sam Sand Dunes?",
-                "answer": "Entry to this place is completely free for all visitors. Children below a certain age are often admitted free of charge. Camera and video charges may apply separately."
+                "question": "Is it worth staying overnight at a desert camp?",
+                "answer": "Yes, if you can. An overnight stay gives you the evening folk programme, a dark sky for stargazing and a quiet sunrise on the dunes, which day visitors miss."
             },
             {
-                "question": "How long does it take to explore Sam Sand Dunes completely?",
-                "answer": "A thorough visit to Sam Sand Dunes typically takes around Overnight (desert camping). If you are interested in the history and want to explore every section carefully, consider allocating an additional hour."
+                "question": "How cold does it get at night?",
+                "answer": "In winter (November to February) nights can drop to about 5°C even though days are around 25°C. Carry a warm jacket, cap and socks."
             },
             {
-                "question": "Is photography allowed at Sam Sand Dunes?",
-                "answer": "Photography is generally permitted for personal use at Sam Sand Dunes. However, professional photography, videography, and drone flights may require special permission and an additional fee. Always check at the entrance."
+                "question": "Can I visit Sam Sand Dunes in summer?",
+                "answer": "It is best avoided. Temperatures reach 45-50°C or more, the sand becomes too hot to walk on, and many camps scale down or close."
             },
             {
-                "question": "Is Sam Sand Dunes accessible for people with disabilities?",
-                "answer": "Many heritage monuments in Rajasthan have limited accessibility for people with physical disabilities due to their ancient construction. Ramps and elevators may not be available at all sections. Contact the monument administration in advance for specific assistance."
+                "question": "Sam feels crowded. How can I find a quieter experience?",
+                "answer": "Go at sunrise, ask your camel handler to ride beyond the main ridge, and choose a camp away from the busiest cluster. Weekday visits outside holiday weeks are also calmer."
             },
             {
-                "question": "Is there a guided tour available at Sam Sand Dunes?",
-                "answer": "Certified government guides are usually available for hire at the entrance of Sam Sand Dunes. Audio guides may also be available at major tourist sites. A knowledgeable guide significantly enriches the experience."
+                "question": "What is the Desert National Park and can I see it from Sam?",
+                "answer": "It is a large protected area of the Thar about 20 km from Sam, known for the endangered Great Indian Bustard and chinkara. It needs a separate trip arranged through the forest department in Jaisalmer, with its own charges."
             },
             {
-                "question": "How do I reach Sam Sand Dunes?",
-                "answer": "Sam Sand Dunes is located in Rajasthan, Rajasthan. It is accessible by auto-rickshaw, taxi, or cab-hailing apps like Ola and Uber. The nearest railway station and bus stand will have regular local transport connections to the site."
-            },
-            {
-                "question": "Is parking available near Sam Sand Dunes?",
-                "answer": "A designated parking area is usually available near major tourist attractions in Rajasthan. The parking fee is nominal. It is advisable to arrive early to secure a parking spot, especially during peak season and weekends."
-            },
-            {
-                "question": "Are there food and water facilities available at Sam Sand Dunes?",
-                "answer": "Small canteens, tea stalls, or government-approved food courts are available near or inside most major monuments. However, it is always recommended to carry your own water bottle, especially during summer months."
+                "question": "What else can I combine with a trip to Sam?",
+                "answer": "Kuldhara, the abandoned village about 25 km away, is commonly visited on the way out from Jaisalmer, and the Desert National Park can be added if you have a full day."
             }
         ],
         "keywords": [
@@ -2390,7 +2322,7 @@ export const PLACES: Place[] = [
         "category": "Heritage",
         "subcategory": "Merchant Haveli",
         "description": "Patwon Ki Haveli is the largest and most elaborate haveli in Jaisalmer, actually comprising 5 connected havelis built by wealthy Jain merchant Guman Chand Patwa. The intricate golden sandstone carving covering every inch of the 5-story facade is breathtaking.",
-        "history": "<p>Few places in India carry the weight of history as powerfully as <strong>Patwon Ki Haveli</strong>, a magnificent heritage in <strong>Jaisalmer</strong> commissioned by <strong>Guman Chand Patwa & Sons</strong> in <strong>1800-1860 AD</strong>. Patwon Ki Haveli is the largest and most elaborate haveli in Jaisalmer, actually comprising 5 connected havelis built by wealthy Jain merchant Guman Chand Patwa. The intricate golden sandstone carving covering every inch of the 5-story facade is breathtaking. Since its inception, this extraordinary structure has stood as a testament to Rajasthan's unparalleled architectural heritage, inviting visitors and scholars to unravel the stories etched into every corridor, courtyard, and carved facade.</p>\n          \n          <h3>The Jaisalmeri (Golden Sandstone) Legacy at Patwon Ki Haveli</h3><p>The <strong>Jaisalmeri (Golden Sandstone)</strong> architectural language of <strong>Patwon Ki Haveli</strong> is immediately apparent to any visitor who passes through its grand entrance. Shaped by the cultural vision of <strong>Guman Chand Patwa & Sons</strong>, the monument demonstrates a profound understanding of space, light, and proportion that was centuries ahead of its time. Intricate stone carvings, delicately perforated screens, and thoughtfully positioned water features all contribute to an architectural composition that speaks to both the aesthetic sensibility and practical intelligence of its creators.</p>\n          \n          <p>Few landmarks in Rajasthan carry as rich a historical narrative as <strong>Patwon Ki Haveli</strong>. Since its foundation in <strong>1800-1860 AD</strong>, this heritage has stood witness to the rise and fall of empires, the flourishing of arts and trade, and the gradual evolution of <strong>Jaisalmer</strong> from a medieval stronghold into a vibrant modern city. Successive rulers who added their contributions left not just architectural imprints but also cultural legacies — traditions, artistic styles, and governance practices — that continue to shape the spirit of Jaisalmer and its people to this day.</p>\n          \n          <h3>Key Attractions at Patwon Ki Haveli</h3><p>Among the many wonders at <strong>Patwon Ki Haveli</strong>, the <strong>Intricate Golden Sandstone Carvings</strong> consistently stands out as one of the most memorable experiences. The <strong>5 Connected Havelis</strong> is equally impressive, offering a window into the extraordinary craftsmanship that defines this monument. Visitors also delight in the opportunity to exploring the historic architecture and layouts, as well as the experience of taking scenic photographs of the ancient structures. These encounters combine to create a visit that is rich in sensory impressions, historical insight, and lasting memories.</p>\n          \n          <h3>Visiting Patwon Ki Haveli Today</h3><p>A visit to <strong>Patwon Ki Haveli</strong> in <strong>Jaisalmer</strong> is an experience that resonates long after you leave its precincts. The monument's careful preservation ensures that visitors encounter the same splendours that have awed travellers for centuries, now complemented by modern amenities and expert guided interpretation. Combine with Jaisalmer Fort visit. Morning light on the golden sandstone carving is magical. Allow <strong>1-1.5 Hours</strong> to explore at a comfortable pace — this is a destination where every minute of exploration is richly rewarded.</p>",
+        "history": "<h3>Guman Chand Patwa Builds for His Five Sons</h3><p>At the start of the 19th century <strong>Guman Chand Patwa</strong>, a Jain merchant of Jaisalmer, decided to build a house for each of his five sons, side by side in a single lane. The family name comes from <strong>patwa</strong>, the trade of working silk and gold or silver thread, and the Patwas grew rich on brocade, trading and money-lending in the years when Jaisalmer still profited from the desert caravan routes. Work began around <strong>1800</strong> and the five houses took roughly six decades, until about <strong>1860</strong>, to complete. By then the caravan trade that had paid for them was already fading as goods moved by sea instead, and the family eventually left Jaisalmer. The houses passed to other owners, which is why the five havelis today are run by different hands.</p><h3>Five Havelis in One Lane, Five Different Doors</h3><p>From the street the group reads as one long, continuous five-storey facade, but it is five separate buildings joined wall to wall. The first and grandest, commissioned for the eldest son, is known today as <strong>Kothari's Patwa Haveli</strong> and is run privately as a museum. Another of the five is maintained by the state government; this is the section covered by the standard ticket. The remaining havelis are privately owned, with homes, shops or small private displays, and some charge their own entry. Before buying a ticket, ask which haveli you are entering, because the private sections set their own prices and timings, and a quick look at all five facades from the lane helps you decide which interiors you want to see.</p><h3>Reading the Facade: Jharokhas, Jalis and Brackets</h3><p>The reason people come is the carving. The local yellow sandstone is soft enough to cut finely when freshly quarried and hardens with exposure, so the masons of Jaisalmer could treat it almost like wood. Across the facade there are more than <strong>50 jharokhas</strong>, projecting balconies with domed or curved roofs, each sitting on carved brackets. Between them run <strong>jali</strong> screens, stone panels pierced into geometric and floral lattices that let air in and allowed the women of the household to watch the street unseen. Look closely and the patterns change from house to house: no two balconies are cut exactly alike, and the work on the first haveli is noticeably denser than on the later ones. Stand back against the opposite wall of the lane and look up; the carving continues right to the top floor.</p><h3>Inside: Painted Ceilings and a Merchant's Rooms</h3><p>The interiors show how a wealthy trading family lived. You climb narrow stone stairs past rooms arranged around small courtyards, with wall paintings, mirror work and painted or gilded ceilings in the best-preserved rooms. The museum sections display the objects of merchant life: brass and copper utensils, chests and strongboxes, turbans and costumes, jewellery, furniture and household items, along with Rajasthani paintings. The rooms are small and dim compared with the grandeur outside, which is part of the point: in a desert town, thick walls, small windows and screened balconies kept the heat out.</p><h3>Up to the Rooftop Above the Lane</h3><p>Keep climbing to the roof. From the top the view opens across the flat roofs of the old town to the walls of <strong>Jaisalmer Fort</strong>, about 500 m away, and on a clear day out towards the desert. It is the best place to understand how tightly the havelis are packed into the old merchant quarter.</p><h3>Getting the Lane and the Ticket Right</h3><ul><li><strong>Timing:</strong> the government-maintained haveli is open 9:00 AM to 5:00 PM, all days. Private sections keep different timings.</li><li><strong>Ticket:</strong> government section ₹30 for Indians and ₹100 for foreigners, children free, camera ₹50. Some private havelis charge separately.</li><li><strong>When to come:</strong> morning, when light falls on the carving and the lane is quieter. The lane is narrow and fills with shop stalls and tour groups by late morning.</li><li><strong>Time needed:</strong> 45 minutes at the least, 1 to 1.5 hours to see the interiors and roof, up to 2 hours if you visit more than one haveli. The best months are November to February.</li><li><strong>Combine with:</strong> Salim Singh Haveli, about 500 m away, which has a very different peacock-shaped roofline worth comparing.</li></ul>",
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Patwon_ki_haveli_18.jpg/960px-Patwon_ki_haveli_18.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
         ],
@@ -2479,16 +2411,18 @@ export const PLACES: Place[] = [
         "district": "Jaisalmer",
         "designedBy": "Commissioned under Guman Chand Patwa & Sons",
         "activities": [
-            "Exploring the historic architecture and layouts",
-            "Taking scenic photographs of the ancient structures",
-            "Learning about the rich history and royal heritage of the site"
+            "Walk the full length of the lane and compare the facades of all five havelis, starting with the most ornate first haveli",
+            "Count and compare the jharokhas and jali screens up the five-storey front from the opposite side of the lane",
+            "Tour the painted rooms and merchant-era collection of utensils, costumes and strongboxes inside",
+            "Climb to the rooftop for a view across the old town to Jaisalmer Fort",
+            "Pair the visit with nearby Salim Singh Haveli to compare two styles of merchant house"
         ],
         "accessibility": [
-            "General paths are accessible for visitors",
-            "Restrooms are available on-site or nearby",
-            "Guidance and assistance available at the ticket counter"
+            "The approach is a narrow, busy lane that is walkable but crowded with stalls and people by late morning.",
+            "Inside, the havelis are reached by steep, narrow stone staircases with high steps; there are no lifts.",
+            "Rooms are small with raised thresholds and low doorways, so the interiors and rooftop are difficult for wheelchair users; the carved facade can be seen fully from street level."
         ],
-        "photography": "Photography is allowed in most areas. Normal camera fees may apply inside the monument.",
+        "photography": "The facade is best photographed in the morning, standing against the opposite wall of the lane; it is narrow, so a wide-angle lens helps fit the five storeys in. A camera ticket for the government section is ₹50. Inside, rooms are dim, so steady your camera rather than using flash on the paintings, and check rules in the private havelis, which set their own.",
         "relatedPlaces": [
             "Jaisalmer Fort",
             "Gadisar Lake",
@@ -2496,52 +2430,40 @@ export const PLACES: Place[] = [
         ],
         "faqs": [
             {
-                "question": "Is entry free for Patwon Ki Haveli?",
-                "answer": "No, the entry fee is ₹30 for Indians and ₹100 for foreign tourists."
+                "question": "How much is the ticket for Patwon Ki Haveli?",
+                "answer": "The government-maintained section costs ₹30 for Indians and ₹100 for foreigners, children free, and ₹50 for a camera. Some of the private havelis charge their own entry separately."
             },
             {
-                "question": "What are the opening and closing hours of Patwon Ki Haveli?",
-                "answer": "Patwon Ki Haveli is open from 9:00 AM to 5:00 PM. It is open every day of the week."
+                "question": "What are the timings of Patwon Ki Haveli?",
+                "answer": "The government-maintained haveli is open from 9:00 AM to 5:00 PM, all days. The privately run havelis keep different timings."
             },
             {
-                "question": "What is the best season to visit Patwon Ki Haveli?",
-                "answer": "The best season to visit is during the Winter months (November - February) when the weather is Cool, 5°C - 25°C."
+                "question": "Is Patwon Ki Haveli one building or five?",
+                "answer": "Five. Guman Chand Patwa built five havelis side by side for his five sons, and they read as one long facade from the street."
             },
             {
-                "question": "What are the visiting hours for Patwon Ki Haveli?",
-                "answer": "Patwon Ki Haveli is open from 9 AM to 5 PM. Patwon Ki Haveli is open all days of the week. It is advisable to visit early in the morning to avoid crowds and afternoon heat."
+                "question": "Which of the five havelis should I go inside?",
+                "answer": "The first and most ornate one, known as Kothari's Patwa Haveli, is a private museum; the government-maintained one is covered by the standard ticket. If you have time for only one interior, ask at each door what it shows and what it charges."
             },
             {
-                "question": "What is the entry fee at Patwon Ki Haveli?",
-                "answer": "Entry to this place is completely free for all visitors. Children below a certain age are often admitted free of charge. Camera and video charges may apply separately."
+                "question": "Who built Patwon Ki Haveli and when?",
+                "answer": "Guman Chand Patwa, a Jain merchant who traded in brocade and lent money, started it around 1800, and the five houses were completed around 1860 by him and his sons."
             },
             {
-                "question": "How long does it take to explore Patwon Ki Haveli completely?",
-                "answer": "A thorough visit to Patwon Ki Haveli typically takes around 1-1.5 Hours. If you are interested in the history and want to explore every section carefully, consider allocating an additional hour."
+                "question": "What does Patwa mean?",
+                "answer": "Patwa refers to the trade of working silk and gold or silver thread, which gave the family its name and much of its wealth."
             },
             {
-                "question": "Is photography allowed at Patwon Ki Haveli?",
-                "answer": "Photography is generally permitted for personal use at Patwon Ki Haveli. However, professional photography, videography, and drone flights may require special permission and an additional fee. Always check at the entrance."
+                "question": "How far is Patwon Ki Haveli from Jaisalmer Fort?",
+                "answer": "About 500 m, an easy walk through the old town, so most people see both on the same morning. Salim Singh Haveli is also about 500 m away."
             },
             {
-                "question": "Is Patwon Ki Haveli accessible for people with disabilities?",
-                "answer": "Many heritage monuments in Rajasthan have limited accessibility for people with physical disabilities due to their ancient construction. Ramps and elevators may not be available at all sections. Contact the monument administration in advance for specific assistance."
+                "question": "Can I see the fort from Patwon Ki Haveli?",
+                "answer": "Yes. The rooftop looks across the old town to the walls of Jaisalmer Fort and towards the desert beyond."
             },
             {
-                "question": "Is there a guided tour available at Patwon Ki Haveli?",
-                "answer": "Certified government guides are usually available for hire at the entrance of Patwon Ki Haveli. Audio guides may also be available at major tourist sites. A knowledgeable guide significantly enriches the experience."
-            },
-            {
-                "question": "How do I reach Patwon Ki Haveli?",
-                "answer": "Patwon Ki Haveli is located in Rajasthan, Rajasthan. It is accessible by auto-rickshaw, taxi, or cab-hailing apps like Ola and Uber. The nearest railway station and bus stand will have regular local transport connections to the site."
-            },
-            {
-                "question": "Is parking available near Patwon Ki Haveli?",
-                "answer": "A designated parking area is usually available near major tourist attractions in Rajasthan. The parking fee is nominal. It is advisable to arrive early to secure a parking spot, especially during peak season and weekends."
-            },
-            {
-                "question": "Are there food and water facilities available at Patwon Ki Haveli?",
-                "answer": "Small canteens, tea stalls, or government-approved food courts are available near or inside most major monuments. However, it is always recommended to carry your own water bottle, especially during summer months."
+                "question": "How much time do I need at Patwon Ki Haveli?",
+                "answer": "At least 45 minutes; 1 to 1.5 hours lets you see the facade, one interior and the rooftop. Allow up to 2 hours if you want to go into more than one haveli."
             }
         ],
         "keywords": [
@@ -2570,7 +2492,7 @@ export const PLACES: Place[] = [
         "category": "Temple",
         "subcategory": "Sacred Lake & Temple",
         "description": "Pushkar Lake is one of Hinduism's most sacred lakes, believed created when Lord Brahma dropped a lotus flower. The town has 52 bathing ghats and the only Brahma Temple in the world. The annual Pushkar Camel Fair draws visitors worldwide.",
-        "history": "<p>When <strong>Various rulers over centuries</strong> commissioned the construction of <strong>Pushkar Lake & Brahma Temple</strong> in <strong>14th Century (Temple), Ancient (Lake)</strong>, the ambition was to create a monument that would reflect the power and cultural sophistication of Pushkar for generations to come. Pushkar Lake is one of Hinduism's most sacred lakes, believed created when Lord Brahma dropped a lotus flower. The town has 52 bathing ghats and the only Brahma Temple in the world. The annual Pushkar Camel Fair draws visitors worldwide. Centuries later, this vision stands magnificently fulfilled — Pushkar Lake & Brahma Temple now welcomes hundreds of thousands of visitors annually who come to experience the extraordinary fusion of history, art, and architecture that defines this incomparable landmark.</p>\n          \n          <h3>Structural Wonders of Pushkar Lake & Brahma Temple</h3><p>The <strong>Temple Architecture</strong> heritage visible throughout <strong>Pushkar Lake & Brahma Temple</strong> represents one of Rajasthan's finest contributions to world architecture. Commissioned by <strong>Various rulers over centuries</strong> in <strong>14th Century (Temple), Ancient (Lake)</strong>, this temple was designed not merely as a functional space but as an architectural statement — a declaration in stone of the sophistication and cultural refinement of Pushkar's ruling dynasty. The craftsmanship in every corner reflects the extraordinary talent of artisans who were drawn from across Rajputana to contribute their finest skills to this ambitious royal project.</p>\n          \n          <p>Through the centuries, <strong>Pushkar Lake & Brahma Temple</strong> has witnessed the full arc of Rajasthan's history — periods of great prosperity, times of political upheaval, and the gradual transformation of Pushkar from a medieval royal capital into a modern metropolis. The temple served as the backdrop for countless significant events and royal ceremonies that shaped the destiny of the region. Its walls carry the silent memory of rulers, nobles, and common people whose lives intersected with this remarkable landmark across many generations.</p>\n          \n          <h3>Must-See Features of Pushkar Lake & Brahma Temple</h3><p>No visit to <strong>Pushkar Lake & Brahma Temple</strong> is complete without experiencing its most iconic features. The <strong>Only Brahma Temple in World</strong> is widely regarded as the crown jewel of the entire complex, leaving countless visitors speechless with its beauty and craftsmanship. Equally remarkable is the <strong>Sacred Lake with 52 Ghats</strong>, which showcases the extraordinary technical skill and artistic vision that <strong>Various rulers over centuries</strong> inspired in the craftsmen of Pushkar. The unforgettable experience of attending prayers and experiencing the serene atmosphere adds yet another dimension to what is already a deeply enriching visit.</p>\n          \n          <h3>Your Pushkar Lake & Brahma Temple Experience Awaits</h3><p>The heritage authorities responsible for <strong>Pushkar Lake & Brahma Temple</strong> have worked diligently to ensure visitors receive a world-class experience honouring both the monument's historical importance and the expectations of modern tourism. Pushkar Camel Fair (November) is the most vibrant time. Kartik Purnima (Nov full moon) is holiest. For those wishing to engage most deeply with its history and architecture, guided tours by certified local experts are available and strongly recommended. Plan your visit for <strong>Half Day</strong> and bring a sense of curiosity — Pushkar Lake & Brahma Temple consistently rewards those who look closely and ask questions.</p>",
+        "history": "<h3>The Lotus That Fell From Brahma's Hand</h3>\n<p>Pushkar takes its name from a legend: Lord Brahma, the creator, struck down a demon with a lotus, and where its petals fell to earth, water rose and formed lakes. The largest of these is the lake at the heart of Pushkar town, and the word pushkar itself is linked to the lotus. Hindu texts call Pushkar a <strong>tirtha raj</strong>, a king among pilgrimage places, and the lake is counted among the most sacred lakes in India. A dip here, especially on <strong>Kartik Purnima</strong>, the full moon of the Kartik month in October or November, is believed to wash away sins, and that night the ghats are packed with pilgrims floating leaf-cup lamps on the water.</p>\n<h3>Savitri's Curse and the Rarity of the Brahma Temple</h3>\n<p>Brahma is one of the three great gods of Hinduism, yet temples to him are extremely rare, and Pushkar's is by far the most famous. The legend explains why. Brahma chose Pushkar for a great fire ritual (yagna) that his wife had to attend, but Savitri was late. As the auspicious hour was slipping away, Brahma married a local girl, Gayatri, so the ritual could go ahead. When Savitri arrived, she cursed him: he would be worshipped on earth only at Pushkar. She then withdrew to a hill above the lake, where her temple stands today. It is a legend, not history, but it is the story every priest and shopkeeper in town will tell you, and it is why devotees travel so far to stand before Brahma here.</p>\n<h3>Inside the Brahma Temple</h3>\n<p>The present temple dates largely from the 14th century, though the site is considered far older and has been rebuilt several times. Look for the tall red spire and the carved <strong>hamsa</strong>, the swan that is Brahma's vehicle, over the entrance. A flight of marble steps leads up from the street; inside, devotees have set silver coins into the floor and walls, many inscribed with names. In the sanctum is a four-faced image of Brahma, with Gayatri beside him.</p>\n<p>The temple is open from <strong>6:30 AM to 1:30 PM and 3:00 PM to 8:30 PM</strong>, with a break in the afternoon, and entry is free. Leave shoes at the stalls outside the steps. Photography is not allowed inside. Queues are longest in the early morning, on weekends and festival days, and through the Kartik month.</p>\n<h3>Fifty-Two Ghats Around the Water</h3>\n<p>The lake is ringed by <strong>52 ghats</strong>, stepped landings built over the centuries, many of them by the royal families of Rajasthan and other states. The lake area is accessible from 5:00 AM to 9:00 PM and there is no entry fee. A few ghats are worth knowing by name. <strong>Varaha Ghat</strong> is linked to Vishnu's boar incarnation. <strong>Brahma Ghat</strong> is said to be where Brahma himself bathed. <strong>Gau Ghat</strong>, also called Gandhi Ghat, is where some of Mahatma Gandhi's ashes were immersed in 1948. The evening aarti, with bells, lamps and chanting at the water's edge, is the best time to sit on the steps and watch the town come together; many visitors also come at sunrise, when the lake is still and the bathers are mostly local pilgrims.</p>\n<h3>The Flower in Your Hand: Ghat Etiquette and the Puja Scam</h3>\n<p>Shoes come off before you step onto any ghat, and the steps are a place of worship, not a picnic spot. Do not photograph people bathing, and dress modestly. The most common trouble for first-time visitors is the <strong>puja scam</strong>: someone presses rose petals into your hand, leads you to the water to make an offering for your family, then asks for a large donation, often quoting a figure per family member. Real worship at Pushkar needs no middleman. If you want a puja, decide beforehand and agree any amount clearly; otherwise, politely refuse any flowers held out to you and keep walking. Do not feel obliged by red threads tied to your wrist either.</p>\n<h3>Savitri Hill at Dawn, and the Rules of a Holy Town</h3>\n<p>For the view over the lake and its ghats, climb to the <strong>Savitri Temple</strong> on the hill above town, about a 2 km trek on a steep stepped path. Start before sunrise to reach the top as the light comes up over the lake and the desert. A ropeway also runs up the hill for those who prefer not to walk.</p>\n<p>Pushkar is a holy town: meat and alcohol are not permitted, and you will not find them on restaurant menus. Instead try <strong>malpua</strong>, the sweet fried pancake soaked in syrup that the town is known for, and browse the bazaar lanes that run between the ghats. Pushkar is about 15 km from Ajmer, the nearest major railway junction, and Jaipur airport is about 150 km away. In November the town also hosts the Pushkar Camel Fair, which has its own page; expect much bigger crowds and higher hotel prices then. For a regular visit, half a day lets you see the temple, walk the ghats and stay for the evening aarti.</p>",
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Evening_lights_by_the_Pushkar_Lake%2C_Pushkar.jpg/960px-Evening_lights_by_the_Pushkar_Lake%2C_Pushkar.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
         ],
@@ -2661,68 +2583,64 @@ export const PLACES: Place[] = [
         "district": "Pushkar",
         "designedBy": "Commissioned under Various rulers over centuries",
         "activities": [
-            "Attending prayers and experiencing the serene atmosphere",
-            "Observing the beautiful temple carvings and architectural details",
-            "Experiencing quiet meditation in the spiritual surroundings"
+            "Join the queue for darshan of the four-faced Brahma image, and look for the silver coins set into the temple floor",
+            "Sit on the ghat steps for the evening aarti, when lamps and bells fill the lakefront",
+            "Climb to the Savitri Temple before sunrise, or take the ropeway, for a view over the lake and town",
+            "Walk between named ghats such as Varaha Ghat, Brahma Ghat and Gau (Gandhi) Ghat",
+            "Taste malpua at a sweet shop in the bazaar lanes leading to the ghats",
+            "Take a holy dip at the lake, especially around Kartik Purnima, if you are visiting as a pilgrim"
         ],
         "accessibility": [
-            "General paths are accessible for visitors",
-            "Restrooms are available on-site or nearby",
-            "Guidance and assistance available at the ticket counter"
+            "The Brahma Temple is reached by a flight of marble steps from the street, and shoes must be left outside, so expect to climb barefoot.",
+            "The ghats are stone steps leading down to the water; they can be uneven and wet near the bottom, and there is no level path along the whole shoreline.",
+            "Savitri Temple sits on a hill reached by about a 2 km trek on a steep stepped path; a ropeway is the alternative for those who cannot make the climb.",
+            "The lanes around the lake are narrow and crowded, so most of the visit is on foot; crowds become very heavy around Kartik Purnima and the November fair."
         ],
-        "photography": "Photography is allowed in most areas. Normal camera fees may apply inside the monument.",
+        "photography": "Photography is not allowed inside the Brahma Temple, and you should not photograph people bathing at the ghats. For the classic view of the lake ringed by ghats and white temples, go up the Savitri Temple hill at sunrise. From the ghats themselves, the evening aarti gives the best light and atmosphere; there is no camera fee.",
         "relatedPlaces": [
             "Savitri Temple",
             "Ajmer Sharif Dargah"
         ],
         "faqs": [
             {
-                "question": "Is entry free for Pushkar Lake & Brahma Temple?",
-                "answer": "Yes, entry is completely free for all visitors."
+                "question": "Is the Brahma Temple in Pushkar really the only one in the world?",
+                "answer": "It is often described that way, but there are a few other Brahma temples in India. Pushkar's is by far the most important and famous, and legend says Savitri's curse limited Brahma's worship to this town."
             },
             {
-                "question": "What are the opening and closing hours of Pushkar Lake & Brahma Temple?",
-                "answer": "Pushkar Lake & Brahma Temple is open from 5:00 AM to 9:00 PM. It is open every day of the week."
+                "question": "What are the Brahma Temple and lake timings?",
+                "answer": "The Brahma Temple is open from 6:30 AM to 1:30 PM and 3:00 PM to 8:30 PM. The lake area is open from 5:00 AM to 9:00 PM every day, and entry to both is free."
             },
             {
-                "question": "What is the best season to visit Pushkar Lake & Brahma Temple?",
-                "answer": "The best season to visit is during the Winter / Festival Season months (October - March) when the weather is Pleasant, 8°C - 28°C."
+                "question": "Why was Brahma cursed by Savitri?",
+                "answer": "According to legend, Savitri was late for Brahma's yagna at Pushkar, so he married Gayatri to complete the ritual. Savitri cursed him to be worshipped only at Pushkar, and her temple stands on the hill above the lake."
             },
             {
-                "question": "What are the visiting hours for Pushkar Lake & Brahma Temple?",
-                "answer": "Pushkar Lake & Brahma Temple is open from 9 AM to 5 PM. Pushkar Lake & Brahma Temple is open all days of the week. It is advisable to visit early in the morning to avoid crowds and afternoon heat."
+                "question": "How many ghats are there on Pushkar Lake?",
+                "answer": "There are 52 ghats around the lake. Well-known ones include Varaha Ghat, Brahma Ghat and Gau Ghat, also called Gandhi Ghat, where some of Mahatma Gandhi's ashes were immersed in 1948."
             },
             {
-                "question": "What is the entry fee at Pushkar Lake & Brahma Temple?",
-                "answer": "Entry to this place is completely free for all visitors. Children below a certain age are often admitted free of charge. Camera and video charges may apply separately."
+                "question": "What is the puja scam at the ghats and how do I avoid it?",
+                "answer": "Someone hands you flowers, leads you through a short ritual at the water and then demands a large donation, often per family member. Politely refuse any flowers offered, and if you want a puja, arrange it yourself and agree the amount first."
             },
             {
-                "question": "How long does it take to explore Pushkar Lake & Brahma Temple completely?",
-                "answer": "A thorough visit to Pushkar Lake & Brahma Temple typically takes around Half Day. If you are interested in the history and want to explore every section carefully, consider allocating an additional hour."
+                "question": "Can I take photos in Pushkar?",
+                "answer": "Not inside the Brahma Temple, and not of people bathing at the ghats. Photographing the lake, the town and the aarti from a respectful distance is fine."
             },
             {
-                "question": "Is photography allowed at Pushkar Lake & Brahma Temple?",
-                "answer": "Photography is generally permitted for personal use at Pushkar Lake & Brahma Temple. However, professional photography, videography, and drone flights may require special permission and an additional fee. Always check at the entrance."
+                "question": "Are meat and alcohol available in Pushkar?",
+                "answer": "No. Pushkar is a holy town, so meat and alcohol are not permitted. Vegetarian food is everywhere, and malpua is the local sweet to try."
             },
             {
-                "question": "Is Pushkar Lake & Brahma Temple accessible for people with disabilities?",
-                "answer": "Many heritage monuments in Rajasthan have limited accessibility for people with physical disabilities due to their ancient construction. Ramps and elevators may not be available at all sections. Contact the monument administration in advance for specific assistance."
+                "question": "How do I get to the Savitri Temple?",
+                "answer": "It is about a 2 km trek up a steep stepped path from town, best started before sunrise. A ropeway also goes up the hill."
             },
             {
-                "question": "Is there a guided tour available at Pushkar Lake & Brahma Temple?",
-                "answer": "Certified government guides are usually available for hire at the entrance of Pushkar Lake & Brahma Temple. Audio guides may also be available at major tourist sites. A knowledgeable guide significantly enriches the experience."
+                "question": "When is the best time to visit Pushkar?",
+                "answer": "October to March, when temperatures are around 8°C to 28°C. Kartik Purnima, the full moon of Kartik in October or November, is the holiest time and coincides with the Pushkar Camel Fair, so expect heavy crowds."
             },
             {
-                "question": "How do I reach Pushkar Lake & Brahma Temple?",
-                "answer": "Pushkar Lake & Brahma Temple is located in Rajasthan, Rajasthan. It is accessible by auto-rickshaw, taxi, or cab-hailing apps like Ola and Uber. The nearest railway station and bus stand will have regular local transport connections to the site."
-            },
-            {
-                "question": "Is parking available near Pushkar Lake & Brahma Temple?",
-                "answer": "A designated parking area is usually available near major tourist attractions in Rajasthan. The parking fee is nominal. It is advisable to arrive early to secure a parking spot, especially during peak season and weekends."
-            },
-            {
-                "question": "Are there food and water facilities available at Pushkar Lake & Brahma Temple?",
-                "answer": "Small canteens, tea stalls, or government-approved food courts are available near or inside most major monuments. However, it is always recommended to carry your own water bottle, especially during summer months."
+                "question": "How do I reach Pushkar Lake?",
+                "answer": "Pushkar is about 15 km from Ajmer Junction, the nearest major railway station, and about 150 km from Jaipur Airport. From Ajmer, buses and taxis run to Pushkar, and the lake is a short walk from the town centre."
             }
         ],
         "keywords": [
@@ -2751,7 +2669,7 @@ export const PLACES: Place[] = [
         "category": "Wildlife",
         "subcategory": "National Park / Tiger Reserve",
         "description": "Ranthambore is India's most famous tiger reserve, spread over 1,334 sq km with Bengal tigers, leopards, crocodiles and 300+ bird species. The 10th-century Ranthambore Fort within the park adds historical uniqueness.",
-        "history": "<p><strong>Ranthambore National Park</strong> is one of <strong>Sawai Madhopur</strong>'s most celebrated wildlifes, built in <strong>Sanctuary: 1955, National Park: 1980</strong> by <strong>Nature / Government of India</strong>. Ranthambore is India's most famous tiger reserve, spread over 1,334 sq km with Bengal tigers, leopards, crocodiles and 300+ bird species. The 10th-century Ranthambore Fort within the park adds historical uniqueness. Its construction marked a defining chapter in Rajasthan's architectural history, establishing Sawai Madhopur as an enduring centre of power, culture, and artistic brilliance that would captivate visitors for centuries to come.</p>\n          \n          <h3>Architectural Brilliance of Ranthambore National Park</h3><p>The <strong>Natural Forest & 10th Century Fort</strong> style that defines <strong>Ranthambore National Park</strong> is one of its most captivating characteristics. Every element — from soaring gateways and intricately carved pillars to domed pavilions and ornate inner chambers — reflects the sophisticated design principles that <strong>Nature / Government of India</strong> brought to life in Sawai Madhopur. The seamless integration of diverse architectural traditions gives Ranthambore National Park a visual depth that rewards careful observation, revealing new layers of artistry with every visit to this extraordinary wildlife.</p>\n          \n          <p>The historical significance of <strong>Ranthambore National Park</strong> extends far beyond its architectural beauty. During its heyday, this wildlife in <strong>Sawai Madhopur</strong> functioned as a dynamic hub of political power, cultural patronage, and vibrant social life. Courts within its walls made decisions that impacted thousands; festivals celebrated in its courtyards reflected the rich traditions of Rajputana; and diplomatic meetings conducted in its grand halls shaped relationships between powerful kingdoms across the Indian subcontinent.</p>\n          \n          <h3>Highlights of a Visit to Ranthambore National Park</h3><p>A visit to <strong>Ranthambore National Park</strong> in Sawai Madhopur offers a succession of remarkable experiences that paint a vivid picture of Rajasthan's glorious heritage. The <strong>Bengal Tiger Sightings</strong> alone justifies the journey — its intricate details and sheer visual impact have made it one of the most photographed features in all of Rajasthan. The <strong>Padam Lake</strong> provides yet another unforgettable moment, while the chance to enjoying scenic views and natural landscapes gives visitors a direct, personal connection to the living history of this extraordinary place.</p>\n          \n          <h3>Making the Most of Ranthambore National Park</h3><p>For travellers seeking an authentic encounter with Rajasthan's royal heritage, <strong>Ranthambore National Park</strong> in <strong>Sawai Madhopur</strong> is an unmissable destination. The monument has been thoughtfully managed to balance accessibility with conservation, ensuring that the craftsmanship of <strong>Sanctuary: 1955, National Park: 1980</strong> remains as impactful today as when <strong>Nature / Government of India</strong> first presented it to the world. April-June: highest tiger sighting probability at water holes. Book 3-4 safaris minimum. A recommended visit of <strong>2-3 Safaris (2 Days)</strong> gives ample time to appreciate both grand architectural gestures and subtle artistic details.</p>",
+        "history": "<h3>From Jaipur Shikargah to a Project Tiger Reserve</h3><p>Long before it was a national park, the dry deciduous forest around Ranthambore was a hunting preserve of the Maharajas of Jaipur, who brought guests here for tiger shoots. The best-remembered of these came in 1961, when Queen Elizabeth II and Prince Philip visited and Prince Philip shot a tiger. Protection arrived in stages: the forest was declared the Sawai Madhopur Game Sanctuary in <strong>1955</strong>, was among the first reserves brought under <strong>Project Tiger in 1973</strong>, and was notified as a national park in <strong>1980</strong>. In the late 1970s, villages inside the core were moved out of the forest. It was a hard process for the families involved, but it is the reason the grassland around the lakes is so open today. Fateh Singh Rathore, the forest officer who ran the park through those years, is still the name older guides bring up when they talk about how Ranthambore was saved.</p><h3>Machli and the Lakes Below the Fort</h3><p>Ranthambore became famous for tigers that hunt in daylight and in the open, and most of those images come from a chain of lakes in the old core: <strong>Padam Talao</strong>, <strong>Rajbagh Talao</strong> and <strong>Malik Talao</strong>, with the walls of Ranthambore Fort on the ridge above. The best-known tigress of all, <strong>Machli (T-16)</strong>, held this lake country for years. She was filmed fighting a large mugger crocodile, became the most photographed tiger in India, and died in 2016. Her descendants still hold territories across the reserve, and tigers from Ranthambore were moved to Sariska from 2008 to bring that reserve back to life. Around the lakes, look for sambar wading belly-deep to feed on water plants, chital herds on the grass, marsh crocodiles on the banks and ruined pavilions along the shore. <strong>Jogi Mahal</strong>, the old forest lodge on Padam Talao, stands beside a huge banyan tree; it no longer takes guests.</p><h3>Zones, Permits and the Booking Scramble</h3><p>The park is split into numbered safari zones. The lower numbers cover the older core with the lakes and the fort ridge, while the higher-numbered zones were added later in the outer forest, where leopard sightings are often reported. Every safari is tied to one zone. It is printed on your permit, and the vehicle may not leave that zone during the drive, so the zone you are given matters as much as the date. Bookings are made online through the Rajasthan Forest Department's booking portal and open well in advance. For weekends, Diwali and the Christmas–New Year weeks the popular zones sell out early, and offline counters often have nothing left. Carry the same photo ID you used while booking, because it is checked at the gate. A forest guide rides in every vehicle and decides where to stop.</p><h3>Gypsy or Canter?</h3><p>Two kinds of vehicle run the safaris. The <strong>gypsy</strong> is an open six-seat jeep. It is quieter, turns quickly when a tiger moves, and gives each passenger an unblocked view, so most photographers book it. The <strong>canter</strong> is an open-topped truck with about 20 seats. It is cheaper per seat and easier to get at short notice, but it is noisier, sits higher and cannot reposition quickly on narrow tracks. Both pick passengers up from hotels along Ranthambore Road before the gates open. The safari fare is charged on top of the park entry fee, which is ₹200 for Indians and ₹1000 for foreigners (₹100 and ₹500 for children). Confirm the full amount on the booking portal before you pay. The morning safari runs <strong>6:00 AM to 10:00 AM</strong> and the afternoon safari <strong>2:30 PM to 6:00 PM</strong>.</p><h3>July 1 to September 30: The Monsoon Shutdown</h3><p>The park is <strong>closed from July 1 to September 30</strong> every year. Rain turns the forest tracks to mud, the grass grows head-high and the forest gets a rest from vehicles. When it reopens in October the hills are green and the lakes full. Winter mornings in December and January are properly cold in an open vehicle, so carry a jacket, cap and gloves. By April–June, water shrinks to a few pools and tigers spend the hot hours lying close to them. That is why this season gives the best chance of a sighting, even though temperatures reach about 45°C. If seeing a tiger matters to you, book three or four safaris. A single drive is a gamble, and many visitors who come for one leave without a sighting.</p><h3>The Fort Road and Trinetra Ganesh</h3><p>Ranthambore Fort, first built in the 10th century, stands on a hill inside the reserve. The road to it from the park entrance is used every day by pilgrims going to the <strong>Trinetra Ganesh temple</strong> inside the fort, and that visit does not need a safari permit. The fort's own story, from Hammir Dev Chauhan to Alauddin Khalji's siege of 1301, is told on its own page on this site. Treat it as a separate outing between two safaris rather than trying to squeeze it into a drive.</p>",
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Ranthambore_National_Park.JPG/960px-Ranthambore_National_Park.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
         ],
@@ -2847,16 +2765,19 @@ export const PLACES: Place[] = [
         "district": "Sawai Madhopur",
         "designedBy": "Commissioned under Nature / Government of India",
         "activities": [
-            "Enjoying scenic views and natural landscapes",
-            "Watching native birds and wildlife in their habitat",
-            "Capturing photographs of beautiful sunset/sunrise views"
+            "Take a morning or afternoon gypsy safari in your allotted zone, watching for tigers along the lakes and waterholes",
+            "Watch sambar feeding in the water at Padam Talao and marsh crocodiles basking on the banks of Rajbagh and Malik Talao",
+            "Book three or four safaris across different zones and time slots to improve your chance of a tiger sighting",
+            "Look for raptors, peafowl, treepies and waterbirds between big-cat sightings, with binoculars ready",
+            "Between safaris, take the fort road to Ranthambore Fort and the Trinetra Ganesh temple (no safari permit needed)"
         ],
         "accessibility": [
-            "General paths are accessible for visitors",
-            "Restrooms are available on-site or nearby",
-            "Guidance and assistance available at the ticket counter"
+            "Every visit inside the park is by open vehicle: a gypsy has a high step up, and a canter has steep, narrow steps at the back, so help may be needed to climb in.",
+            "Safaris last about four hours on rough, rocky and dusty tracks with no stops for toilets. The ride is bumpy and can be hard on back or neck problems.",
+            "From April to June open vehicles get very hot (up to about 45°C); December–January mornings are cold. There is no shelter in the vehicle either way.",
+            "Ranthambore Fort, reached by the fort road, involves a long climb on stone steps and uneven ramps."
         ],
-        "photography": "Photography is allowed in most areas. Normal camera fees may apply inside the monument.",
+        "photography": "The best light is in the first hour of the morning safari and the last hour of the afternoon one, when tigers are most active around Padam Talao and the waterholes. A gypsy gives a far steadier platform than a crowded canter. Flash photography is not allowed, and you must stay seated and keep your voice down; standing up in the vehicle for a shot is not permitted. Bring a long lens of 300 mm or more, because vehicles must stay on the tracks.",
         "relatedPlaces": [
             "Ranthambore Fort",
             "Sawai Madhopur",
@@ -2864,52 +2785,44 @@ export const PLACES: Place[] = [
         ],
         "faqs": [
             {
-                "question": "Is entry free for Ranthambore National Park?",
-                "answer": "No, the entry fee is ₹200 for Indians and ₹1000 for foreign tourists."
+                "question": "Can I choose which safari zone I get at Ranthambore?",
+                "answer": "You pick a zone when booking online if seats are free, and it is printed on your permit. The vehicle cannot leave that zone during the drive, and the zone cannot be changed at the gate."
             },
             {
-                "question": "What are the opening and closing hours of Ranthambore National Park?",
-                "answer": "Ranthambore National Park is open from 6:00 AM (Oct-Mar) / 6:30 AM (Apr-Jun) to 6:00 PM. It is closed on CLOSED: July 1 - September 30 (Monsoon season)."
+                "question": "Should I book a gypsy or a canter?",
+                "answer": "A gypsy (six seats) is quieter, turns quickly and is much better for photography. A canter (about 20 seats) costs less per seat and is easier to get at short notice, but it is noisier and slower to reach a sighting."
             },
             {
-                "question": "What is the best season to visit Ranthambore National Park?",
-                "answer": "The best season to visit is during the Winter best, Summer highest tiger sightings months (October - June (Park Open Season)) when the weather is 10°C - 45°C varies by season."
+                "question": "What are the safari timings?",
+                "answer": "The morning safari runs from 6:00 AM to 10:00 AM and the afternoon safari from 2:30 PM to 6:00 PM. The park opens at 6:00 AM from October to March and 6:30 AM from April to June, and is closed from July 1 to September 30 for the monsoon."
             },
             {
-                "question": "What are the visiting hours for Ranthambore National Park?",
-                "answer": "Ranthambore National Park is open from 9 AM to 5 PM. Ranthambore National Park is open all days of the week. It is advisable to visit early in the morning to avoid crowds and afternoon heat."
+                "question": "What does it cost to enter Ranthambore?",
+                "answer": "The park entry fee is ₹200 for Indians and ₹1000 for foreigners, and ₹100 and ₹500 for children. The safari vehicle (gypsy or canter) is charged separately when you book."
             },
             {
-                "question": "What is the entry fee at Ranthambore National Park?",
-                "answer": "Entry to this place is completely free for all visitors. Children below a certain age are often admitted free of charge. Camera and video charges may apply separately."
+                "question": "Who decides where the safari vehicle goes?",
+                "answer": "A forest guide rides in every gypsy and canter and decides where to stop within your zone. Drivers must stay on the marked tracks, so tell the guide early if you are hoping for birds or crocodiles as well as tigers."
             },
             {
-                "question": "How long does it take to explore Ranthambore National Park completely?",
-                "answer": "A thorough visit to Ranthambore National Park typically takes around 2-3 Safaris (2 Days). If you are interested in the history and want to explore every section carefully, consider allocating an additional hour."
+                "question": "When do I have the best chance of seeing a tiger?",
+                "answer": "April to June. Water shrinks to a few pools then, and tigers stay close to them. Winter is more comfortable, but sightings are less certain."
             },
             {
-                "question": "Is photography allowed at Ranthambore National Park?",
-                "answer": "Photography is generally permitted for personal use at Ranthambore National Park. However, professional photography, videography, and drone flights may require special permission and an additional fee. Always check at the entrance."
+                "question": "How many safaris should I book?",
+                "answer": "At least two or three over two days, and three or four if seeing a tiger is the main reason for your trip. A single safari often ends without a sighting."
             },
             {
-                "question": "Is Ranthambore National Park accessible for people with disabilities?",
-                "answer": "Many heritage monuments in Rajasthan have limited accessibility for people with physical disabilities due to their ancient construction. Ramps and elevators may not be available at all sections. Contact the monument administration in advance for specific assistance."
+                "question": "Can I visit Ranthambore Fort without a safari?",
+                "answer": "Yes. Pilgrims and visitors use the fort road from the park entrance to reach the fort and the Trinetra Ganesh temple without a safari permit. The fort has its own page on this site."
             },
             {
-                "question": "Is there a guided tour available at Ranthambore National Park?",
-                "answer": "Certified government guides are usually available for hire at the entrance of Ranthambore National Park. Audio guides may also be available at major tourist sites. A knowledgeable guide significantly enriches the experience."
+                "question": "What should I wear on a Ranthambore safari?",
+                "answer": "Wear khaki, olive or other earth colours, not bright clothes, and take a scarf for the dust. On December–January mornings, carry a warm jacket and gloves, because the vehicles are open."
             },
             {
-                "question": "How do I reach Ranthambore National Park?",
-                "answer": "Ranthambore National Park is located in Rajasthan, Rajasthan. It is accessible by auto-rickshaw, taxi, or cab-hailing apps like Ola and Uber. The nearest railway station and bus stand will have regular local transport connections to the site."
-            },
-            {
-                "question": "Is parking available near Ranthambore National Park?",
-                "answer": "A designated parking area is usually available near major tourist attractions in Rajasthan. The parking fee is nominal. It is advisable to arrive early to secure a parking spot, especially during peak season and weekends."
-            },
-            {
-                "question": "Are there food and water facilities available at Ranthambore National Park?",
-                "answer": "Small canteens, tea stalls, or government-approved food courts are available near or inside most major monuments. However, it is always recommended to carry your own water bottle, especially during summer months."
+                "question": "How far is the park from Sawai Madhopur railway station?",
+                "answer": "About 11 km. Most hotels are along Ranthambore Road between the town and the park, and safari vehicles pick guests up from their hotels."
             }
         ],
         "keywords": [
@@ -2938,7 +2851,7 @@ export const PLACES: Place[] = [
         "category": "Temple",
         "subcategory": "Jain Temple Complex",
         "description": "Dilwara Temples are considered the finest examples of Jain temple architecture in India. These 5 marble temples built between 11th-13th centuries feature extraordinary marble carvings so intricate they rival the Taj Mahal in craftsmanship.",
-        "history": "<p>The story of <strong>Dilwara Temples</strong> begins in <strong>1031 - 1230 AD</strong>, when <strong>Vimal Shah & Tejpal Shah</strong> envisioned a structure that would embody the grandeur of Rajputana and define the skyline of Mount Abu for generations. Dilwara Temples are considered the finest examples of Jain temple architecture in India. These 5 marble temples built between 11th-13th centuries feature extraordinary marble carvings so intricate they rival the Taj Mahal in craftsmanship. Over the decades that followed, the monument evolved into a complex of extraordinary sophistication, drawing master craftsmen and artisans from across the Indian subcontinent who dedicated their finest skills to every stone, pillar, and archway.</p>\n          \n          <h3>Architecture and Design of Dilwara Temples</h3><p>Architecturally, <strong>Dilwara Temples</strong> is a masterwork of the <strong>Jain Temple Architecture (White Marble)</strong> tradition. The structural ingenuity displayed throughout speaks volumes about the engineering knowledge of craftsmen who brought the vision of <strong>Vimal Shah & Tejpal Shah</strong> to life in <strong>Mount Abu</strong>. Ornate jali screens, perfectly proportioned arches, and meticulously planned courtyards work together to create an environment that is simultaneously grand in scale and exquisitely refined in detail — a balance rarely achieved in any era of construction.</p>\n          \n          <p>Over the generations following its construction in <strong>1031 - 1230 AD</strong>, <strong>Dilwara Temples</strong> evolved from the personal project of <strong>Vimal Shah & Tejpal Shah</strong> into a living institution at the heart of Mount Abu's cultural identity. Successive rulers added their own contributions; scholars gathered within its precincts to learn and debate; artists found inspiration in its ornate corridors; and ordinary citizens looked to it as an enduring symbol of stability and civic pride. This layered history elevates Dilwara Temples from a mere monument into a true landmark of human civilisation.</p>\n          \n          <h3>What to Expect at Dilwara Temples</h3><p>Visitors to <strong>Dilwara Temples</strong> are treated to an experience that combines visual splendour, historical depth, and cultural immersion in equal measure. The iconic <strong>Vimal Vasahi Temple (1031 AD)</strong> never fails to impress, drawing admiration from first-time visitors and seasoned travellers alike. The <strong>Luna Vasahi Temple (1230 AD)</strong> offers a contrasting but equally compelling perspective on the artistry that defines this landmark. Those wishing to engage more deeply will find that observing the beautiful temple carvings and architectural details provides an especially rewarding way to appreciate its many layers.</p>\n          \n          <h3>Dilwara Temples — A Living Heritage</h3><p>In an age of constant change, <strong>Dilwara Temples</strong> stands as a reassuring constant — a living connection to the remarkable civilisation that flourished in <strong>Mount Abu</strong> under the stewardship of rulers like <strong>Vimal Shah & Tejpal Shah</strong>. Modern visitors who pass through its gates join a distinguished line of travellers stretching back over <strong>995 years</strong> of history, each finding in this extraordinary temple something that speaks to their own curiosity or historical imagination. Visit on weekdays to avoid crowds. Spend time slowly appreciating each carving detail. Allow <strong>2-3 Hours</strong> for a visit that will linger long in the memory.</p>",
+        "history": "<h3>Vimal Shah and the Temple of 1031</h3><p>The oldest shrine at Dilwara, the <strong>Vimal Vasahi</strong>, was commissioned in 1031 AD by Vimal Shah, a minister and commander of Bhima I, the Chalukya (Solanki) king of Gujarat. It is dedicated to Adinath (Rishabhdev), the first Tirthankara. Two stories are told about its making, and both belong to legend rather than record: that Vimal Shah had to buy the hillside from local Brahmins by covering it with coins, and that the white marble was carried up from the Arasur hills near Ambaji on the backs of elephants. What you can see for yourself is the result. From outside the building looks plain, almost severe. Step through and a courtyard opens up, ringed by a corridor of small cells, each holding a seated Tirthankara and each with its own carved ceiling panel.</p><p>In front of the temple stands the <strong>Hastishala</strong>, the elephant hall, added in the 12th century by Prithvipal, a descendant of Vimal Shah's family. Its row of marble elephants once carried figures of the donor's relatives, and a mounted figure of Vimal Shah is placed among them.</p><h3>Vastupal, Tejpal and the Luna Vasahi</h3><p>Two centuries later, in 1230 AD, the brothers <strong>Vastupal and Tejpal</strong>, ministers of the Vaghela rulers of Gujarat at Dholka, built the second great temple. They named it <strong>Luna Vasahi</strong> in memory of their brother Luniga and dedicated it to Neminath, the 22nd Tirthankara. Many visitors find the carving here even finer than in the older temple: the marble is cut back so thinly in places that light passes through the edges. Near the sanctum are two matching niches that guides call <strong>Deorani-Jethani</strong>; tradition credits them to the wives of the two brothers. Luna Vasahi has its own elephant hall too, with a line of carved elephants facing the shrine.</p><h3>The Ceilings: Sixteen Goddesses and a Hanging Lotus</h3><p>The single most useful piece of advice at Dilwara is to look up. In the assembly hall (rang mandap) of Vimal Vasahi, a circular dome rises in stepped rings of dancers, musicians and riders, and around its rim stand sixteen <strong>vidyadevis</strong>, the Jain goddesses of learning. In Luna Vasahi the central dome ends in a single marble pendant shaped like an opening lotus, which hangs down into the hall. The smaller ceiling panels along the corridors are worth a slower look: they show scenes from Jain texts and from stories shared with Hindu tradition, including episodes from the life of Krishna. Stand directly under each dome for a minute; the detail only resolves once your eyes adjust to the soft indoor light.</p><h3>Pittalhar, Khartar Vasahi and the Mahavir Shrine</h3><p>Dilwara is a group of five temples, and the three smaller ones are often rushed. The <strong>Pittalhar</strong> temple takes its name from its large metal image of Rishabhdev, cast mostly in brass (pittal). The <strong>Khartar Vasahi</strong>, dedicated to Parshvanath and built in the 15th century, is the tallest building in the complex, with three storeys and grey stone outer walls carved with figures, a clear contrast to the white interiors next door. The small <strong>Mahavir Swami</strong> temple dates from the late 16th century and is known for the painted panels on its porch, added much later. Seeing all five gives a sense of how the site grew over roughly five hundred years.</p><h3>Noon Entry, Locked Phones and the Dress Rule</h3><p>Mornings are reserved for worship: from 6:00 AM to 12:00 PM the temples are open to Jains only. <strong>Non-Jain visitors are admitted from 12:00 PM to 5:00 PM</strong>, every day, and entry is free. Photography and videography are strictly prohibited, and mobile phones must be deposited outside before you go in, so plan to leave cameras in your vehicle or hotel. Shoes and all leather items, including belts, wallets and bags, stay outside as well. Dress modestly, with shoulders and knees covered, and keep your voice down; staff do enforce silence. A queue usually forms just before noon, and it is longest on weekends and holidays, when Mount Abu fills with visitors from Gujarat. Weekday afternoons are calmer.</p><h3>Fitting Dilwara Into a Day on Mount Abu</h3><p>The temples sit on Dilwara Road, about 2.5 km from Mount Abu town and the same distance from Nakki Lake, so a taxi or a gentle uphill walk gets you there. Because entry for non-Jains starts only at noon, a good plan is a morning at Nakki Lake or Guru Shikhar (15 km), Dilwara from midday, and Achalgarh Fort (11 km) later in the afternoon. Allow 2 to 3 hours for the temples if you want to see all five properly. The hill station is reached by a winding road from Abu Road railway station (28 km); the nearest airport is Udaipur (185 km). November to February is the most comfortable season, with temperatures of 5°C to 22°C, but remember that the marble floors are cold underfoot in winter afternoons.</p>",
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/8/81/Delwada.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
         ],
@@ -3029,16 +2942,19 @@ export const PLACES: Place[] = [
         "district": "Mount Abu",
         "designedBy": "Commissioned under Vimal Shah & Tejpal Shah",
         "activities": [
-            "Attending prayers and experiencing the serene atmosphere",
-            "Observing the beautiful temple carvings and architectural details",
-            "Experiencing quiet meditation in the spiritual surroundings"
+            "Stand beneath the rang mandap dome of Vimal Vasahi and pick out the sixteen vidyadevis around its rim",
+            "Find the hanging marble lotus pendant at the centre of the Luna Vasahi dome",
+            "Look for the Deorani-Jethani niches in Luna Vasahi and the marble elephants of the Hastishala",
+            "Walk on to the three-storeyed Khartar Vasahi and the small Pittalhar and Mahavir Swami temples that most groups skip",
+            "Pair the noon visit with a morning at Nakki Lake or Guru Shikhar and an afternoon drive to Achalgarh"
         ],
         "accessibility": [
-            "General paths are accessible for visitors",
-            "Restrooms are available on-site or nearby",
-            "Guidance and assistance available at the ticket counter"
+            "The visit is made barefoot on marble floors that are cold in winter and can feel slippery; there are steps at temple entrances and between some halls",
+            "Phones, cameras, shoes and leather items must be left outside, so carry as little as possible",
+            "Mount Abu is a hill town at altitude reached by a winding road from Abu Road, and the approach from the parking area involves a short walk",
+            "Crowds before the 12:00 PM opening for non-Jains can mean standing in a queue, especially on weekends"
         ],
-        "photography": "Photography is allowed in most areas. Normal camera fees may apply inside the monument.",
+        "photography": "Photography and videography are strictly prohibited inside the Dilwara complex, and mobile phones must be deposited outside before entry. The only pictures you can take are of the approach road and the wooded hillside around the temples. Plan to remember the ceilings rather than record them; official postcards and books are the usual way to take images home.",
         "relatedPlaces": [
             "Nakki Lake",
             "Guru Shikhar",
@@ -3046,52 +2962,40 @@ export const PLACES: Place[] = [
         ],
         "faqs": [
             {
-                "question": "Is entry free for Dilwara Temples?",
-                "answer": "Yes, entry is completely free for all visitors."
+                "question": "Why can non-Jains only enter Dilwara after noon?",
+                "answer": "The mornings, from 6:00 AM to 12:00 PM, are reserved for Jain worship. Non-Jain visitors are admitted from 12:00 PM to 5:00 PM, every day of the week."
             },
             {
-                "question": "What are the opening and closing hours of Dilwara Temples?",
-                "answer": "Dilwara Temples is open from 12:00 PM to 5:00 PM. It is open every day of the week."
+                "question": "Do I have to pay to enter the Dilwara Temples?",
+                "answer": "No. Entry is free for all visitors, and there is no camera fee because cameras are not allowed inside."
             },
             {
-                "question": "What is the best season to visit Dilwara Temples?",
-                "answer": "The best season to visit is during the Winter months (November - February) when the weather is Cool, 5°C - 22°C."
+                "question": "Can I take my mobile phone inside?",
+                "answer": "No. Mobile phones must be deposited outside, and photography and videography are strictly prohibited throughout the complex."
             },
             {
-                "question": "What are the visiting hours for Dilwara Temples?",
-                "answer": "Dilwara Temples is open from 9 AM to 5 PM. Dilwara Temples is open all days of the week. It is advisable to visit early in the morning to avoid crowds and afternoon heat."
+                "question": "Which of the five temples is the oldest?",
+                "answer": "Vimal Vasahi, built in 1031 AD by Vimal Shah, a minister of the Chalukya king Bhima I, and dedicated to Adinath. Luna Vasahi followed in 1230 AD."
             },
             {
-                "question": "What is the entry fee at Dilwara Temples?",
-                "answer": "Entry to this place is completely free for all visitors. Children below a certain age are often admitted free of charge. Camera and video charges may apply separately."
+                "question": "Who were Vastupal and Tejpal?",
+                "answer": "They were brothers who served as ministers to the Vaghela rulers of Gujarat. In 1230 AD they built Luna Vasahi, dedicated to Neminath and named after their brother Luniga."
             },
             {
-                "question": "How long does it take to explore Dilwara Temples completely?",
-                "answer": "A thorough visit to Dilwara Temples typically takes around 2-3 Hours. If you are interested in the history and want to explore every section carefully, consider allocating an additional hour."
+                "question": "What should I wear to Dilwara?",
+                "answer": "Modest clothing with shoulders and knees covered. Shoes and all leather items, including belts and wallets, must be left outside."
             },
             {
-                "question": "Is photography allowed at Dilwara Temples?",
-                "answer": "Photography is generally permitted for personal use at Dilwara Temples. However, professional photography, videography, and drone flights may require special permission and an additional fee. Always check at the entrance."
+                "question": "What are the Deorani-Jethani niches?",
+                "answer": "They are two matching carved niches in Luna Vasahi. Tradition says they were built by the wives of Vastupal and Tejpal, though this is a story rather than documented history."
             },
             {
-                "question": "Is Dilwara Temples accessible for people with disabilities?",
-                "answer": "Many heritage monuments in Rajasthan have limited accessibility for people with physical disabilities due to their ancient construction. Ramps and elevators may not be available at all sections. Contact the monument administration in advance for specific assistance."
+                "question": "How far is Dilwara from Nakki Lake?",
+                "answer": "About 2.5 km, the same distance as from Mount Abu town. Many visitors spend the morning at the lake and reach Dilwara around noon."
             },
             {
-                "question": "Is there a guided tour available at Dilwara Temples?",
-                "answer": "Certified government guides are usually available for hire at the entrance of Dilwara Temples. Audio guides may also be available at major tourist sites. A knowledgeable guide significantly enriches the experience."
-            },
-            {
-                "question": "How do I reach Dilwara Temples?",
-                "answer": "Dilwara Temples is located in Rajasthan, Rajasthan. It is accessible by auto-rickshaw, taxi, or cab-hailing apps like Ola and Uber. The nearest railway station and bus stand will have regular local transport connections to the site."
-            },
-            {
-                "question": "Is parking available near Dilwara Temples?",
-                "answer": "A designated parking area is usually available near major tourist attractions in Rajasthan. The parking fee is nominal. It is advisable to arrive early to secure a parking spot, especially during peak season and weekends."
-            },
-            {
-                "question": "Are there food and water facilities available at Dilwara Temples?",
-                "answer": "Small canteens, tea stalls, or government-approved food courts are available near or inside most major monuments. However, it is always recommended to carry your own water bottle, especially during summer months."
+                "question": "Is it worth seeing the three smaller temples?",
+                "answer": "Yes. The Khartar Vasahi is the tallest building in the group, the Pittalhar has a large brass-dominated image of Rishabhdev, and the Mahavir Swami shrine has painted panels on its porch."
             }
         ],
         "keywords": [
@@ -3120,7 +3024,7 @@ export const PLACES: Place[] = [
         "category": "Fort",
         "subcategory": "Ground Fort",
         "description": "Junagarh Fort is Rajasthan's only undefeated ground-level fort, built on flat desert land rather than a hill. Built with red sandstone and marble, it houses 37 palaces, temples and pavilions and has never been conquered in its history.",
-        "history": "<p>Rising majestically in <strong>Bikaner</strong>, Rajasthan, <strong>Junagarh Fort</strong> is a timeless tribute to its founder <strong>Raja Rai Singh</strong>, who ordered its construction in <strong>1593 AD</strong>. Junagarh Fort is Rajasthan's only undefeated ground-level fort, built on flat desert land rather than a hill. Built with red sandstone and marble, it houses 37 palaces, temples and pavilions and has never been conquered in its history. Recognised today as Only undefeated ground-level fort in Rajasthan, this remarkable structure has earned its place among the most celebrated destinations in all of India, drawing scholars, historians, and travellers from every corner of the globe.</p>\n          \n          <h3>Junagarh Fort — Rajput-Mughal (Sandstone & Marble) Architecture at Its Finest</h3><p>What makes <strong>Junagarh Fort</strong> architecturally extraordinary is the way its <strong>Rajput-Mughal (Sandstone & Marble)</strong> design traditions have been applied with such precision and artistry. The builders who worked under the patronage of <strong>Raja Rai Singh</strong> were masters of their craft — every carved surface, every proportioned arch, and every perfectly planned courtyard speaks of decades of accumulated knowledge in stone-working and spatial design. The result continues to astonish architects and historians even by contemporary standards.</p>\n          \n          <p>The role of <strong>Junagarh Fort</strong> in shaping Bikaner's cultural and political landscape cannot be overstated. From the moment <strong>Raja Rai Singh</strong> unveiled it in <strong>1593 AD</strong>, this fort became inseparable from the identity of the entire region. It served as the stage for royal coronations, grand durbars, and important religious ceremonies that defined the rhythms of Rajputana life for centuries. Even in times of conflict, Junagarh Fort stood firm as a symbol of continuity and cultural resilience.</p>\n          \n          <h3>The Finest Features of Junagarh Fort</h3><p>The range of extraordinary sights at <strong>Junagarh Fort</strong> ensures that every visitor carries something unique away with them. The magnificent <strong>Anup Mahal (Gold Leaf Paintings)</strong> has long been the centrepiece of the entire complex — so remarkable that it alone has been the subject of scholarly studies and artistic tributes for decades. The equally impressive <strong>Phool Mahal</strong> showcases a different facet of the <strong>Rajput-Mughal (Sandstone & Marble)</strong> tradition that makes Junagarh Fort such a rich experience. The <strong>Chandra Mahal</strong> rounds off a trio of must-see attractions central to any thorough exploration of this iconic Bikaner landmark.</p>\n          \n          <h3>Planning Your Visit to Junagarh Fort</h3><p>Today, <strong>Junagarh Fort</strong> welcomes visitors from across India and around the world who come to experience the enduring magic of Bikaner's most cherished heritage. Visit morning for fewer crowds. Golden light in evening makes fort photogenic. Plan to spend at least <strong>2-3 Hours</strong> to do justice to everything this remarkable fort has to offer — rushing through would mean missing the countless details that collectively make it one of Rajasthan's greatest treasures.</p>",
+        "history": "<h3>Raja Rai Singh and Karan Chand: Building Chintamani</h3><p>Bikaner already had a fort when Raja Rai Singh became its ruler — the smaller stronghold of the city's founder, Rao Bika, in the old town. Rai Singh, the sixth ruler of the line, served the Mughal emperor Akbar as a general and spent long years on campaigns far from the desert. He came home with wealth, prestige and a taste for Mughal court design, and he wanted a seat to match. In 1589 his diwan (chief minister), <strong>Karan Chand</strong>, began work on a new fort on open, level ground, and the work was completed in the early 1590s. The fort was named <strong>Chintamani</strong>. The name Junagarh — literally \"old fort\" — only stuck in the twentieth century, after the royal family moved into the newly built Lalgarh Palace and the 16th-century citadel became the old one.</p><p>Karan Chand's own story ended badly. He was later accused of plotting against the king and fled to the Mughal court, so the man who raised these walls never lived out his days inside them.</p><h3>A Fort on Flat Ground That Was Never Taken</h3><p>Most Rajasthan forts — Mehrangarh, Kumbhalgarh, Chittorgarh — sit on hills. Junagarh does not. It stands on the plain in the middle of Bikaner, and its defence depended on what was built rather than on a cliff: a long circuit of thick sandstone walls with bastions, a moat (now dry), and a sequence of gates set at angles so that an attacker could not charge straight through. The desert did the rest — an army camped around Bikaner had little water and little forage. The fort was attacked more than once but no enemy ever captured it, which is why it is called Rajasthan's undefeated ground-level fort.</p><p>You enter through <strong>Karan Pol</strong> and then <strong>Suraj Pol</strong>, the main gate, whose wooden doors still carry iron spikes meant to stop elephants used as battering rams. Further in, beside <strong>Daulat Pol</strong>, look for the small red handprints on the wall: they were left by royal women who committed sati, and they are one of the most sobering sights in the fort.</p><h3>Phool Mahal to Anup Mahal: Four Centuries of Rooms</h3><p>Each ruler after Rai Singh added his own palaces, so walking through Junagarh is a walk through changing tastes. The tour route typically passes through these rooms:</p><ul><li><strong>Phool Mahal</strong> — among the oldest apartments, from Rai Singh's time, decorated with glass and mirror inlay.</li><li><strong>Karan Mahal</strong> — a 17th-century hall of public audience with painted and gilded ceilings.</li><li><strong>Anup Mahal</strong> — built under Maharaja Anup Singh in the late 17th century and the showpiece of the fort, with red and gold lacquer and gold-leaf work covering walls and ceiling; it served as a hall of governance and coronation.</li><li><strong>Chandra Mahal</strong> — a richly decorated royal apartment with gilded images of deities and inlaid mirrors.</li><li><strong>Badal Mahal</strong> — painted with blue clouds and falling rain, a fantasy of monsoon for a king living in the Thar.</li></ul><p>Many of these fragile paintings are within arm's reach, so keep your hands and bags off the walls.</p><h3>Maharaja Ganga Singh's Halls and the WWI Biplane</h3><p>The most modern layer belongs to <strong>Maharaja Ganga Singh</strong> (ruled 1887–1943), who brought the Gang Canal to the desert and led the Bikaner Camel Corps, the Ganga Risala, in the First World War. He sat in the Imperial War Cabinet and was a signatory of the Treaty of Versailles. His <strong>Ganga Niwas</strong> durbar hall is lined with finely carved red sandstone. In one of the halls of his period stands the surprise of the visit: a <strong>de Havilland DH-9 biplane</strong> from the First World War, presented by the British to Bikaner after the war. Few visitors expect an aircraft inside a desert fort.</p><p>Within the fort complex is the <strong>Prachina Museum</strong>, which displays royal costumes, textiles and everyday objects of the Bikaner court; ask at the counter whether your ticket covers it.</p><h3>Tickets, Audio Guides and the Route Inside</h3><p>The fort is open every day from <strong>10:00 AM to 4:30 PM</strong>, with last entry at 4:00 PM. Entry costs ₹50 for Indian adults and ₹30 for Indian children, ₹300 for foreign adults and ₹150 for foreign children; the camera fee is ₹50. An audio guide costs ₹100 in Hindi and ₹150 in English, and a personal guide costs ₹200–300.</p><p>The route inside is largely one-way and climbs through staircases, narrow doorways and rooftop terraces. Allow 2–3 hours, or 3–4 hours if you add the museum and want every palace. Groups and school trips build up from late morning, so arriving at opening time gives you quieter rooms; on the way out, the late-afternoon light on the red walls is good for photos from outside.</p><h3>Around the Fort: Bhujia and Lalgarh</h3><p>Junagarh is in the centre of Bikaner, about 1 km from Bikaner Junction railway station, so an auto-rickshaw ride is short. The streets around it are the place to try fresh Bikaneri bhujia. Lalgarh Palace, where the royal family moved in the 20th century, is about 2 km away; the camel research farm is about 8 km; and Karni Mata Temple at Deshnok is about 33 km south. November to February is the most comfortable season, when the weather is cool, around 5°C–22°C.</p>",
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/India_Bikaner_Junagarh_Fort.jpg/960px-India_Bikaner_Junagarh_Fort.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
         ],
@@ -3210,16 +3114,20 @@ export const PLACES: Place[] = [
         "district": "Bikaner",
         "designedBy": "Commissioned under Raja Rai Singh",
         "activities": [
-            "Exploring the historic architecture and layouts",
-            "Taking scenic photographs of the ancient structures",
-            "Learning about the rich history and royal heritage of the site"
+            "Stand under the gold-leaf ceiling of Anup Mahal and compare it with the cloud-and-rain paintings of Badal Mahal",
+            "Look for the de Havilland DH-9 biplane from the First World War in the halls of Maharaja Ganga Singh's period",
+            "Find the sati handprints beside Daulat Pol and the elephant spikes on the doors of Suraj Pol",
+            "Take the Hindi or English audio guide and follow the route from Phool Mahal to Chandra Mahal at your own pace",
+            "Visit the Prachina Museum for royal costumes and textiles of the Bikaner court",
+            "Walk out into the old city afterwards to try fresh Bikaneri bhujia, then continue 2 km to Lalgarh Palace"
         ],
         "accessibility": [
-            "General paths are accessible for visitors",
-            "Restrooms are available on-site or nearby",
-            "Guidance and assistance available at the ticket counter"
+            "The fort stands on level ground, so there is no long uphill climb to reach the gates, unlike Rajasthan's hill forts.",
+            "Inside, the palace route involves many staircases, some steep and narrow, plus low doorways and small rooms that get crowded.",
+            "Wheelchair users will be able to reach the outer courtyards but are unlikely to manage the upper palace rooms; check with staff at the entrance before buying tickets.",
+            "Restrooms and parking are available at the fort."
         ],
-        "photography": "Photography is allowed in most areas. Normal camera fees may apply inside the monument.",
+        "photography": "Photography is permitted on payment of the ₹50 camera fee. The best interior frames are the gilded ceiling of Anup Mahal and the painted walls of Badal Mahal — use available light and do not use flash on the paintings. For the exterior, stand across the dry moat near Suraj Pol in the late afternoon, when the red sandstone walls glow.",
         "relatedPlaces": [
             "Lalgarh Palace",
             "Karni Mata Temple",
@@ -3227,52 +3135,44 @@ export const PLACES: Place[] = [
         ],
         "faqs": [
             {
-                "question": "Is entry free for Junagarh Fort?",
-                "answer": "No, the entry fee is ₹50 for Indians and ₹300 for foreign tourists."
+                "question": "What are Junagarh Fort's timings?",
+                "answer": "The fort is open from 10:00 AM to 4:30 PM every day, with last entry at 4:00 PM. Arrive at opening time if you want the palace rooms before the crowds."
             },
             {
-                "question": "What are the opening and closing hours of Junagarh Fort?",
-                "answer": "Junagarh Fort is open from 10:00 AM to 4:30 PM. It is open every day of the week."
+                "question": "How much are the entry ticket, camera fee and audio guide?",
+                "answer": "Entry is ₹50 for Indian adults, ₹30 for Indian children, ₹300 for foreign adults and ₹150 for foreign children, and the camera fee is ₹50. Audio guides cost ₹100 (Hindi) or ₹150 (English), and a personal guide costs ₹200–300."
             },
             {
-                "question": "What is the best season to visit Junagarh Fort?",
-                "answer": "The best season to visit is during the Winter months (November - February) when the weather is Cool, 5°C - 22°C."
+                "question": "Why is it called Junagarh, meaning 'old fort'?",
+                "answer": "It was built as Chintamani between 1589 and the early 1590s. It came to be called Junagarh, the old fort, in the 20th century after the royal family moved to the new Lalgarh Palace."
             },
             {
-                "question": "What are the visiting hours for Junagarh Fort?",
-                "answer": "Junagarh Fort is open from 9 AM to 5 PM. Junagarh Fort is open all days of the week. It is advisable to visit early in the morning to avoid crowds and afternoon heat."
+                "question": "Was Junagarh Fort really never captured?",
+                "answer": "Yes. Although it stands on flat ground rather than a hill, its walls, moat and angled gates, and the waterless desert around Bikaner, meant no attacker ever took it."
             },
             {
-                "question": "What is the entry fee at Junagarh Fort?",
-                "answer": "Entry to this place is completely free for all visitors. Children below a certain age are often admitted free of charge. Camera and video charges may apply separately."
+                "question": "Who built Junagarh Fort?",
+                "answer": "Raja Rai Singh of Bikaner, a general in Akbar's service, commissioned it, and his minister Karan Chand supervised the construction. Later rulers kept adding palaces for about four centuries."
             },
             {
-                "question": "How long does it take to explore Junagarh Fort completely?",
-                "answer": "A thorough visit to Junagarh Fort typically takes around 2-3 Hours. If you are interested in the history and want to explore every section carefully, consider allocating an additional hour."
+                "question": "Where is the aeroplane inside the fort?",
+                "answer": "A First World War de Havilland DH-9 biplane, presented to Bikaner by the British, is displayed in one of the halls from Maharaja Ganga Singh's time. It comes towards the later part of the palace route."
             },
             {
-                "question": "Is photography allowed at Junagarh Fort?",
-                "answer": "Photography is generally permitted for personal use at Junagarh Fort. However, professional photography, videography, and drone flights may require special permission and an additional fee. Always check at the entrance."
+                "question": "If I am short on time, which rooms should I not miss?",
+                "answer": "Anup Mahal for its gold-leaf work, Badal Mahal for its painted rain clouds, Chandra Mahal, and the biplane hall. Even a quick visit needs about 1.5 hours."
             },
             {
-                "question": "Is Junagarh Fort accessible for people with disabilities?",
-                "answer": "Many heritage monuments in Rajasthan have limited accessibility for people with physical disabilities due to their ancient construction. Ramps and elevators may not be available at all sections. Contact the monument administration in advance for specific assistance."
+                "question": "What are the red handprints near Daulat Pol?",
+                "answer": "They are the handprints of royal women of Bikaner who committed sati, left on the wall as they went. Visitors usually stop here quietly."
             },
             {
-                "question": "Is there a guided tour available at Junagarh Fort?",
-                "answer": "Certified government guides are usually available for hire at the entrance of Junagarh Fort. Audio guides may also be available at major tourist sites. A knowledgeable guide significantly enriches the experience."
+                "question": "How do I get to the fort from Bikaner railway station?",
+                "answer": "Bikaner Junction is about 1 km away, so an auto-rickshaw takes only a few minutes. The fort is on Junagarh Fort Road in the centre of town, and parking is available."
             },
             {
-                "question": "How do I reach Junagarh Fort?",
-                "answer": "Junagarh Fort is located in Bikaner, Rajasthan. It is accessible by auto-rickshaw, taxi, or cab-hailing apps like Ola and Uber. The nearest railway station and bus stand will have regular local transport connections to the site."
-            },
-            {
-                "question": "Is parking available near Junagarh Fort?",
-                "answer": "A designated parking area is usually available near major tourist attractions in Rajasthan. The parking fee is nominal. It is advisable to arrive early to secure a parking spot, especially during peak season and weekends."
-            },
-            {
-                "question": "Are there food and water facilities available at Junagarh Fort?",
-                "answer": "Small canteens, tea stalls, or government-approved food courts are available near or inside most major monuments. However, it is always recommended to carry your own water bottle, especially during summer months."
+                "question": "Can I see Junagarh Fort and Karni Mata Temple on the same day?",
+                "answer": "Yes. Karni Mata Temple at Deshnok is about 33 km away, so many visitors see the fort when it opens at 10:00 AM and drive to Deshnok in the afternoon. Lalgarh Palace is only 2 km from the fort."
             }
         ],
         "keywords": [
@@ -3301,7 +3201,7 @@ export const PLACES: Place[] = [
         "category": "Fort",
         "subcategory": "Hill Fort",
         "description": "Chittorgarh Fort is India's largest fort by area (280 hectares) and is a UNESCO World Heritage Site. The fort has witnessed 3 major sieges and is the symbol of Rajput pride, sacrifice and valor. Rani Padmini's Jauhar (self-immolation) took place here.",
-        "history": "<p>Few places in India carry the weight of history as powerfully as <strong>Chittorgarh Fort</strong>, a magnificent fort in <strong>Chittorgarh</strong> commissioned by <strong>Mauryan Rulers (expanded by Rajputs)</strong> in <strong>7th Century AD</strong>. Chittorgarh Fort is India's largest fort by area (280 hectares) and is a UNESCO World Heritage Site. The fort has witnessed 3 major sieges and is the symbol of Rajput pride, sacrifice and valor. Rani Padmini's Jauhar (self-immolation) took place here. Since its inception, this extraordinary structure has stood as a testament to Rajasthan's unparalleled architectural heritage, inviting visitors and scholars to unravel the stories etched into every corridor, courtyard, and carved facade.</p>\n          \n          <h3>The Rajputana (Sandstone) Legacy at Chittorgarh Fort</h3><p>The <strong>Rajputana (Sandstone)</strong> architectural language of <strong>Chittorgarh Fort</strong> is immediately apparent to any visitor who passes through its grand entrance. Shaped by the cultural vision of <strong>Mauryan Rulers (expanded by Rajputs)</strong>, the monument demonstrates a profound understanding of space, light, and proportion that was centuries ahead of its time. Intricate stone carvings, delicately perforated screens, and thoughtfully positioned water features all contribute to an architectural composition that speaks to both the aesthetic sensibility and practical intelligence of its creators.</p>\n          \n          <p>Few landmarks in Rajasthan carry as rich a historical narrative as <strong>Chittorgarh Fort</strong>. Since its foundation in <strong>7th Century AD</strong>, this fort has stood witness to the rise and fall of empires, the flourishing of arts and trade, and the gradual evolution of <strong>Chittorgarh</strong> from a medieval stronghold into a vibrant modern city. Successive rulers who added their contributions left not just architectural imprints but also cultural legacies — traditions, artistic styles, and governance practices — that continue to shape the spirit of Chittorgarh and its people to this day.</p>\n          \n          <h3>Key Attractions at Chittorgarh Fort</h3><p>Among the many wonders at <strong>Chittorgarh Fort</strong>, the <strong>Vijay Stambha (Victory Tower, 15th Century)</strong> consistently stands out as one of the most memorable experiences. The <strong>Kirti Stambha (Tower of Fame)</strong> is equally impressive, offering a window into the extraordinary craftsmanship that defines this monument. Visitors also delight in the opportunity to exploring the historic architecture and layouts, as well as the experience of taking scenic photographs of the ancient structures. These encounters combine to create a visit that is rich in sensory impressions, historical insight, and lasting memories.</p>\n          \n          <h3>Visiting Chittorgarh Fort Today</h3><p>A visit to <strong>Chittorgarh Fort</strong> in <strong>Chittorgarh</strong> is an experience that resonates long after you leave its precincts. The monument's careful preservation ensures that visitors encounter the same splendours that have awed travellers for centuries, now complemented by modern amenities and expert guided interpretation. Hire a vehicle or guide inside - the fort is enormous (280 hectares). Full day needed. Allow <strong>5-6 Hours</strong> to explore at a comfortable pace — this is a destination where every minute of exploration is richly rewarded.</p>",
+        "history": "<h3>A Ridge Above the Gambhiri: From Chitrangada Mori to the Ranas of Mewar</h3>\n<p>Chittorgarh Fort runs along a long, narrow, flat-topped hill that rises sharply out of the plain beside the Gambhiri river, about 5 km from Chittorgarh city and Chittorgarh Junction. Local tradition credits the first fortification to Chitrangada Mori, a 7th-century chief of the Mori (Maurya) Rajput clan. Bappa Rawal, founder of the Guhil line, is said to have taken the hill in the 8th century, and Chittor remained the capital of Mewar until Udai Singh II shifted his court to Udaipur after 1568. The plateau enclosed by the walls covers about 280 hectares, so the fort feels less like a palace and more like a ruined city: temples, reservoirs, palaces and a living village all sit inside the ramparts.</p>\n<h3>Three Sieges, Three Jauhars: 1303, 1535 and 1567–68</h3>\n<p>Chittor is remembered above all for three sieges, each ending in the fall of the fort and, in Rajput tradition, a jauhar (the mass self-immolation of the women) followed by saka, the men riding out to fight to the death.</p>\n<ul>\n<li><strong>1303:</strong> Alauddin Khalji, Sultan of Delhi, besieged and took the fort during the reign of Rawal Ratan Singh, and renamed it Khizrabad after his son Khizr Khan.</li>\n<li><strong>1535:</strong> Bahadur Shah of Gujarat captured Chittor. Rani Karnavati, widow of Rana Sanga, led the jauhar.</li>\n<li><strong>1567–68:</strong> Akbar's siege lasted months. Udai Singh II had withdrawn to the hills, and the defence was led by Jaimal Rathore and Patta Sisodia. When the fort fell in February 1568, the women again committed jauhar and Akbar ordered the killing of defenders and townspeople.</li>\n</ul>\n<p>The chhatris of Jaimal and his kinsman Kalla stand beside the road between Bhairon Pol and Hanuman Pol, and a memorial to Patta is near Ram Pol. The open ground beside the Samadhishwar temple, close to the Gaumukh reservoir, is pointed out as the jauhar site.</p>\n<h3>Rani Padmini: What the Poem Says and What the Chronicles Say</h3>\n<p>The story every guide tells, that Khalji came to Chittor for Rani Padmini, wife of Ratan Singh, was allowed to see her only as a reflection in a mirror, and that she led the 1303 jauhar, comes mainly from <strong>Padmavat</strong>, an Awadhi poem written by Malik Muhammad Jayasi in 1540, more than two centuries after the siege. Contemporary writers on the 1303 campaign, such as Amir Khusrau, record the siege and capture but do not clearly name a queen called Padmini, so most historians treat her as a figure of legend and literature rather than documented history. At the fort, Padmini's Palace is a white pavilion beside a pool with a small water palace in the middle; guides show the spot where the mirror is said to have hung. The building you see is largely a later rebuilding, not a 13th-century structure.</p>\n<h3>Vijay Stambh and Kirti Stambh: Two Towers, Two Patrons</h3>\n<p>The <strong>Vijay Stambh</strong> (Victory Tower) was raised by Rana Kumbha to mark his victory over Mahmud Khalji of Malwa in 1440 and was finished around 1448. The nine-storey sandstone tower, roughly 37 metres high, is covered inside and out with carved Hindu deities, musicians and scenes. It is the busiest spot on the plateau, so reach it early.</p>\n<p>Further east, the slimmer <strong>Kirti Stambh</strong> (Tower of Fame) is older. Tradition says a Jain merchant named Jeeja built it around the 12th century and dedicated it to Adinath, the first Tirthankara, whose standing figures appear on its sides. A Jain temple stands next to it.</p>\n<h3>Meera Bai's Temple and the Kumbhashyam Courtyard</h3>\n<p>A short walk from the Vijay Stambh, one walled courtyard holds two temples. The larger <strong>Kumbhashyam temple</strong>, rebuilt by Rana Kumbha, is dedicated to Vishnu. The smaller <strong>Meera temple</strong> is linked with Meera Bai, the 16th-century poet-saint who married into the Mewar royal family and gave her devotion to Krishna rather than court life; a small chhatri in front is associated with her guru, Sant Raidas. Nearby, the <strong>Kalika Mata temple</strong>, believed to have been a Sun temple originally, is an active shrine, and the <strong>Gaumukh reservoir</strong>, where spring water flows from a carved cow's mouth into a deep tank, is reached by steps down the cliff edge.</p>\n<h3>Seven Gates on the Drive Up, Then the Circuit by Auto</h3>\n<p>The road from town zigzags up the western face through seven gates: Padan Pol, Bhairon Pol, Hanuman Pol, Ganesh Pol, Jorla Pol, Laxman Pol and finally Ram Pol, the main gate. Autos from Chittorgarh town and the station commonly offer a round of the main sights, and an auto or golf cart can also be taken inside the fort. Private vehicles pay a vehicle entry of ₹50.</p>\n<p>The fort is open from 7:00 AM to 6:00 PM every day. Tickets are ₹40 for Indians and ₹600 for foreigners, free for children, plus ₹25 for a camera. A sensible order after Ram Pol is Rana Kumbha's Palace ruins, the Fateh Prakash Palace museum, the Kumbhashyam and Meera temples, Vijay Stambh, Samadhishwar and Gaumukh, Kalika Mata, Padmini's Palace and lastly Kirti Stambh. Allow 5–6 hours. A guide is strongly recommended. Carry water and snacks, as shade between sites is limited. A light and sound show is held on some evenings in season; check locally whether it is running.</p>",
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Chittorgarh_fort.JPG/960px-Chittorgarh_fort.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
         ],
@@ -3394,68 +3294,64 @@ export const PLACES: Place[] = [
         "district": "Chittorgarh",
         "designedBy": "Commissioned under Mauryan Rulers (expanded by Rajputs)",
         "activities": [
-            "Exploring the historic architecture and layouts",
-            "Taking scenic photographs of the ancient structures",
-            "Learning about the rich history and royal heritage of the site"
+            "Drive up through all seven gates, from Padan Pol to Ram Pol, and stop at the chhatris of Jaimal and Kalla between Bhairon Pol and Hanuman Pol.",
+            "Take an auto or golf-cart round of the plateau covering Rana Kumbha's Palace, Vijay Stambh, Gaumukh, Padmini's Palace and Kirti Stambh.",
+            "Walk slowly around the base of the Vijay Stambh with a guide who can name the deities and scenes carved on each storey.",
+            "Visit the Meera temple and the Kumbhashyam temple in their shared courtyard, and listen if devotees are singing Meera's bhajans.",
+            "Go down the steps to the Gaumukh reservoir to see spring water pouring from the carved cow's mouth, then stand at the jauhar ground beside the Samadhishwar temple.",
+            "Look through the Fateh Prakash Palace museum for sculpture and objects gathered from around the fort."
         ],
         "accessibility": [
-            "General paths are accessible for visitors",
-            "Restrooms are available on-site or nearby",
-            "Guidance and assistance available at the ticket counter"
+            "The seven gates are on a motorable road and the main sights sit along a road loop on the plateau, so a vehicle can take you close to most of them; walking the whole fort is not practical.",
+            "Ground inside each site is uneven stone, and the Gaumukh reservoir is reached only by a flight of steps down the cliff edge.",
+            "The stairway inside the Vijay Stambh, when open, is narrow, dark and steep, and not suitable for anyone with limited mobility or a fear of tight spaces.",
+            "Distances between monuments are long and there is little shade, so the plateau gets very hot on summer afternoons."
         ],
-        "photography": "Photography is allowed in most areas. Normal camera fees may apply inside the monument.",
+        "photography": "Photograph the Vijay Stambh in early-morning or late-afternoon light, when the low sun brings out the carving, and step back to the edge of its garden to fit the full height in the frame. The western ramparts near Rana Kumbha's Palace look down over Chittorgarh town, and Padmini's Palace reflects in its pool on still days. The camera ticket is ₹25; ask before photographing inside active shrines such as Kalika Mata and the Meera temple.",
         "relatedPlaces": [
             "Chittorgarh City",
             "Bassi Wildlife Sanctuary"
         ],
         "faqs": [
             {
-                "question": "Is entry free for Chittorgarh Fort?",
-                "answer": "No, the entry fee is ₹40 for Indians and ₹600 for foreign tourists."
+                "question": "How much is the ticket for Chittorgarh Fort, and is there a vehicle charge?",
+                "answer": "Entry is ₹40 for Indians and ₹600 for foreigners, children enter free, and a camera costs ₹25. Bringing your own vehicle up costs ₹50 as vehicle entry."
             },
             {
-                "question": "What are the opening and closing hours of Chittorgarh Fort?",
-                "answer": "Chittorgarh Fort is open from 7:00 AM to 6:00 PM. It is open every day of the week."
+                "question": "What time does Chittorgarh Fort open and close?",
+                "answer": "It is open every day from 7:00 AM to 6:00 PM. Starting at opening time lets you see the Vijay Stambh before the crowds and the heat build."
             },
             {
-                "question": "What is the best season to visit Chittorgarh Fort?",
-                "answer": "The best season to visit is during the Winter months (October - March) when the weather is Pleasant, 10°C - 28°C."
+                "question": "Can I walk around Chittorgarh Fort, or do I need a vehicle?",
+                "answer": "The plateau covers about 280 hectares, so walking between all the sights is not realistic. Take an auto, a golf cart or your own vehicle and walk only within each site."
             },
             {
-                "question": "What are the visiting hours for Chittorgarh Fort?",
-                "answer": "Chittorgarh Fort is open from 9 AM to 5 PM. Chittorgarh Fort is open all days of the week. It is advisable to visit early in the morning to avoid crowds and afternoon heat."
+                "question": "How do I get from Chittorgarh Junction to the fort?",
+                "answer": "The station is about 5 km from the fort. Autos at the station and in town commonly offer a round of the main sights; fix the fare and the stops before you start."
             },
             {
-                "question": "What is the entry fee at Chittorgarh Fort?",
-                "answer": "Entry to this place is completely free for all visitors. Children below a certain age are often admitted free of charge. Camera and video charges may apply separately."
+                "question": "Did Rani Padmini really exist?",
+                "answer": "The detailed story of Padmini, including the mirror episode, comes from Malik Muhammad Jayasi's poem Padmavat of 1540. Contemporary accounts of Alauddin Khalji's 1303 siege do not clearly name her, so historians treat her as a legend, though she is deeply revered in Mewar."
             },
             {
-                "question": "How long does it take to explore Chittorgarh Fort completely?",
-                "answer": "A thorough visit to Chittorgarh Fort typically takes around 5-6 Hours. If you are interested in the history and want to explore every section carefully, consider allocating an additional hour."
+                "question": "When were the three jauhars of Chittorgarh?",
+                "answer": "They followed the sieges of 1303 by Alauddin Khalji, 1535 by Bahadur Shah of Gujarat, and 1567–68 by Akbar. The ground beside the Samadhishwar temple near Gaumukh is shown as the jauhar site."
             },
             {
-                "question": "Is photography allowed at Chittorgarh Fort?",
-                "answer": "Photography is generally permitted for personal use at Chittorgarh Fort. However, professional photography, videography, and drone flights may require special permission and an additional fee. Always check at the entrance."
+                "question": "What is the difference between the Vijay Stambh and the Kirti Stambh?",
+                "answer": "The Vijay Stambh is Rana Kumbha's 15th-century victory tower, about 37 metres tall and carved with Hindu deities. The Kirti Stambh is an older, slimmer Jain tower dedicated to Adinath and, by tradition, built by the merchant Jeeja."
             },
             {
-                "question": "Is Chittorgarh Fort accessible for people with disabilities?",
-                "answer": "Many heritage monuments in Rajasthan have limited accessibility for people with physical disabilities due to their ancient construction. Ramps and elevators may not be available at all sections. Contact the monument administration in advance for specific assistance."
+                "question": "Where is the Meera Bai temple inside the fort?",
+                "answer": "It shares a courtyard with the larger Kumbhashyam temple, a short distance from the Vijay Stambh, so the three are easily seen together."
             },
             {
-                "question": "Is there a guided tour available at Chittorgarh Fort?",
-                "answer": "Certified government guides are usually available for hire at the entrance of Chittorgarh Fort. Audio guides may also be available at major tourist sites. A knowledgeable guide significantly enriches the experience."
+                "question": "Who are Jaimal and Patta, whose names guides keep mentioning?",
+                "answer": "Jaimal Rathore and Patta Sisodia led the defence against Akbar in 1567–68 and died when the fort fell. Jaimal's chhatri, with Kalla's, stands on the road between Bhairon Pol and Hanuman Pol, and Patta's memorial is near Ram Pol."
             },
             {
-                "question": "How do I reach Chittorgarh Fort?",
-                "answer": "Chittorgarh Fort is located in Rajasthan, Rajasthan. It is accessible by auto-rickshaw, taxi, or cab-hailing apps like Ola and Uber. The nearest railway station and bus stand will have regular local transport connections to the site."
-            },
-            {
-                "question": "Is parking available near Chittorgarh Fort?",
-                "answer": "A designated parking area is usually available near major tourist attractions in Rajasthan. The parking fee is nominal. It is advisable to arrive early to secure a parking spot, especially during peak season and weekends."
-            },
-            {
-                "question": "Are there food and water facilities available at Chittorgarh Fort?",
-                "answer": "Small canteens, tea stalls, or government-approved food courts are available near or inside most major monuments. However, it is always recommended to carry your own water bottle, especially during summer months."
+                "question": "Can Chittorgarh Fort be done as a day trip from Udaipur?",
+                "answer": "Udaipur Airport is about 115 km away and the fort needs 5–6 hours, so a day trip is possible but long. Staying a night in Chittorgarh lets you start at 7:00 AM and catch the evening light show when it is running."
             }
         ],
         "keywords": [
@@ -3484,7 +3380,7 @@ export const PLACES: Place[] = [
         "category": "Fort",
         "subcategory": "Hill Fort",
         "description": "Kumbhalgarh Fort has the second-longest wall in the world (after the Great Wall of China) at 36 km long! This magnificent UNESCO World Heritage Site sits at 1,100 meters altitude and houses 360 temples within its walls. It is also the birthplace of Maharana Pratap.",
-        "history": "<p>When <strong>Maharana Kumbha</strong> commissioned the construction of <strong>Kumbhalgarh Fort</strong> in <strong>15th Century (1443-1458 AD)</strong>, the ambition was to create a monument that would reflect the power and cultural sophistication of Rajsamand for generations to come. Kumbhalgarh Fort has the second-longest wall in the world (after the Great Wall of China) at 36 km long! This magnificent UNESCO World Heritage Site sits at 1,100 meters altitude and houses 360 temples within its walls. It is also the birthplace of Maharana Pratap. Centuries later, this vision stands magnificently fulfilled — Kumbhalgarh Fort now welcomes hundreds of thousands of visitors annually who come to experience the extraordinary fusion of history, art, and architecture that defines this incomparable landmark.</p>\n          \n          <h3>Structural Wonders of Kumbhalgarh Fort</h3><p>The <strong>Rajputana (Sandstone)</strong> heritage visible throughout <strong>Kumbhalgarh Fort</strong> represents one of Rajasthan's finest contributions to world architecture. Commissioned by <strong>Maharana Kumbha</strong> in <strong>15th Century (1443-1458 AD)</strong>, this fort was designed not merely as a functional space but as an architectural statement — a declaration in stone of the sophistication and cultural refinement of Rajsamand's ruling dynasty. The craftsmanship in every corner reflects the extraordinary talent of artisans who were drawn from across Rajputana to contribute their finest skills to this ambitious royal project.</p>\n          \n          <p>Through the centuries, <strong>Kumbhalgarh Fort</strong> has witnessed the full arc of Rajasthan's history — periods of great prosperity, times of political upheaval, and the gradual transformation of Rajsamand from a medieval royal capital into a modern metropolis. The fort served as the backdrop for countless significant events and royal ceremonies that shaped the destiny of the region. Its walls carry the silent memory of rulers, nobles, and common people whose lives intersected with this remarkable landmark across many generations.</p>\n          \n          <h3>Must-See Features of Kumbhalgarh Fort</h3><p>No visit to <strong>Kumbhalgarh Fort</strong> is complete without experiencing its most iconic features. The <strong>36 km Long Wall (2nd Longest in World)</strong> is widely regarded as the crown jewel of the entire complex, leaving countless visitors speechless with its beauty and craftsmanship. Equally remarkable is the <strong>360 Temples Inside</strong>, which showcases the extraordinary technical skill and artistic vision that <strong>Maharana Kumbha</strong> inspired in the craftsmen of Rajsamand. The unforgettable experience of exploring the historic architecture and layouts adds yet another dimension to what is already a deeply enriching visit.</p>\n          \n          <h3>Your Kumbhalgarh Fort Experience Awaits</h3><p>The heritage authorities responsible for <strong>Kumbhalgarh Fort</strong> have worked diligently to ensure visitors receive a world-class experience honouring both the monument's historical importance and the expectations of modern tourism. Combine with Ranakpur Temples (40 km away). Sound & Light Show in evening is excellent. For those wishing to engage most deeply with its history and architecture, guided tours by certified local experts are available and strongly recommended. Plan your visit for <strong>3-4 Hours</strong> and bring a sense of curiosity — Kumbhalgarh Fort consistently rewards those who look closely and ask questions.</p>",
+        "history": "<h3>Rana Kumbha's Hideaway in the Aravallis</h3>\n<p>Where Chittor was a capital on an open plain, Kumbhalgarh was built to be hard to find and harder to reach. Rana Kumbha of Mewar, who ruled from 1433 to 1468, had it raised between 1443 and 1458 on a cluster of Aravalli ridges in what is now Rajsamand district, close to the border with Marwar. His architect is remembered as Mandan, who also wrote treatises on building. The site is about 90 km from Udaipur by a winding hill road, near the village of Kelwara, and the fort's position, hidden among ridges and forest, is the reason it held for so long. It was taken only once, in 1578, when a Mughal army under Shahbaz Khan captured it in the campaign against Maharana Pratap after Haldighati. Kumbha's own end came close to here: in 1468 he was killed by his son Udaysimha, and tradition places the killing at Kumbhalgarh.</p>\n<h3>The Wall: About 36 km Over the Hills</h3>\n<p>The outer wall is the reason most people come. It is usually given as about 36 km long, climbing over ridges and dropping into valleys, with round bastions at intervals and a top wide enough to walk comfortably side by side. Claims about its exact length and world ranking vary, so treat the figure as approximate. A local legend says the wall kept collapsing during construction until a holy man offered his own life, and shrines along the wall are linked with this story; guides tell different versions.</p>\n<p>You enter through a sequence of gates, including Aret Pol, Hulla Pol and Hanuman Pol, before reaching Ram Pol, where the ticket counter and parking are. From near Ram Pol you can climb onto the rampart and walk a stretch in either direction. That short walk, with the wall snaking away over the hills, is the best part of a visit. Walking the full circuit is a serious trek over rough, hilly ground, not something to attempt casually on a day trip.</p>\n<h3>Panna Dhai, Udai Singh and the Birth of Maharana Pratap</h3>\n<p>Kumbhalgarh's second story belongs to the 16th century. After Banbir seized power at Chittor in the late 1530s, the nurse Panna Dhai, by the well-known account, gave up her own son to save the infant prince Udai Singh and carried him to safety; he was brought up at Kumbhalgarh and his claim to the throne was asserted here. His son, <strong>Maharana Pratap</strong>, is traditionally held to have been born at Kumbhalgarh in 1540. Guides show a modest chamber in the palace area as his birthplace. It is plain compared with Pratap's reputation, but standing in it is what draws many Rajasthani families here.</p>\n<h3>The Climb to Badal Mahal</h3>\n<p>From Ram Pol a paved, steep ramp winds up past older palace buildings to the highest point of the fort and <strong>Badal Mahal</strong>, the \"Cloud Palace\". It is a much later addition, built in the late 19th century under Rana Fateh Singh, with separate sections for men and women joined by passages. Its rooms have pale green, turquoise and white painted walls with floral motifs, and small windows that frame the ridges falling away towards Marwar. The climb is the main physical effort of the visit, so go up in the morning before the sun is high, and expect the top terraces to be crowded around midday.</p>\n<h3>Neelkanth Mahadev and the Temples Below the Palace</h3>\n<p>Tradition counts around 360 temples inside the walls, Jain and Hindu, many of them now small ruins scattered across the slopes. The ones worth the detour lie on gentler ground near the entrance:</p>\n<ul>\n<li><strong>Neelkanth Mahadev temple</strong>, a Shiva temple with an open pillared hall and a large black stone lingam; it is still in worship.</li>\n<li><strong>Vedi temple</strong>, a Kumbha-era temple on a raised platform near Hanuman Pol.</li>\n<li><strong>Parshvanath and Bawan Devi temples</strong>, Jain shrines that show how many Jain merchants lived under the fort's protection.</li>\n</ul>\n<p>Most visitors rush to Badal Mahal and skip these, so they are usually quiet even on busy days.</p>\n<h3>After Dark: The Sound and Light Show and a Night in Kelwara</h3>\n<p>The fort is open from 9:00 AM to 6:00 PM every day. Tickets are ₹40 for Indians and ₹600 for foreigners, free for children, and ₹25 for a camera. The Sound and Light Show runs from 7:00 PM to 8:00 PM and costs ₹100; the walls and temples are lit up against the dark hills while the narration tells Kumbha's and Pratap's stories. Because it ends after dark and the road back to Udaipur is a long hill drive, staying overnight at one of the hotels near Kelwara makes sense. That also lets you add the <strong>Kumbhalgarh Wildlife Sanctuary</strong>, which surrounds the fort and needs a separate permit, or drive on to the Ranakpur temples, about 40 km away.</p>\n<p>Allow 3–4 hours for the fort itself; 2 hours covers only the climb and a short wall walk. In the cooler months from October to March, days are comfortable but evenings at the show turn cold, so bring a warm layer.</p>",
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Kumbhalgarh_055.jpg/960px-Kumbhalgarh_055.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
         ],
@@ -3575,16 +3471,20 @@ export const PLACES: Place[] = [
         "district": "Rajsamand",
         "designedBy": "Commissioned under Maharana Kumbha",
         "activities": [
-            "Exploring the historic architecture and layouts",
-            "Taking scenic photographs of the ancient structures",
-            "Learning about the rich history and royal heritage of the site"
+            "Climb onto the rampart near Ram Pol and walk a stretch of the wall to watch it run away over the ridges.",
+            "Make the steep climb to Badal Mahal at the summit and look out from its painted rooms over the hills towards Marwar.",
+            "Stand in the chamber guides point out as Maharana Pratap's birthplace and hear the Panna Dhai and Udai Singh story where it is set.",
+            "Visit the Neelkanth Mahadev temple and the Jain Parshvanath and Bawan Devi temples near the entrance, which most visitors skip.",
+            "Stay for the 7:00 PM Sound and Light Show, when the walls and temples are lit against the dark hills.",
+            "Arrange a separate permit to enter the Kumbhalgarh Wildlife Sanctuary that surrounds the fort."
         ],
         "accessibility": [
-            "General paths are accessible for visitors",
-            "Restrooms are available on-site or nearby",
-            "Guidance and assistance available at the ticket counter"
+            "The route from Ram Pol to Badal Mahal is a steep paved ramp with steps and narrow passages near the top; it takes real effort and is hard for anyone with limited mobility.",
+            "The walkway on top of the wall is uneven and broken in places, and many stretches have no railing on the outer edge, so keep children close.",
+            "The Neelkanth Mahadev, Vedi and Jain temples near the entrance are on gentler ground and are the easiest part of the fort to see without the climb.",
+            "There is no rail link nearby; the fort is about 90 km from Udaipur by a winding hill road, so plan for a long drive each way."
         ],
-        "photography": "Photography is allowed in most areas. Normal camera fees may apply inside the monument.",
+        "photography": "For the classic shot of the wall curving over the ridges, walk a short way along the rampart from near Ram Pol and shoot back along it in morning or late-afternoon light. Badal Mahal's windows frame the hills well, and from below the palace silhouettes against the sky at sunset. The camera ticket is ₹25; ask before photographing inside the Neelkanth Mahadev temple, which is still in worship.",
         "relatedPlaces": [
             "Ranakpur Temples",
             "Udaipur",
@@ -3592,52 +3492,44 @@ export const PLACES: Place[] = [
         ],
         "faqs": [
             {
-                "question": "Is entry free for Kumbhalgarh Fort?",
-                "answer": "No, the entry fee is ₹40 for Indians and ₹600 for foreign tourists."
+                "question": "How long is the wall of Kumbhalgarh Fort?",
+                "answer": "It is usually given as about 36 km. It is very long, but claims about its exact length and its ranking among the world's walls vary, so treat the number as approximate."
             },
             {
-                "question": "What are the opening and closing hours of Kumbhalgarh Fort?",
-                "answer": "Kumbhalgarh Fort is open from 9:00 AM to 6:00 PM. It is open every day of the week."
+                "question": "What are the ticket prices for the fort and the Sound and Light Show?",
+                "answer": "Fort entry is ₹40 for Indians and ₹600 for foreigners, children enter free, and a camera costs ₹25. The Sound and Light Show costs ₹100."
             },
             {
-                "question": "What is the best season to visit Kumbhalgarh Fort?",
-                "answer": "The best season to visit is during the Winter months (October - March) when the weather is Cool, 8°C - 25°C."
+                "question": "What are the fort and show timings?",
+                "answer": "The fort is open every day from 9:00 AM to 6:00 PM, and the Sound and Light Show runs from 7:00 PM to 8:00 PM."
             },
             {
-                "question": "What are the visiting hours for Kumbhalgarh Fort?",
-                "answer": "Kumbhalgarh Fort is open from 9 AM to 5 PM. Kumbhalgarh Fort is open all days of the week. It is advisable to visit early in the morning to avoid crowds and afternoon heat."
+                "question": "Was Maharana Pratap really born at Kumbhalgarh?",
+                "answer": "By Mewar tradition he was born here in 1540, and guides show a chamber in the palace area as his birthplace. His father Udai Singh had grown up at Kumbhalgarh after Panna Dhai saved him."
             },
             {
-                "question": "What is the entry fee at Kumbhalgarh Fort?",
-                "answer": "Entry to this place is completely free for all visitors. Children below a certain age are often admitted free of charge. Camera and video charges may apply separately."
+                "question": "Can you walk on top of the wall?",
+                "answer": "Yes, you can climb onto the rampart near Ram Pol and walk a stretch in either direction. The full circuit is a hard trek over hilly ground and is not a casual add-on to a day visit."
             },
             {
-                "question": "How long does it take to explore Kumbhalgarh Fort completely?",
-                "answer": "A thorough visit to Kumbhalgarh Fort typically takes around 3-4 Hours. If you are interested in the history and want to explore every section carefully, consider allocating an additional hour."
+                "question": "How hard is the climb to Badal Mahal?",
+                "answer": "It is a steep paved ramp with steps near the top, the main physical effort of the visit. Go in the morning, carry water, and take breaks at the older palace buildings on the way."
             },
             {
-                "question": "Is photography allowed at Kumbhalgarh Fort?",
-                "answer": "Photography is generally permitted for personal use at Kumbhalgarh Fort. However, professional photography, videography, and drone flights may require special permission and an additional fee. Always check at the entrance."
+                "question": "Should I stay overnight to see the Sound and Light Show?",
+                "answer": "The show ends at 8:00 PM and Udaipur is about 90 km away on a hill road, so many visitors stay at hotels near Kelwara and drive back the next morning."
             },
             {
-                "question": "Is Kumbhalgarh Fort accessible for people with disabilities?",
-                "answer": "Many heritage monuments in Rajasthan have limited accessibility for people with physical disabilities due to their ancient construction. Ramps and elevators may not be available at all sections. Contact the monument administration in advance for specific assistance."
+                "question": "Can I see wildlife around Kumbhalgarh Fort?",
+                "answer": "The fort sits inside the Kumbhalgarh Wildlife Sanctuary, but the sanctuary needs a separate permit from the fort ticket. Arrange it locally if you want to go in."
             },
             {
-                "question": "Is there a guided tour available at Kumbhalgarh Fort?",
-                "answer": "Certified government guides are usually available for hire at the entrance of Kumbhalgarh Fort. Audio guides may also be available at major tourist sites. A knowledgeable guide significantly enriches the experience."
+                "question": "Can Kumbhalgarh and Ranakpur be covered in one trip?",
+                "answer": "Yes, the Ranakpur temples are about 40 km away, and many travellers pair them. Nathdwara, about 50 km away, is another common stop on the way from Udaipur."
             },
             {
-                "question": "How do I reach Kumbhalgarh Fort?",
-                "answer": "Kumbhalgarh Fort is located in Rajasthan, Rajasthan. It is accessible by auto-rickshaw, taxi, or cab-hailing apps like Ola and Uber. The nearest railway station and bus stand will have regular local transport connections to the site."
-            },
-            {
-                "question": "Is parking available near Kumbhalgarh Fort?",
-                "answer": "A designated parking area is usually available near major tourist attractions in Rajasthan. The parking fee is nominal. It is advisable to arrive early to secure a parking spot, especially during peak season and weekends."
-            },
-            {
-                "question": "Are there food and water facilities available at Kumbhalgarh Fort?",
-                "answer": "Small canteens, tea stalls, or government-approved food courts are available near or inside most major monuments. However, it is always recommended to carry your own water bottle, especially during summer months."
+                "question": "Was Kumbhalgarh ever captured?",
+                "answer": "Only once, in 1578, when a Mughal army under Shahbaz Khan took it during the campaign against Maharana Pratap. Its hidden position in the Aravalli ridges kept it safe the rest of the time."
             }
         ],
         "keywords": [
@@ -3666,7 +3558,7 @@ export const PLACES: Place[] = [
         "category": "Temple",
         "subcategory": "Jain Temple",
         "description": "Ranakpur Jain Temple is one of the most magnificent Jain temples in India, dedicated to Adinath (first Jain Tirthankara). Built with white marble in 15th century, the temple has 1,444 carved marble pillars - each uniquely different. The carving intricacy is unparalleled.",
-        "history": "<p><strong>Ranakpur Jain Temple</strong> is one of <strong>Pali</strong>'s most celebrated temples, built in <strong>1439 AD</strong> by <strong>Dharana Shah (merchant), under Rana Kumbha</strong>. Ranakpur Jain Temple is one of the most magnificent Jain temples in India, dedicated to Adinath (first Jain Tirthankara). Built with white marble in 15th century, the temple has 1,444 carved marble pillars - each uniquely different. The carving intricacy is unparalleled. Its construction marked a defining chapter in Rajasthan's architectural history, establishing Pali as an enduring centre of power, culture, and artistic brilliance that would captivate visitors for centuries to come.</p>\n          \n          <h3>Architectural Brilliance of Ranakpur Jain Temple</h3><p>The <strong>Jain Temple (White Marble, Rajputana style)</strong> style that defines <strong>Ranakpur Jain Temple</strong> is one of its most captivating characteristics. Every element — from soaring gateways and intricately carved pillars to domed pavilions and ornate inner chambers — reflects the sophisticated design principles that <strong>Dharana Shah (merchant), under Rana Kumbha</strong> brought to life in Pali. The seamless integration of diverse architectural traditions gives Ranakpur Jain Temple a visual depth that rewards careful observation, revealing new layers of artistry with every visit to this extraordinary temple.</p>\n          \n          <p>The historical significance of <strong>Ranakpur Jain Temple</strong> extends far beyond its architectural beauty. During its heyday, this temple in <strong>Pali</strong> functioned as a dynamic hub of political power, cultural patronage, and vibrant social life. Courts within its walls made decisions that impacted thousands; festivals celebrated in its courtyards reflected the rich traditions of Rajputana; and diplomatic meetings conducted in its grand halls shaped relationships between powerful kingdoms across the Indian subcontinent.</p>\n          \n          <h3>Highlights of a Visit to Ranakpur Jain Temple</h3><p>A visit to <strong>Ranakpur Jain Temple</strong> in Pali offers a succession of remarkable experiences that paint a vivid picture of Rajasthan's glorious heritage. The <strong>1,444 Unique Carved Pillars</strong> alone justifies the journey — its intricate details and sheer visual impact have made it one of the most photographed features in all of Rajasthan. The <strong>80 Domes</strong> provides yet another unforgettable moment, while the chance to attending prayers and experiencing the serene atmosphere gives visitors a direct, personal connection to the living history of this extraordinary place.</p>\n          \n          <h3>Making the Most of Ranakpur Jain Temple</h3><p>For travellers seeking an authentic encounter with Rajasthan's royal heritage, <strong>Ranakpur Jain Temple</strong> in <strong>Pali</strong> is an unmissable destination. The monument has been thoughtfully managed to balance accessibility with conservation, ensuring that the craftsmanship of <strong>1439 AD</strong> remains as impactful today as when <strong>Dharana Shah (merchant), under Rana Kumbha</strong> first presented it to the world. Combine with Kumbhalgarh Fort (40 km). A perfect day trip from Udaipur. A recommended visit of <strong>2-3 Hours</strong> gives ample time to appreciate both grand architectural gestures and subtle artistic details.</p>",
+        "history": "<h3>Dharna Shah's Dream of a Celestial Vimana</h3><p>The temple at Ranakpur began, according to the story preserved by the Jain community, with a dream. <strong>Dharna Shah</strong> (also written Dharanak), a Porwal Jain merchant who served as a minister at the Mewar court, is said to have seen the <strong>Nalini Gulma Vimana</strong>, a celestial vehicle described in Jain cosmology, and resolved to build a temple in its likeness. Tradition adds that he turned down plan after plan until a sculptor named <strong>Depa</strong> (Deepak) produced a design that matched his vision. Construction began in 1439 AD and went on for several decades. Its formal name, <strong>Chaturmukha Dharana Vihara</strong>, joins the four-faced plan of the shrine to the name of its patron, and the main image is of Adinath, the first Tirthankara.</p><h3>Rana Kumbha's Land Grant and the Name Ranakpur</h3><p>A temple on this scale needed land and royal goodwill, and both came from <strong>Rana Kumbha</strong>, the 15th-century ruler of Mewar. He granted the site in a forested valley of the Aravallis, and the settlement that grew around the project took his name: Ranakpur. Kumbha was the same king who built Kumbhalgarh Fort, about 40 km away across the hills, so the fortress and the temple belong to the same chapter of Mewar's history, one built for defence and the other by a minister for faith. Today Ranakpur is counted among the principal pilgrimage temples of the Svetambara Jains.</p><h3>The Chaumukha Plan: Four Doorways, One Adinath</h3><p>The idea behind the layout becomes clear once you reach the centre. The main sanctum holds a <strong>chaumukha</strong>, a four-faced image of Adinath, and it is open on all four sides, so the Tirthankara can be seen from each cardinal direction. The plan is usually explained as a statement that his teaching reaches every quarter of the world. Everything else is arranged around this core: the temple stands on a raised plinth approached by a flight of steps, and from the entrance you move through a sequence of halls, courtyards and smaller shrines, with further four-faced shrines on the upper levels. The temple is said to have <strong>29 halls and 80 domes</strong>. Because the courts are open to the sky, daylight changes the colour of the marble through the afternoon, from pale grey to a warm gold.</p><h3>Counting the Pillars</h3><p>Ranakpur's best-known number is its pillars. The temple is <strong>said to have 1,444 carved pillars</strong>, and the usual claim is that no two are alike. Whether or not you test it, the effect is striking: the columns are placed so that every few steps a new view opens between them, toward a shrine, a dome or an open court. Instead of trying to count, choose one corridor and compare the carving on neighbouring shafts. Ask a guide to show you the marble panel of <strong>Parshvanath</strong> sheltered by a serpent whose coils and hoods spread across the whole slab, said to show 1,008 heads with no visible end to the tail. Also notice the carved brackets of dancing figures under the domes.</p><h3>The Sun Temple and the Smaller Shrines Nearby</h3><p>Most visitors leave after the main temple, but the complex has more. Within the same area stand smaller Jain temples dedicated to <strong>Neminath</strong> and <strong>Parshvanath</strong>. A short distance away is the <strong>Surya Narayan temple</strong>, a Hindu shrine to the Sun god, whose outer walls carry carvings of warriors, horses and the Sun's chariot. It is a useful reminder that this valley was a crossroads of faiths, and it is usually much quieter than the main temple.</p><h3>Reaching the Valley from Udaipur and Kumbhalgarh</h3><p>Ranakpur lies near Sadri in Pali district, about <strong>90 km from Udaipur</strong> and 100 km from Jodhpur. The nearest railway station is Falna (30 km) and the nearest airport is Udaipur (130 km). The road climbs through Aravalli forest, and the most popular plan is a day trip from Udaipur that takes in Kumbhalgarh Fort (40 km) in the morning and reaches Ranakpur by midday. The timing suits this: the temple is open to Jain worshippers from 6:00 AM to 12:00 PM, and <strong>non-Jain visitors are admitted from 12:00 PM to 5:00 PM</strong>, every day. Entry is free; carrying a camera costs ₹100, and photography is not permitted during prayers. Leave shoes and all leather items outside, dress modestly, and keep your voice low. Allow 2 to 3 hours. There is a cafeteria on site, and October to March, when temperatures range from 10°C to 28°C, is the most comfortable time to go.</p>",
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Chaumukha_Jain_temple_at_Ranakpur_in_Aravalli_range_near_Udaipur_Rajasthan_India.jpg/960px-Chaumukha_Jain_temple_at_Ranakpur_in_Aravalli_range_near_Udaipur_Rajasthan_India.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
         ],
@@ -3759,16 +3651,20 @@ export const PLACES: Place[] = [
         "district": "Pali",
         "designedBy": "Commissioned under Dharana Shah (merchant), under Rana Kumbha",
         "activities": [
-            "Attending prayers and experiencing the serene atmosphere",
-            "Observing the beautiful temple carvings and architectural details",
-            "Experiencing quiet meditation in the spiritual surroundings"
+            "Walk around the central sanctum to see the four-faced Adinath through each of its four openings",
+            "Pick one pillared corridor and compare the carving on neighbouring columns to test the claim that no two are alike",
+            "Find the Parshvanath panel with its serpent of many hoods",
+            "Watch the light change in the open courts as the afternoon moves on",
+            "Visit the smaller Neminath and Parshvanath temples and the Surya Narayan Sun temple nearby",
+            "Combine the visit with Kumbhalgarh Fort, 40 km away, on a day trip from Udaipur"
         ],
         "accessibility": [
-            "General paths are accessible for visitors",
-            "Restrooms are available on-site or nearby",
-            "Guidance and assistance available at the ticket counter"
+            "The temple stands on a high plinth, and a flight of steps leads up to the entrance",
+            "Inside, the visit is barefoot on marble across several levels connected by steps, so wheelchair access to the halls is difficult",
+            "The temple is in a forested valley about 90 km from Udaipur by a winding hill road; most visitors arrive by car or taxi rather than public transport",
+            "Shoes and leather items must be left at the shoe storage before entry"
         ],
-        "photography": "Photography is allowed in most areas. Normal camera fees may apply inside the monument.",
+        "photography": "A camera fee of ₹100 applies, and photography is not allowed during prayers. Don't photograph worshippers, and follow staff instructions near the sanctum. The best views are along the pillared corridors toward an open court, where daylight comes in from above. Mid-to-late afternoon light inside the open courts tends to be softest.",
         "relatedPlaces": [
             "Kumbhalgarh Fort",
             "Udaipur",
@@ -3776,52 +3672,44 @@ export const PLACES: Place[] = [
         ],
         "faqs": [
             {
-                "question": "Is entry free for Ranakpur Jain Temple?",
-                "answer": "Yes, entry is completely free for all visitors."
+                "question": "When can non-Jain visitors enter Ranakpur temple?",
+                "answer": "Non-Jain visitors are admitted from 12:00 PM to 5:00 PM, every day. The morning hours, 6:00 AM to 12:00 PM, are for Jain worshippers only."
             },
             {
-                "question": "What are the opening and closing hours of Ranakpur Jain Temple?",
-                "answer": "Ranakpur Jain Temple is open from 12:00 PM to 5:00 PM. It is open every day of the week."
+                "question": "Is there an entry fee or camera charge at Ranakpur?",
+                "answer": "Entry is free, but carrying a camera costs ₹100. Photography is not allowed during prayers."
             },
             {
-                "question": "What is the best season to visit Ranakpur Jain Temple?",
-                "answer": "The best season to visit is during the Winter months (October - March) when the weather is Pleasant, 10°C - 28°C."
+                "question": "Does Ranakpur really have 1,444 pillars?",
+                "answer": "The temple is said to have 1,444 carved pillars, each different from the others. Few visitors try to count them; walking the corridors and comparing neighbouring columns is the better way to see what the claim means."
             },
             {
-                "question": "What are the visiting hours for Ranakpur Jain Temple?",
-                "answer": "Ranakpur Jain Temple is open from 9 AM to 5 PM. Ranakpur Jain Temple is open all days of the week. It is advisable to visit early in the morning to avoid crowds and afternoon heat."
+                "question": "Who built Ranakpur temple?",
+                "answer": "It was built by Dharna Shah, a Jain merchant and minister of Mewar, on land granted by Rana Kumbha. Tradition names the sculptor Depa as its designer, and work began in 1439 AD."
             },
             {
-                "question": "What is the entry fee at Ranakpur Jain Temple?",
-                "answer": "Entry to this place is completely free for all visitors. Children below a certain age are often admitted free of charge. Camera and video charges may apply separately."
+                "question": "Why is it called Ranakpur?",
+                "answer": "The settlement that grew around the temple project took its name from Rana Kumbha, the ruler of Mewar who granted the land."
             },
             {
-                "question": "How long does it take to explore Ranakpur Jain Temple completely?",
-                "answer": "A thorough visit to Ranakpur Jain Temple typically takes around 2-3 Hours. If you are interested in the history and want to explore every section carefully, consider allocating an additional hour."
+                "question": "What does 'chaumukha' mean here?",
+                "answer": "It means four-faced. The main sanctum holds a four-faced image of Adinath that can be seen through openings on all four sides."
             },
             {
-                "question": "Is photography allowed at Ranakpur Jain Temple?",
-                "answer": "Photography is generally permitted for personal use at Ranakpur Jain Temple. However, professional photography, videography, and drone flights may require special permission and an additional fee. Always check at the entrance."
+                "question": "What is the Sun temple near Ranakpur?",
+                "answer": "The Surya Narayan temple is a Hindu shrine to the Sun god a short distance from the main Jain temple, with carvings of horses, warriors and the Sun's chariot on its outer walls."
             },
             {
-                "question": "Is Ranakpur Jain Temple accessible for people with disabilities?",
-                "answer": "Many heritage monuments in Rajasthan have limited accessibility for people with physical disabilities due to their ancient construction. Ramps and elevators may not be available at all sections. Contact the monument administration in advance for specific assistance."
+                "question": "Can I visit Ranakpur and Kumbhalgarh in one day?",
+                "answer": "Yes. Kumbhalgarh Fort is about 40 km away, and many people go there in the morning from Udaipur and reach Ranakpur around noon, when it opens to non-Jain visitors."
             },
             {
-                "question": "Is there a guided tour available at Ranakpur Jain Temple?",
-                "answer": "Certified government guides are usually available for hire at the entrance of Ranakpur Jain Temple. Audio guides may also be available at major tourist sites. A knowledgeable guide significantly enriches the experience."
+                "question": "What is the nearest railway station to Ranakpur?",
+                "answer": "Falna, about 30 km away. The nearest airport is Udaipur, about 130 km away."
             },
             {
-                "question": "How do I reach Ranakpur Jain Temple?",
-                "answer": "Ranakpur Jain Temple is located in Rajasthan, Rajasthan. It is accessible by auto-rickshaw, taxi, or cab-hailing apps like Ola and Uber. The nearest railway station and bus stand will have regular local transport connections to the site."
-            },
-            {
-                "question": "Is parking available near Ranakpur Jain Temple?",
-                "answer": "A designated parking area is usually available near major tourist attractions in Rajasthan. The parking fee is nominal. It is advisable to arrive early to secure a parking spot, especially during peak season and weekends."
-            },
-            {
-                "question": "Are there food and water facilities available at Ranakpur Jain Temple?",
-                "answer": "Small canteens, tea stalls, or government-approved food courts are available near or inside most major monuments. However, it is always recommended to carry your own water bottle, especially during summer months."
+                "question": "Is food available at the temple?",
+                "answer": "There is a cafeteria on site. Non-vegetarian food should not be brought near the temple, and leather items must stay outside."
             }
         ],
         "keywords": [
@@ -3850,7 +3738,7 @@ export const PLACES: Place[] = [
         "category": "Wildlife",
         "subcategory": "Bird Sanctuary / National Park",
         "description": "Keoladeo National Park (Bharatpur Bird Sanctuary) is a UNESCO World Heritage Site and one of the world's best bird sanctuaries. It is home to 230+ species of birds including rare migratory Siberian Cranes. A paradise for birdwatchers and photographers.",
-        "history": "<p>The story of <strong>Keoladeo National Park</strong> begins in <strong>Reserve: 1760, National Park: 1982</strong>, when <strong>Maharaja Suraj Mal of Bharatpur</strong> envisioned a structure that would embody the grandeur of Rajputana and define the skyline of Bharatpur for generations. Keoladeo National Park (Bharatpur Bird Sanctuary) is a UNESCO World Heritage Site and one of the world's best bird sanctuaries. It is home to 230+ species of birds including rare migratory Siberian Cranes. A paradise for birdwatchers and photographers. Over the decades that followed, the monument evolved into a complex of extraordinary sophistication, drawing master craftsmen and artisans from across the Indian subcontinent who dedicated their finest skills to every stone, pillar, and archway.</p>\n          \n          <h3>Architecture and Design of Keoladeo National Park</h3><p>Architecturally, <strong>Keoladeo National Park</strong> is a masterwork of the <strong>Natural Wetland Ecosystem</strong> tradition. The structural ingenuity displayed throughout speaks volumes about the engineering knowledge of craftsmen who brought the vision of <strong>Maharaja Suraj Mal of Bharatpur</strong> to life in <strong>Bharatpur</strong>. Ornate jali screens, perfectly proportioned arches, and meticulously planned courtyards work together to create an environment that is simultaneously grand in scale and exquisitely refined in detail — a balance rarely achieved in any era of construction.</p>\n          \n          <p>Over the generations following its construction in <strong>Reserve: 1760, National Park: 1982</strong>, <strong>Keoladeo National Park</strong> evolved from the personal project of <strong>Maharaja Suraj Mal of Bharatpur</strong> into a living institution at the heart of Bharatpur's cultural identity. Successive rulers added their own contributions; scholars gathered within its precincts to learn and debate; artists found inspiration in its ornate corridors; and ordinary citizens looked to it as an enduring symbol of stability and civic pride. This layered history elevates Keoladeo National Park from a mere monument into a true landmark of human civilisation.</p>\n          \n          <h3>What to Expect at Keoladeo National Park</h3><p>Visitors to <strong>Keoladeo National Park</strong> are treated to an experience that combines visual splendour, historical depth, and cultural immersion in equal measure. The iconic <strong>230+ Bird Species</strong> never fails to impress, drawing admiration from first-time visitors and seasoned travellers alike. The <strong>Migratory Siberian Cranes</strong> offers a contrasting but equally compelling perspective on the artistry that defines this landmark. Those wishing to engage more deeply will find that watching native birds and wildlife in their habitat provides an especially rewarding way to appreciate its many layers.</p>\n          \n          <h3>Keoladeo National Park — A Living Heritage</h3><p>In an age of constant change, <strong>Keoladeo National Park</strong> stands as a reassuring constant — a living connection to the remarkable civilisation that flourished in <strong>Bharatpur</strong> under the stewardship of rulers like <strong>Maharaja Suraj Mal of Bharatpur</strong>. Modern visitors who pass through its gates join a distinguished line of travellers stretching back over <strong>266 years</strong> of history, each finding in this extraordinary wildlife something that speaks to their own curiosity or historical imagination. November-February for migratory birds. Early morning 6-10 AM best for birdwatching. Allow <strong>Half Day</strong> for a visit that will linger long in the memory.</p>",
+        "history": "<h3>Suraj Mal's Ajan Bandh and a Flooded Hollow</h3><p>Keoladeo is not a natural lake. It is a shallow depression on the plain near where the Gambhir and Banganga rivers meet. Around <strong>1760</strong>, Maharaja <strong>Suraj Mal</strong> of Bharatpur built the <strong>Ajan Bandh</strong>, an earthen dam that held back monsoon floodwater, and the hollow behind it filled up. Scrubland turned into a patchwork of shallow marsh, grassland and babul woodland, about 29 sq km in all, and waterbirds arrived in numbers that soon caught the attention of the Bharatpur court. The park takes its name from the small <strong>Keoladeo (Shiva) temple</strong> that still stands in the middle of the wetland. Locals and older guidebooks still call the whole place the Bharatpur Bird Sanctuary.</p><h3>Duck Shoots and the Stone of 1938</h3><p>From the late 19th century, the rulers of Bharatpur ran the marsh as a <strong>duck-shooting reserve</strong>. Dykes and sluices were built to control water levels in each block, and grand winter shoots were held for viceroys and British officials. Stone tablets inside the park still record the bags. The most notorious entry is from 1938, when a shoot held for the Viceroy, <strong>Lord Linlithgow</strong>, killed <strong>4,273 birds in a single day</strong>. Read it before you start birding: it explains why the dykes run in such straight lines and why the water is divided into compartments. Shooting ended in the early 1970s. The area was declared a bird sanctuary in 1956, became a Ramsar wetland in 1981 and a national park in <strong>1982</strong>, and was added to the UNESCO World Heritage list in 1985.</p><h3>Waiting for the Siberian Cranes</h3><p>For decades, Keoladeo was the best-known wintering ground in India for the <strong>Siberian crane</strong>, a white crane from the far north whose western population flew down every winter. Their numbers fell year after year, and no Siberian crane has been recorded here since the early 2000s. Hunting along the migration route is widely blamed. Guides still talk about them, and some brochures still list them, but do not plan a trip to see one. The crane you will see is the resident <strong>sarus</strong>, the tallest flying bird in the world, usually in pairs in the open marsh and grassland. In winter, the shallows fill with bar-headed and greylag geese, pintails, shovelers and other ducks, while large eagles wait on the bare trees at the water's edge.</p><h3>Rickshaw-Wallahs Who Know Their Birds</h3><p>Motor vehicles stop at the gate. Beyond it, you move by <strong>cycle-rickshaw</strong>, <strong>bicycle</strong> or on foot along a main road that runs on a raised dyke through the wetland. The rickshaws are licensed and numbered, and many of the pullers have pedalled birders around for years. They know which tree an owl roosts in and where a nightjar sits, so a good rickshaw-wallah can be as useful as a guide. Rickshaws mostly keep to the main road. A bicycle lets you turn onto the narrower side dykes and stop wherever you like. The park's data lists rickshaws at ₹100–200 per hour, bicycles at ₹50–100 per day and an expert bird guide at ₹200–400, so agree on the rate before you start. Entry costs ₹75 for Indians and ₹500 for foreigners, children enter free, and the camera fee is ₹50. The park is open <strong>6:00 AM to 6:00 PM, every day</strong>. The interpretation centre near the entrance is worth a few minutes before you set off.</p><h3>A Wetland That Depends on Someone Else's Water</h3><p>Keoladeo has no water of its own. It fills only when monsoon water reaches it through Ajan Bandh, mainly from the Gambhir river. After the <strong>Panchna dam</strong> was built upstream in Karauli district, farmers there wanted the water kept for their fields. In poor-rain years the flow dried up, and in some winters parts of the park held little water and far fewer birds. To make the park less dependent on rain, water has since been piped in from the Chambal and brought through the Govardhan drain. Even so, conditions still change from year to year. Before making a long trip, ask locally or check recent bird reports to see how much water the park held after the last monsoon.</p><h3>Storks in Autumn, Ducks in Winter</h3><p>The year here runs in two parts. Soon after the monsoon, <strong>painted storks</strong>, openbills, cormorants, egrets and herons nest in noisy colonies on the babul trees standing in the water, and the young are still in the nests into early winter. The migrant ducks, geese and waders peak from <strong>November to February</strong>, the season the park is known for, and most have left by March. Summer is quiet and hot, with only resident birds, nilgai, sambar and wild boar. On sunny winter days, rock pythons come out to bask near their burrows. Early morning, roughly 6 to 10 AM, gives the most activity and the softest light.</p>",
         "images": [
             "https://picsum.photos/seed/raj-830/800/600",
             "https://picsum.photos/seed/raj-831/800/600",
@@ -3947,16 +3835,19 @@ export const PLACES: Place[] = [
         "district": "Bharatpur",
         "designedBy": "Commissioned under Maharaja Suraj Mal of Bharatpur",
         "activities": [
-            "Enjoying scenic views and natural landscapes",
-            "Watching native birds and wildlife in their habitat",
-            "Capturing photographs of beautiful sunset/sunrise views"
+            "Ride a licensed cycle-rickshaw along the main dyke and let the puller point out roosting owls and nightjars",
+            "Rent a bicycle and take the narrower side dykes to quieter stretches of marsh",
+            "Watch the painted stork nesting colonies on babul trees in the water after the monsoon",
+            "Scan the winter shallows for bar-headed and greylag geese, pintails and sarus crane pairs",
+            "Find the old shooting-record stones and the Keoladeo temple at the heart of the wetland",
+            "Look for rock pythons basking outside their burrows on sunny winter days"
         ],
         "accessibility": [
-            "General paths are accessible for visitors",
-            "Restrooms are available on-site or nearby",
-            "Guidance and assistance available at the ticket counter"
+            "The main road through the park is flat and paved and runs on a raised dyke. There are no stairs, but it is several kilometres long, and no motor vehicles are allowed.",
+            "Visitors with limited mobility can cover the main road by cycle-rickshaw. Getting in and out of the rickshaw needs a small step, and the side dykes are narrower and unpaved.",
+            "Winter mornings are cold (around 5°C), and there is little shade on the open stretches once the sun is high."
         ],
-        "photography": "Photography is allowed in most areas. Normal camera fees may apply inside the monument.",
+        "photography": "Keoladeo charges a camera fee of ₹50. The best light is from 6 to 10 AM, when birds are most active and the water is calm. Stand on the dyke facing away from the sun over the stork colonies and open shallows, and use a telephoto lens rather than walking towards nesting trees. Never flush birds for a flight shot, and keep your voice down near the heronries.",
         "relatedPlaces": [
             "Agra",
             "Fatehpur Sikri",
@@ -3964,52 +3855,40 @@ export const PLACES: Place[] = [
         ],
         "faqs": [
             {
-                "question": "Is entry free for Keoladeo National Park?",
-                "answer": "No, the entry fee is ₹75 for Indians and ₹500 for foreign tourists."
+                "question": "Can I drive my own car inside Keoladeo?",
+                "answer": "No. Motor vehicles are not allowed past the gate. Inside, you go by cycle-rickshaw, bicycle or on foot."
             },
             {
-                "question": "What are the opening and closing hours of Keoladeo National Park?",
-                "answer": "Keoladeo National Park is open from 6:00 AM to 6:00 PM. It is open every day of the week."
+                "question": "Should I hire a cycle-rickshaw or rent a bicycle?",
+                "answer": "A rickshaw is easier, and many pullers are skilled at spotting birds, but rickshaws mostly stay on the main road. A bicycle lets you explore the side dykes at your own pace. Keen birders often take a bicycle with a hired bird guide."
             },
             {
-                "question": "What is the best season to visit Keoladeo National Park?",
-                "answer": "The best season to visit is during the Winter (peak migratory season) months (November - February) when the weather is Cool, 5°C - 22°C."
+                "question": "What are the entry fee and the camera fee?",
+                "answer": "Entry costs ₹75 for Indians and ₹500 for foreigners, and children enter free. The camera fee is ₹50."
             },
             {
-                "question": "What are the visiting hours for Keoladeo National Park?",
-                "answer": "Keoladeo National Park is open from 9 AM to 5 PM. Keoladeo National Park is open all days of the week. It is advisable to visit early in the morning to avoid crowds and afternoon heat."
+                "question": "What are Keoladeo's opening hours?",
+                "answer": "6:00 AM to 6:00 PM, open every day. The best birding is from about 6 to 10 AM."
             },
             {
-                "question": "What is the entry fee at Keoladeo National Park?",
-                "answer": "Entry to this place is completely free for all visitors. Children below a certain age are often admitted free of charge. Camera and video charges may apply separately."
+                "question": "Will I see Siberian cranes at Bharatpur?",
+                "answer": "No. The western Siberian cranes that once wintered here have not been recorded since the early 2000s. You will see the resident sarus crane instead."
             },
             {
-                "question": "How long does it take to explore Keoladeo National Park completely?",
-                "answer": "A thorough visit to Keoladeo National Park typically takes around Half Day. If you are interested in the history and want to explore every section carefully, consider allocating an additional hour."
+                "question": "When are the migratory birds at Keoladeo?",
+                "answer": "Migrant ducks, geese and waders are here from November to February. Painted storks and other resident waterbirds nest in colonies after the monsoon."
             },
             {
-                "question": "Is photography allowed at Keoladeo National Park?",
-                "answer": "Photography is generally permitted for personal use at Keoladeo National Park. However, professional photography, videography, and drone flights may require special permission and an additional fee. Always check at the entrance."
+                "question": "Why does the park sometimes have so little water?",
+                "answer": "The wetland depends on monsoon water from outside the park, through Ajan Bandh and the Gambhir river. After a weak monsoon, or when water is held back upstream, parts of it can stay dry. Check recent conditions before a long trip."
             },
             {
-                "question": "Is Keoladeo National Park accessible for people with disabilities?",
-                "answer": "Many heritage monuments in Rajasthan have limited accessibility for people with physical disabilities due to their ancient construction. Ramps and elevators may not be available at all sections. Contact the monument administration in advance for specific assistance."
+                "question": "Why is it called Keoladeo?",
+                "answer": "The name comes from the small Keoladeo (Shiva) temple inside the park. The area is also widely known as the Bharatpur Bird Sanctuary."
             },
             {
-                "question": "Is there a guided tour available at Keoladeo National Park?",
-                "answer": "Certified government guides are usually available for hire at the entrance of Keoladeo National Park. Audio guides may also be available at major tourist sites. A knowledgeable guide significantly enriches the experience."
-            },
-            {
-                "question": "How do I reach Keoladeo National Park?",
-                "answer": "Keoladeo National Park is located in Rajasthan, Rajasthan. It is accessible by auto-rickshaw, taxi, or cab-hailing apps like Ola and Uber. The nearest railway station and bus stand will have regular local transport connections to the site."
-            },
-            {
-                "question": "Is parking available near Keoladeo National Park?",
-                "answer": "A designated parking area is usually available near major tourist attractions in Rajasthan. The parking fee is nominal. It is advisable to arrive early to secure a parking spot, especially during peak season and weekends."
-            },
-            {
-                "question": "Are there food and water facilities available at Keoladeo National Park?",
-                "answer": "Small canteens, tea stalls, or government-approved food courts are available near or inside most major monuments. However, it is always recommended to carry your own water bottle, especially during summer months."
+                "question": "Can I visit Keoladeo as a day trip from Agra?",
+                "answer": "Yes. Agra is about 55 km away, so leave early enough to be at the gate soon after 6:00 AM. Fatehpur Sikri, about 45 km away, fits on the same road."
             }
         ],
         "keywords": [
@@ -4038,7 +3917,7 @@ export const PLACES: Place[] = [
         "category": "Fort",
         "subcategory": "Hill Fort",
         "description": "Jaigarh Fort stands high above Amber Fort and was built as a military stronghold to protect the Amber kingdom. It is famous for housing Jaivana Cannon, once considered the world's largest cannon on wheels.",
-        "history": "<p>Rising majestically in <strong>Jaipur</strong>, Rajasthan, <strong>Jaigarh Fort</strong> is a timeless tribute to its founder <strong>Maharaja Sawai Jai Singh II</strong>, who ordered its construction in <strong>1726 AD</strong>. Jaigarh Fort stands high above Amber Fort and was built as a military stronghold to protect the Amber kingdom. It is famous for housing Jaivana Cannon, once considered the world's largest cannon on wheels. Recognised today as Main defensive fort of Amber kingdom, this remarkable structure has earned its place among the most celebrated destinations in all of India, drawing scholars, historians, and travellers from every corner of the globe.</p>\n          \n          <h3>Jaigarh Fort — Rajput Military Architecture Architecture at Its Finest</h3><p>What makes <strong>Jaigarh Fort</strong> architecturally extraordinary is the way its <strong>Rajput Military Architecture</strong> design traditions have been applied with such precision and artistry. The builders who worked under the patronage of <strong>Maharaja Sawai Jai Singh II</strong> were masters of their craft — every carved surface, every proportioned arch, and every perfectly planned courtyard speaks of decades of accumulated knowledge in stone-working and spatial design. The result continues to astonish architects and historians even by contemporary standards.</p>\n          \n          <p>The role of <strong>Jaigarh Fort</strong> in shaping Jaipur's cultural and political landscape cannot be overstated. From the moment <strong>Maharaja Sawai Jai Singh II</strong> unveiled it in <strong>1726 AD</strong>, this fort became inseparable from the identity of the entire region. It served as the stage for royal coronations, grand durbars, and important religious ceremonies that defined the rhythms of Rajputana life for centuries. Even in times of conflict, Jaigarh Fort stood firm as a symbol of continuity and cultural resilience.</p>\n          \n          <h3>The Finest Features of Jaigarh Fort</h3><p>The range of extraordinary sights at <strong>Jaigarh Fort</strong> ensures that every visitor carries something unique away with them. The magnificent <strong>Jaivana Cannon</strong> has long been the centrepiece of the entire complex — so remarkable that it alone has been the subject of scholarly studies and artistic tributes for decades. The equally impressive <strong>Panoramic Hill Views</strong> showcases a different facet of the <strong>Rajput Military Architecture</strong> tradition that makes Jaigarh Fort such a rich experience. The <strong>Underground Passages to Amber</strong> rounds off a trio of must-see attractions central to any thorough exploration of this iconic Jaipur landmark.</p>\n          \n          <h3>Planning Your Visit to Jaigarh Fort</h3><p>Today, <strong>Jaigarh Fort</strong> welcomes visitors from across India and around the world who come to experience the enduring magic of Jaipur's most cherished heritage. Visit in the morning or late afternoon for the best views and cooler weather. Plan to spend at least <strong>2 Hours</strong> to do justice to everything this remarkable fort has to offer — rushing through would mean missing the countless details that collectively make it one of Rajasthan's greatest treasures.</p>",
+        "history": "<h3>Cheel ka Teela: The Garrison Above Amber</h3><p>Jaigarh crowns Cheel ka Teela, the Hill of Eagles, an Aravalli ridge that rises straight up behind Amber. The Kachwaha rulers had fortified this crest well before the 18th century, but the fort in its present form is credited to <strong>Maharaja Sawai Jai Singh II</strong>, who completed it in <strong>1726 AD</strong>, in the same years he was laying out his new city of Jaipur on the plain to the south. Amber below was the palace where the court lived; Jaigarh was the military half of the arrangement, holding the garrison, the armoury, a gun foundry and enough stored water to sit out a siege. It served as the main defensive fort of the Amber kingdom and was never taken in battle, which is why its walls, gateways and stores survive so complete.</p><p>Stand on the ramparts and the layout explains itself: Amber's palace sits in the valley directly beneath you, and the crenellated walls run away along the hilltops in every direction. A walled passage and tunnel link the two forts, so soldiers and supplies could move between them without coming into the open.</p><h3>Jaivana and the Story of Its Single Shot</h3><p>Most visitors come for <strong>Jaivana</strong>, the giant cannon displayed under its own shelter inside the fort. It was cast here in 1720, during Jai Singh II's reign, and was long described as the largest cannon on wheels in the world. The barrel is more than six metres long and is usually said to weigh around 50 tonnes, resting on a wheeled carriage built to carry it.</p><p>The story every guide tells is that Jaivana was fired only once, as a test. As the tale goes, it took a charge of about 100 kg of gunpowder and the ball came down near Chaksu, some 35 km away, where the crater filled with water and became a pond. Treat the distance as legend rather than ballistics. What is certain is that the cannon never fired in war, partly because no enemy ever pushed close enough to the Amber ridge to need it.</p><h3>The Foundry Where the Guns Were Made</h3><p>Jaivana was not brought in from outside; Jaigarh cast its own artillery. The foundry area is still part of the visit, and guides point out the furnace and the pits where moulds were set. They will also tell you that air was channelled from the hillside to drive the furnace hot enough to melt metal on this scale. Nearby rooms hold an armoury of swords, shields and guns, along with old photographs of the Jaipur royal family, which help put faces to the names you hear around the fort.</p><h3>The Great Water Tanks and the 1976 Treasure Hunt</h3><p>A garrison on a dry hilltop lives or dies by its water. Jaigarh's builders cut channels across the slopes to catch monsoon rain and lead it into huge roofed tanks beneath the fort, and you can still trace the channels along the hillside. Those tanks also gave Jaigarh its strangest chapter. A long-standing rumour held that the wealth Raja Man Singh I brought back from his campaigns for Akbar was hidden somewhere under the fort. During the Emergency in 1976, the central government sent teams, with help from the army, to search Jaigarh for months, draining and digging around the tanks. Officially, nothing of significance was found. Jaipur still enjoys the stories that followed: of a convoy said to have left the fort along the Delhi road, and of a letter in which Pakistan's prime minister supposedly asked for a share of whatever was recovered. None of it has ever been proved, which keeps the legend alive.</p><h3>Climbing Diya Burj</h3><p><strong>Diya Burj</strong> is the tallest watchtower in the fort and the reason to save some energy for the upper sections. The climb is by narrow, steep steps, and from the top the whole Amber valley opens out: the palace and its lake below, the line of fortification walls running along the ridge towards Nahargarh, and on a clear winter day the spread of Jaipur on the plain. The light is softest in the morning and in the last hours before closing.</p><h3>Driving Up from the Road or Walking Up from Amber</h3><p>There are two ways in. By car or taxi, a winding road climbs the back of the hill to <strong>Dungar Darwaza</strong>, with parking inside, which is the easier option if you are short of time or energy. On foot, you can come up from the Amber side, either by the steep path to <strong>Awani Darwaza</strong> or through the tunnel route from Amber Fort; both involve a stiff uphill stretch, so wear proper shoes. Jaigarh is open from <strong>9:00 AM to 5:00 PM</strong> on all days. Tickets cost <strong>₹85 for Indian visitors and ₹200 for foreigners</strong>, with children free, and a camera costs <strong>₹50</strong>. Combo tickets with Amber Fort may be offered depending on the season, so ask at the counter.</p><p>Allow about two hours: Jaivana and the foundry first, then the tanks, then Diya Burj. Carry water, as there is only a small cafeteria and little shade on the ramparts. Panna Meena Ka Kund, the stepwell, is about 2 km away and fits neatly into the same morning, and Nahargarh Fort lies about 12 km along the ridge if you want to continue.</p>",
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Rajasthan-Jaipur-Jaigarh-Fort-compound-Apr-2004-00.JPG/960px-Rajasthan-Jaipur-Jaigarh-Fort-compound-Apr-2004-00.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
         ],
@@ -4126,16 +4005,20 @@ export const PLACES: Place[] = [
         "district": "Jaipur",
         "designedBy": "Commissioned under Maharaja Sawai Jai Singh II",
         "activities": [
-            "Exploring the historic architecture and layouts",
-            "Taking scenic photographs of the ancient structures",
-            "Learning about the rich history and royal heritage of the site"
+            "Stand beside Jaivana and hear the story of its single test shot towards Chaksu",
+            "See the cannon foundry and the armoury of swords, shields and guns",
+            "Look into the rain-fed water tanks that were searched for treasure in 1976",
+            "Climb Diya Burj for the view over Amber palace and the ridge walls",
+            "Walk up from Amber through the tunnel or the Awani Darwaza path instead of driving",
+            "Add Panna Meena Ka Kund stepwell, about 2 km away, to the same morning"
         ],
         "accessibility": [
-            "General paths are accessible for visitors",
-            "Restrooms are available on-site or nearby",
-            "Guidance and assistance available at the ticket counter"
+            "Cars and taxis can drive up to Dungar Darwaza and park inside the fort, which avoids the steep walk from Amber.",
+            "Inside, the ground is uneven stone with slopes between sections; the Jaivana area is the easiest part to reach.",
+            "Diya Burj and the upper ramparts are reached only by narrow, steep steps with no lift.",
+            "There is little shade on the ramparts, so carry water, especially outside the winter months."
         ],
-        "photography": "Photography is allowed in most areas. Normal camera fees may apply inside the monument.",
+        "photography": "A camera ticket costs ₹50. For the classic shot of Amber palace from above, use the ramparts facing the valley or the top of Diya Burj in the morning or late afternoon. Jaivana sits under a roof, so frame it with its carriage from the side to show its full length.",
         "relatedPlaces": [
             "Amber Fort",
             "Nahargarh Fort",
@@ -4143,52 +4026,40 @@ export const PLACES: Place[] = [
         ],
         "faqs": [
             {
-                "question": "Is entry free for Jaigarh Fort?",
-                "answer": "No, the entry fee is ₹85 for Indians and ₹200 for foreign tourists."
+                "question": "What are the timings and ticket prices for Jaigarh Fort?",
+                "answer": "Jaigarh Fort is open from 9:00 AM to 5:00 PM on all days. Tickets cost ₹85 for Indians and ₹200 for foreigners, children enter free, and a camera ticket costs ₹50."
             },
             {
-                "question": "What are the opening and closing hours of Jaigarh Fort?",
-                "answer": "Jaigarh Fort is open from 9:00 AM to 5:00 PM. It is open every day of the week."
+                "question": "Is the Amber Fort ticket valid for Jaigarh?",
+                "answer": "Jaigarh has its own ticket. Combo tickets with Amber Fort may be available depending on the season, so ask at the counter."
             },
             {
-                "question": "What is the best season to visit Jaigarh Fort?",
-                "answer": "The best season to visit is during the Winter months (October - March) when the weather is Pleasant and cool."
+                "question": "Was Jaivana ever fired?",
+                "answer": "According to the story told at the fort, only once, as a test, and the ball is said to have landed near Chaksu about 35 km away. It was never used in battle."
             },
             {
-                "question": "What are the visiting hours for Jaigarh Fort?",
-                "answer": "Jaigarh Fort is open from 9 AM to 5 PM. Jaigarh Fort is open all days of the week. It is advisable to visit early in the morning to avoid crowds and afternoon heat."
+                "question": "Can I walk from Amber Fort to Jaigarh?",
+                "answer": "Yes. A tunnel route and a steep path to Awani Darwaza lead up from the Amber side. Both involve a tiring climb, so wear good shoes and carry water."
             },
             {
-                "question": "What is the entry fee at Jaigarh Fort?",
-                "answer": "Entry to this place is completely free for all visitors. Children below a certain age are often admitted free of charge. Camera and video charges may apply separately."
+                "question": "Can I drive up to Jaigarh Fort?",
+                "answer": "Yes. A winding road climbs the hill to Dungar Darwaza, and there is parking inside the fort."
             },
             {
-                "question": "How long does it take to explore Jaigarh Fort completely?",
-                "answer": "A thorough visit to Jaigarh Fort typically takes around 2 Hours. If you are interested in the history and want to explore every section carefully, consider allocating an additional hour."
+                "question": "Was treasure really found at Jaigarh?",
+                "answer": "The government searched the fort and its water tanks for months during the Emergency in 1976. Officially nothing of significance was found; the rest is local legend."
             },
             {
-                "question": "Is photography allowed at Jaigarh Fort?",
-                "answer": "Photography is generally permitted for personal use at Jaigarh Fort. However, professional photography, videography, and drone flights may require special permission and an additional fee. Always check at the entrance."
+                "question": "What is Diya Burj?",
+                "answer": "It is the tallest watchtower in Jaigarh. Narrow steps lead to the top, which gives the widest views over Amber, the ridge walls and Jaipur."
             },
             {
-                "question": "Is Jaigarh Fort accessible for people with disabilities?",
-                "answer": "Many heritage monuments in Rajasthan have limited accessibility for people with physical disabilities due to their ancient construction. Ramps and elevators may not be available at all sections. Contact the monument administration in advance for specific assistance."
+                "question": "How much time should I keep for Jaigarh?",
+                "answer": "About two hours is enough for Jaivana, the foundry, the tanks and Diya Burj. Allow three if you are walking up from Amber or adding Panna Meena Ka Kund."
             },
             {
-                "question": "Is there a guided tour available at Jaigarh Fort?",
-                "answer": "Certified government guides are usually available for hire at the entrance of Jaigarh Fort. Audio guides may also be available at major tourist sites. A knowledgeable guide significantly enriches the experience."
-            },
-            {
-                "question": "How do I reach Jaigarh Fort?",
-                "answer": "Jaigarh Fort is located in Jaipur, Rajasthan. It is accessible by auto-rickshaw, taxi, or cab-hailing apps like Ola and Uber. The nearest railway station and bus stand will have regular local transport connections to the site."
-            },
-            {
-                "question": "Is parking available near Jaigarh Fort?",
-                "answer": "A designated parking area is usually available near major tourist attractions in Rajasthan. The parking fee is nominal. It is advisable to arrive early to secure a parking spot, especially during peak season and weekends."
-            },
-            {
-                "question": "Are there food and water facilities available at Jaigarh Fort?",
-                "answer": "Small canteens, tea stalls, or government-approved food courts are available near or inside most major monuments. However, it is always recommended to carry your own water bottle, especially during summer months."
+                "question": "Is there food at Jaigarh Fort?",
+                "answer": "There is a small cafeteria, but options are limited, so carry water and a snack, especially if you plan to walk the ramparts."
             }
         ],
         "keywords": [
@@ -4217,7 +4088,7 @@ export const PLACES: Place[] = [
         "category": "Palace",
         "subcategory": "Water Palace",
         "description": "Jal Mahal is a beautiful water palace located in the middle of Man Sagar Lake. Though visitors cannot enter the palace interior, it is one of Jaipur’s most photographed landmarks, especially at sunrise and sunset.",
-        "history": "<p>Few places in India carry the weight of history as powerfully as <strong>Jal Mahal</strong>, a magnificent palace in <strong>Jaipur</strong> commissioned by <strong>Maharaja Madho Singh</strong> in <strong>18th Century</strong>. Jal Mahal is a beautiful water palace located in the middle of Man Sagar Lake. Though visitors cannot enter the palace interior, it is one of Jaipur’s most photographed landmarks, especially at sunrise and sunset. Since its inception, this extraordinary structure has stood as a testament to Rajasthan's unparalleled architectural heritage, inviting visitors and scholars to unravel the stories etched into every corridor, courtyard, and carved facade.</p>\n          \n          <h3>The Rajput Water Palace Legacy at Jal Mahal</h3><p>The <strong>Rajput Water Palace</strong> architectural language of <strong>Jal Mahal</strong> is immediately apparent to any visitor who passes through its grand entrance. Shaped by the cultural vision of <strong>Maharaja Madho Singh</strong>, the monument demonstrates a profound understanding of space, light, and proportion that was centuries ahead of its time. Intricate stone carvings, delicately perforated screens, and thoughtfully positioned water features all contribute to an architectural composition that speaks to both the aesthetic sensibility and practical intelligence of its creators.</p>\n          \n          <p>Few landmarks in Rajasthan carry as rich a historical narrative as <strong>Jal Mahal</strong>. Since its foundation in <strong>18th Century</strong>, this palace has stood witness to the rise and fall of empires, the flourishing of arts and trade, and the gradual evolution of <strong>Jaipur</strong> from a medieval stronghold into a vibrant modern city. Successive rulers who added their contributions left not just architectural imprints but also cultural legacies — traditions, artistic styles, and governance practices — that continue to shape the spirit of Jaipur and its people to this day.</p>\n          \n          <h3>Key Attractions at Jal Mahal</h3><p>Among the many wonders at <strong>Jal Mahal</strong>, the <strong>Floating Palace View</strong> consistently stands out as one of the most memorable experiences. The <strong>Man Sagar Lake</strong> is equally impressive, offering a window into the extraordinary craftsmanship that defines this monument. Visitors also delight in the opportunity to exploring the historic architecture and layouts, as well as the experience of taking scenic photographs of the ancient structures. These encounters combine to create a visit that is rich in sensory impressions, historical insight, and lasting memories.</p>\n          \n          <h3>Visiting Jal Mahal Today</h3><p>A visit to <strong>Jal Mahal</strong> in <strong>Jaipur</strong> is an experience that resonates long after you leave its precincts. The monument's careful preservation ensures that visitors encounter the same splendours that have awed travellers for centuries, now complemented by modern amenities and expert guided interpretation. Visit at sunrise or sunset for the best reflection photographs. Allow <strong>45 Minutes</strong> to explore at a comfortable pace — this is a destination where every minute of exploration is richly rewarded.</p>",
+        "history": "<h3>Man Sagar: A Lake Made by a Dam</h3><p>The water around Jal Mahal is not a natural lake. Man Sagar was created in the late 16th century when Raja Man Singh I of Amber had a dam built across the valley between the Nahargarh hills and the Amber hills, holding back the seasonal Darbhawati stream to store water for a dry region. The lake still carries his name. Two centuries later, when the court had moved down from Amber to the new city of Jaipur, the lake sat conveniently on the road between the old capital and the new one, and the Jaipur rulers turned it into a place of leisure.</p><h3>Madho Singh's Palace in the Water</h3><p>The palace in the middle of the lake is credited to <strong>Maharaja Madho Singh</strong> in the 18th century. It was never meant as a residence for the court; it was a pleasure pavilion, and royal duck-shooting parties on the lake are part of its remembered history. The building rises several storeys from the lakebed, and when the lake is full the lower floors sit below the waterline, so from the shore you see only the top storey with its sandstone walls and domed chhatris at the corners. That is what creates the floating effect the palace is known for. The roof once held a terrace garden, and in the right light you can make out the arched openings that face the water on every side.</p><h3>From Sewage Drain to Bird Lake</h3><p>For much of the 20th century Man Sagar was in poor shape. City drains emptied into it, silt built up, the water turned foul, and in dry years the lake shrank badly, leaving the palace standing in mud. The turnaround came in the 2000s, when a restoration project, later carried forward by a private company under a long lease from the state, desilted the lake, dealt with the inflowing drains, and built small islands in the water as nesting and roosting spots for birds. The palace itself was repaired by traditional craftsmen using lime plaster. The lease arrangement was controversial and went before the courts, but the cleaner lake you see today is largely the result of that work.</p><h3>Why You Can Only Look from the Shore</h3><p>Jal Mahal's interior is <strong>not open to the public</strong>. There is no ticket counter, no public jetty and no regular boat service to the palace, so plan on seeing it from the shore. Boats you may notice on the water are generally there for upkeep of the palace and lake; if any boat ride happens to be operating when you visit, it is charged separately and is not an entry to the building. Entry to the viewpoint is free, with no camera fee, and you can stop by at any hour, day or night, on any day of the week.</p><h3>An Evening on the Promenade</h3><p>The place to be is the paved promenade along the lake's edge on <strong>Amer Road</strong>, the main road from Jaipur to Amber Fort, about 6 km from the city centre. By late afternoon it fills with families, couples and tour groups. Vendors sell chai, roasted corn, chaat and balloons, and you will often see decorated camels and horses offering short rides along the road. Bird feed is sold for the flocks of pigeons that gather at the water's edge. Around <strong>Makar Sankranti in January</strong>, the sky over the lake fills with kites, as it does all over Jaipur, and the promenade becomes a good place to watch. Parking is along the roadside, and Amer Road traffic is heavy at peak hours, so cross carefully.</p><h3>Birds, Light and When to Bring the Camera</h3><p>Between October and March the restored islands draw winter birds: ducks, coots, cormorants, egrets and herons are the usual sightings, best watched in the quieter early morning before the road gets busy. For photographs, time matters more than anything. The promenade is on the eastern shore, so at <strong>sunrise</strong> the low sun falls on the face of the palace and, on a still morning, gives the clearest reflection. At <strong>sunset</strong> the sky turns behind the palace and the Nahargarh hills, a good time for silhouettes, though it is also the most crowded hour. After dark the palace is lit up and its reflection shows on the water.</p><p>Twenty minutes is enough for a quick look and 45 minutes for a relaxed stroll and a cup of chai. Most people combine Jal Mahal with a trip to Amber Fort, 6 km further along the same road, or with Nahargarh Fort, about 7 km away up the hill road. The royal cenotaphs at Gaitore sit just behind the lake on the way to Nahargarh, and Hawa Mahal is about 5 km back towards the old city. Please don't throw plastic or food packets into the lake; it took years to clean.</p>",
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Jaipur_03-2016_39_Jal_Mahal_-_Water_Palace.jpg/960px-Jaipur_03-2016_39_Jal_Mahal_-_Water_Palace.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
         ],
@@ -4303,16 +4174,20 @@ export const PLACES: Place[] = [
         "district": "Jaipur",
         "designedBy": "Commissioned under Maharaja Madho Singh",
         "activities": [
-            "Exploring the historic architecture and layouts",
-            "Taking scenic photographs of the ancient structures",
-            "Learning about the rich history and royal heritage of the site"
+            "Watch sunrise from the Amer Road promenade, when the palace face catches the first light",
+            "Spot winter birds such as ducks, coots, cormorants and egrets around the nesting islands",
+            "Have chai and roasted corn from the promenade vendors on a late-afternoon stroll",
+            "Come back after dark to see the illuminated palace reflected in the lake",
+            "Watch the kite flying over the lake around Makar Sankranti in January",
+            "Pair the stop with Amber Fort (6 km) or the Gaitore cenotaphs on the way to Nahargarh"
         ],
         "accessibility": [
-            "General paths are accessible for visitors",
-            "Restrooms are available on-site or nearby",
-            "Guidance and assistance available at the ticket counter"
+            "The viewpoint is a flat, paved promenade at road level, so no steps or climbing are needed.",
+            "The palace itself cannot be entered, and there is no public boat access to it.",
+            "Parking is along a busy roadside, and you may need to cross Amer Road traffic to reach the promenade.",
+            "The promenade gets crowded at sunset, and pavement vendors and rides can narrow the walking space."
         ],
-        "photography": "Photography is allowed in most areas. Normal camera fees may apply inside the monument.",
+        "photography": "There is no camera fee. Stand on the Amer Road promenade: sunrise lights the palace face and gives the calmest reflection, while sunset puts the palace against the sky and the Nahargarh hills. After dark the palace is illuminated; a small tripod or a steady railing helps with the reflection shot.",
         "relatedPlaces": [
             "Amber Fort",
             "Nahargarh Fort",
@@ -4320,52 +4195,40 @@ export const PLACES: Place[] = [
         ],
         "faqs": [
             {
-                "question": "Is entry free for Jal Mahal?",
-                "answer": "Yes, entry is completely free for all visitors."
+                "question": "Is there an entry fee or fixed timing for Jal Mahal?",
+                "answer": "No. The viewpoint is free with no camera fee, and you can view the palace from outside at any hour, day or night, on all days."
             },
             {
-                "question": "What are the opening and closing hours of Jal Mahal?",
-                "answer": "Jal Mahal is open from View from outside all day to View from outside all night. It is open every day of the week."
+                "question": "Can I go inside Jal Mahal?",
+                "answer": "No. The palace interior is not open to the public; it can only be seen from the promenade on the shore."
             },
             {
-                "question": "What is the best season to visit Jal Mahal?",
-                "answer": "The best season to visit is during the Winter months (October - March) when the weather is Pleasant."
+                "question": "Is there a boat ride to Jal Mahal?",
+                "answer": "There is no regular public boat service to the palace. If a boat ride is operating when you visit, it is charged separately and does not include entry to the building."
             },
             {
-                "question": "What are the visiting hours for Jal Mahal?",
-                "answer": "Jal Mahal is open from 9 AM to 5 PM. Jal Mahal is open all days of the week. It is advisable to visit early in the morning to avoid crowds and afternoon heat."
+                "question": "When is the best time to photograph Jal Mahal?",
+                "answer": "Sunrise gives the best light on the palace and the calmest reflection. Sunset is more dramatic but much more crowded."
             },
             {
-                "question": "What is the entry fee at Jal Mahal?",
-                "answer": "Entry to this place is completely free for all visitors. Children below a certain age are often admitted free of charge. Camera and video charges may apply separately."
+                "question": "Why does Jal Mahal look like it is floating?",
+                "answer": "The palace has several storeys, and when Man Sagar is full the lower floors are underwater, so only the top storey shows above the surface."
             },
             {
-                "question": "How long does it take to explore Jal Mahal completely?",
-                "answer": "A thorough visit to Jal Mahal typically takes around 45 Minutes. If you are interested in the history and want to explore every section carefully, consider allocating an additional hour."
+                "question": "Who built Jal Mahal and Man Sagar Lake?",
+                "answer": "The lake was formed by a dam built by Raja Man Singh I of Amber in the late 16th century. The palace is credited to Maharaja Madho Singh in the 18th century."
             },
             {
-                "question": "Is photography allowed at Jal Mahal?",
-                "answer": "Photography is generally permitted for personal use at Jal Mahal. However, professional photography, videography, and drone flights may require special permission and an additional fee. Always check at the entrance."
+                "question": "Which birds can I see at Man Sagar Lake?",
+                "answer": "In winter, from October to March, look for ducks, coots, cormorants, egrets and herons around the nesting islands, ideally in the early morning."
             },
             {
-                "question": "Is Jal Mahal accessible for people with disabilities?",
-                "answer": "Many heritage monuments in Rajasthan have limited accessibility for people with physical disabilities due to their ancient construction. Ramps and elevators may not be available at all sections. Contact the monument administration in advance for specific assistance."
+                "question": "Is Jal Mahal lit up at night?",
+                "answer": "Yes, the palace is illuminated after dark, and the lights reflect on the lake when the water is still."
             },
             {
-                "question": "Is there a guided tour available at Jal Mahal?",
-                "answer": "Certified government guides are usually available for hire at the entrance of Jal Mahal. Audio guides may also be available at major tourist sites. A knowledgeable guide significantly enriches the experience."
-            },
-            {
-                "question": "How do I reach Jal Mahal?",
-                "answer": "Jal Mahal is located in Jaipur, Rajasthan. It is accessible by auto-rickshaw, taxi, or cab-hailing apps like Ola and Uber. The nearest railway station and bus stand will have regular local transport connections to the site."
-            },
-            {
-                "question": "Is parking available near Jal Mahal?",
-                "answer": "A designated parking area is usually available near major tourist attractions in Rajasthan. The parking fee is nominal. It is advisable to arrive early to secure a parking spot, especially during peak season and weekends."
-            },
-            {
-                "question": "Are there food and water facilities available at Jal Mahal?",
-                "answer": "Small canteens, tea stalls, or government-approved food courts are available near or inside most major monuments. However, it is always recommended to carry your own water bottle, especially during summer months."
+                "question": "How far is Jal Mahal from Amber Fort?",
+                "answer": "About 6 km along the same Amer Road, so it fits easily into a trip to Amber Fort."
             }
         ],
         "keywords": [
@@ -4394,7 +4257,7 @@ export const PLACES: Place[] = [
         "category": "Heritage",
         "subcategory": "Stepwell",
         "description": "Panna Meena Ka Kund is a beautifully symmetrical stepwell near Amber Fort, famous for its geometric stairways and yellow-toned walls. It is one of Jaipur’s hidden gems and a favorite photography spot.",
-        "history": "<p>When <strong>Local Rajput Patrons</strong> commissioned the construction of <strong>Panna Meena Ka Kund</strong> in <strong>16th Century (approx.)</strong>, the ambition was to create a monument that would reflect the power and cultural sophistication of Jaipur for generations to come. Panna Meena Ka Kund is a beautifully symmetrical stepwell near Amber Fort, famous for its geometric stairways and yellow-toned walls. It is one of Jaipur’s hidden gems and a favorite photography spot. Centuries later, this vision stands magnificently fulfilled — Panna Meena Ka Kund now welcomes hundreds of thousands of visitors annually who come to experience the extraordinary fusion of history, art, and architecture that defines this incomparable landmark.</p>\n          \n          <h3>Structural Wonders of Panna Meena Ka Kund</h3><p>The <strong>Traditional Stepwell Architecture</strong> heritage visible throughout <strong>Panna Meena Ka Kund</strong> represents one of Rajasthan's finest contributions to world architecture. Commissioned by <strong>Local Rajput Patrons</strong> in <strong>16th Century (approx.)</strong>, this heritage was designed not merely as a functional space but as an architectural statement — a declaration in stone of the sophistication and cultural refinement of Jaipur's ruling dynasty. The craftsmanship in every corner reflects the extraordinary talent of artisans who were drawn from across Rajputana to contribute their finest skills to this ambitious royal project.</p>\n          \n          <p>Through the centuries, <strong>Panna Meena Ka Kund</strong> has witnessed the full arc of Rajasthan's history — periods of great prosperity, times of political upheaval, and the gradual transformation of Jaipur from a medieval royal capital into a modern metropolis. The heritage served as the backdrop for countless significant events and royal ceremonies that shaped the destiny of the region. Its walls carry the silent memory of rulers, nobles, and common people whose lives intersected with this remarkable landmark across many generations.</p>\n          \n          <h3>Must-See Features of Panna Meena Ka Kund</h3><p>No visit to <strong>Panna Meena Ka Kund</strong> is complete without experiencing its most iconic features. The <strong>Geometric Stepwell Architecture</strong> is widely regarded as the crown jewel of the entire complex, leaving countless visitors speechless with its beauty and craftsmanship. Equally remarkable is the <strong>Photography Spot</strong>, which showcases the extraordinary technical skill and artistic vision that <strong>Local Rajput Patrons</strong> inspired in the craftsmen of Jaipur. The unforgettable experience of exploring the historic architecture and layouts adds yet another dimension to what is already a deeply enriching visit.</p>\n          \n          <h3>Your Panna Meena Ka Kund Experience Awaits</h3><p>The heritage authorities responsible for <strong>Panna Meena Ka Kund</strong> have worked diligently to ensure visitors receive a world-class experience honouring both the monument's historical importance and the expectations of modern tourism. Visit with Amber Fort and Jagat Shiromani Temple nearby. For those wishing to engage most deeply with its history and architecture, guided tours by certified local experts are available and strongly recommended. Plan your visit for <strong>45 Minutes</strong> and bring a sense of curiosity — Panna Meena Ka Kund consistently rewards those who look closely and ask questions.</p>",
+        "history": "<h3>A Square of Zigzag Stairs in the Lanes of Amer</h3><p>Panna Meena ka Kund lies in a back lane of Amer town, between Amber Fort and Jagat Shiromani Temple, and it is easy to drive past without noticing. Behind a low wall the ground suddenly drops into a deep, square pit. Three of its sides are lined with short flights of steps that run diagonally and cross one another, so the walls look woven rather than built, a criss-cross pattern that repeats all the way down to the water. The fourth side rises as a built wall with arched openings and small pavilions looking over the well. The stone and plaster have a soft yellow tone that turns honey-coloured when the low sun falls across them.</p><h3>Rainwater for a Hill Town</h3><p>The kund is usually dated to around the 16th century, when Amer was the capital of the Kachhwaha rulers and the town below the fort depended on rain stored through the long dry months. No inscription names its patron, and it is credited broadly to local Rajput patrons of the period. During the monsoon, water from the surrounding slopes collected at the bottom, and the steps let people reach it whatever the level, high after the rains and far lower by early summer. Like other stepwells in Rajasthan, it was more than a water source. Women came to fill pots, people washed and rested here, and the shaded lower steps stayed noticeably cooler than the lanes above. The water you see at the bottom today rises and falls with the rains and is no longer used.</p><h3>Who Was Panna Meena? The Story Behind the Name</h3><p>The name is explained differently depending on who is telling it. The version most local guides give is that the well was built by, or named after, a eunuch of the Amer court called Panna Mian, and that the name drifted to “Panna Meena” over time. Another telling links the name to the Meena community, who held this part of the Aravallis before the Kachhwahas. Treat both as local tradition rather than settled history. A second piece of folklore comes with the stairs themselves: it is said that the criss-cross pattern makes it almost impossible to climb back up by the same flight you came down. Looking at the pattern from the rim, you can see why the story stuck.</p><h3>Why You Can No Longer Walk Down the Steps</h3><p>For years visitors sat on the steps and climbed down for photographs, and the picture of people scattered across the zigzag became the classic image of the place. Going down the steps is now not allowed. A caretaker usually watches from the rim and will call you back if you step onto them. The steps are narrow, worn by centuries of use, have no railings and drop steeply towards the water, so the rule is about safety as much as protecting the structure. Photograph from the paved walkway around the top, do not climb onto the low walls or unsafe edges for a better angle, and keep litter out of the well, because anything dropped ends up in the water with no easy way to get it out.</p><h3>Coming Early, Before the Amber Fort Crowd</h3><p>Panna Meena ka Kund is open from 7:00 AM to 6:00 PM every day, and there is no ticket; entry is free. That early opening is worth using. From mid-morning, visitors walking over from Amber Fort and photo shoots on the rim fill the narrow walkway, and you may have to wait for a frame without people in it. Arrive around 7 or 8 AM and it is usually quiet, the light is softer, and the steps on one side fall into shadow, which makes the geometric pattern stand out more sharply. Twenty minutes is enough to see it; 45 minutes lets you walk the whole rim and sit for a while. October to March is the most comfortable season, since in summer the stone throws back heat by late morning.</p><h3>Linking It with Anokhi Museum and Old Amer</h3><p>The kund is best seen as part of a walk through old Amer rather than as a separate taxi stop. Jagat Shiromani Temple is about 300 m away through the lanes. The Anokhi Museum of Hand Printing occupies a restored haveli in the same part of town, where you can watch block printers at work; check its opening days before you plan around it. Between these stops the lanes pass old havelis, small shrines and houses where Amer still goes about its daily life. Amber Fort, about 500 m away, is the natural next stop, and Jaigarh Fort lies about 2 km up the hill. Parking at the kund is limited to street space in a tight lane, so if you come by car it is easier to leave it near the fort and walk; autos and cabs from Jaipur, about 14 km away, can also drop you at the lane.</p>",
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Amer_City.jpg/960px-Amer_City.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
         ],
@@ -4477,16 +4340,20 @@ export const PLACES: Place[] = [
         "district": "Jaipur",
         "designedBy": "Commissioned under Local Rajput Patrons",
         "activities": [
-            "Exploring the historic architecture and layouts",
-            "Taking scenic photographs of the ancient structures",
-            "Learning about the rich history and royal heritage of the site"
+            "Walk the full rim of the stepwell to see the criss-cross stairs from every side, including the wall of arched openings and pavilions on the side without steps.",
+            "Arrive soon after the 7:00 AM opening to photograph the geometric stairs in soft light before visitors start coming over from Amber Fort.",
+            "Ask a local or your guide about the stories behind the name and the legend that you can never climb up by the same flight you went down.",
+            "Walk through the lanes of old Amer to Jagat Shiromani Temple, about 300 m away.",
+            "Visit the Anokhi Museum of Hand Printing in Amer town to watch traditional block printing (check its opening days first).",
+            "Continue on foot to Amber Fort, about 500 m away, or go up the hill to Jaigarh Fort, about 2 km away."
         ],
         "accessibility": [
-            "General paths are accessible for visitors",
-            "Restrooms are available on-site or nearby",
-            "Guidance and assistance available at the ticket counter"
+            "The stairs into the well are closed to visitors, so the visit happens entirely on the paved walkway around the top; there are no railings at many points and the edges drop steeply.",
+            "The approach is through narrow, uneven lanes of Amer town with some slopes, which can be difficult for wheelchairs and pushchairs.",
+            "There is only limited street parking in the lane next to the kund; most visitors walk over from the Amber Fort area.",
+            "There is no ticket counter or visitor building at the kund itself, so do not count on shops or restrooms right at the site; carry water, especially in the warmer months."
         ],
-        "photography": "Photography is allowed in most areas. Normal camera fees may apply inside the monument.",
+        "photography": "Stand at a corner of the rim to catch two walls of zigzag steps converging, or centre yourself opposite the pavilion wall for a symmetrical frame; a wide-angle lens helps fit in the whole well. Early morning gives soft side light and deep shadows across the steps, with fewer people in the frame. There is no camera fee, but every shot has to be taken from the top, since stepping onto the stairs is not allowed.",
         "relatedPlaces": [
             "Amber Fort",
             "Jaigarh Fort",
@@ -4494,52 +4361,44 @@ export const PLACES: Place[] = [
         ],
         "faqs": [
             {
-                "question": "Is entry free for Panna Meena Ka Kund?",
-                "answer": "Yes, entry is completely free for all visitors."
+                "question": "Is there an entry fee or camera charge at Panna Meena ka Kund?",
+                "answer": "No. There is no official ticket, entry is free for everyone, and there is no camera fee."
             },
             {
-                "question": "What are the opening and closing hours of Panna Meena Ka Kund?",
-                "answer": "Panna Meena Ka Kund is open from 7:00 AM to 6:00 PM. It is open every day of the week."
+                "question": "What are the timings of Panna Meena ka Kund?",
+                "answer": "It is open from 7:00 AM to 6:00 PM, every day of the week. Early morning is the best time for fewer crowds and softer light."
             },
             {
-                "question": "What is the best season to visit Panna Meena Ka Kund?",
-                "answer": "The best season to visit is during the Winter months (October - March) when the weather is Pleasant."
+                "question": "Can I walk down the steps of the stepwell?",
+                "answer": "No. Going down the steps is no longer allowed, and a caretaker usually stops visitors who try. You can see and photograph the whole well from the walkway around the top."
             },
             {
-                "question": "What are the visiting hours for Panna Meena Ka Kund?",
-                "answer": "Panna Meena Ka Kund is open from 9 AM to 5 PM. Panna Meena Ka Kund is open all days of the week. It is advisable to visit early in the morning to avoid crowds and afternoon heat."
+                "question": "Why is it called Panna Meena ka Kund?",
+                "answer": "There is no inscription to settle it. The most common local story links it to Panna Mian, a eunuch of the Amer court, while another telling connects the name to the Meena community who held the region before the Kachhwahas."
             },
             {
-                "question": "What is the entry fee at Panna Meena Ka Kund?",
-                "answer": "Entry to this place is completely free for all visitors. Children below a certain age are often admitted free of charge. Camera and video charges may apply separately."
+                "question": "Is it true you cannot climb back up the same stairs you went down?",
+                "answer": "That is a popular legend inspired by the criss-cross pattern of the stairs. Since visitors can no longer go down the steps, it is now a story to enjoy from the rim rather than something you can test."
             },
             {
-                "question": "How long does it take to explore Panna Meena Ka Kund completely?",
-                "answer": "A thorough visit to Panna Meena Ka Kund typically takes around 45 Minutes. If you are interested in the history and want to explore every section carefully, consider allocating an additional hour."
+                "question": "How far is Panna Meena ka Kund from Amber Fort?",
+                "answer": "It is about 500 m from Amber Fort and about 300 m from Jagat Shiromani Temple, so it is easy to walk between them through the lanes of Amer town."
             },
             {
-                "question": "Is photography allowed at Panna Meena Ka Kund?",
-                "answer": "Photography is generally permitted for personal use at Panna Meena Ka Kund. However, professional photography, videography, and drone flights may require special permission and an additional fee. Always check at the entrance."
+                "question": "How much time should I spend at Panna Meena ka Kund?",
+                "answer": "Twenty minutes is enough to see the stepwell, and 45 minutes lets you walk the whole rim and take photographs at leisure. Allow longer if you are combining it with a walk through Amer town."
             },
             {
-                "question": "Is Panna Meena Ka Kund accessible for people with disabilities?",
-                "answer": "Many heritage monuments in Rajasthan have limited accessibility for people with physical disabilities due to their ancient construction. Ramps and elevators may not be available at all sections. Contact the monument administration in advance for specific assistance."
+                "question": "When does Panna Meena ka Kund get crowded?",
+                "answer": "From mid-morning onwards, especially on weekends and in the October to March season, as visitors come over from Amber Fort. Arriving around 7 or 8 AM usually means a quiet rim."
             },
             {
-                "question": "Is there a guided tour available at Panna Meena Ka Kund?",
-                "answer": "Certified government guides are usually available for hire at the entrance of Panna Meena Ka Kund. Audio guides may also be available at major tourist sites. A knowledgeable guide significantly enriches the experience."
+                "question": "Is there parking near the stepwell?",
+                "answer": "Only limited street parking in the narrow lane beside it. If you are driving, it is often easier to park near Amber Fort and walk over."
             },
             {
-                "question": "How do I reach Panna Meena Ka Kund?",
-                "answer": "Panna Meena Ka Kund is located in Jaipur, Rajasthan. It is accessible by auto-rickshaw, taxi, or cab-hailing apps like Ola and Uber. The nearest railway station and bus stand will have regular local transport connections to the site."
-            },
-            {
-                "question": "Is parking available near Panna Meena Ka Kund?",
-                "answer": "A designated parking area is usually available near major tourist attractions in Rajasthan. The parking fee is nominal. It is advisable to arrive early to secure a parking spot, especially during peak season and weekends."
-            },
-            {
-                "question": "Are there food and water facilities available at Panna Meena Ka Kund?",
-                "answer": "Small canteens, tea stalls, or government-approved food courts are available near or inside most major monuments. However, it is always recommended to carry your own water bottle, especially during summer months."
+                "question": "Is there water in the stepwell?",
+                "answer": "The water level at the bottom rises and falls with the monsoon rains. The water is no longer used, so please do not throw anything into the well."
             }
         ],
         "keywords": [
@@ -4568,7 +4427,7 @@ export const PLACES: Place[] = [
         "category": "Heritage",
         "subcategory": "Memorial Cenotaph",
         "description": "Jaswant Thada is a serene white marble cenotaph built in memory of Maharaja Jaswant Singh II. Located near Mehrangarh Fort, it is often called the 'Taj Mahal of Marwar' for its delicate marble work.",
-        "history": "<p><strong>Jaswant Thada</strong> is one of <strong>Jodhpur</strong>'s most celebrated heritages, built in <strong>1899 AD</strong> by <strong>Maharaja Sardar Singh</strong>. Jaswant Thada is a serene white marble cenotaph built in memory of Maharaja Jaswant Singh II. Located near Mehrangarh Fort, it is often called the 'Taj Mahal of Marwar' for its delicate marble work. Its construction marked a defining chapter in Rajasthan's architectural history, establishing Jodhpur as an enduring centre of power, culture, and artistic brilliance that would captivate visitors for centuries to come.</p>\n          \n          <h3>Architectural Brilliance of Jaswant Thada</h3><p>The <strong>Rajput Marble Memorial</strong> style that defines <strong>Jaswant Thada</strong> is one of its most captivating characteristics. Every element — from soaring gateways and intricately carved pillars to domed pavilions and ornate inner chambers — reflects the sophisticated design principles that <strong>Maharaja Sardar Singh</strong> brought to life in Jodhpur. The seamless integration of diverse architectural traditions gives Jaswant Thada a visual depth that rewards careful observation, revealing new layers of artistry with every visit to this extraordinary heritage.</p>\n          \n          <p>The historical significance of <strong>Jaswant Thada</strong> extends far beyond its architectural beauty. During its heyday, this heritage in <strong>Jodhpur</strong> functioned as a dynamic hub of political power, cultural patronage, and vibrant social life. Courts within its walls made decisions that impacted thousands; festivals celebrated in its courtyards reflected the rich traditions of Rajputana; and diplomatic meetings conducted in its grand halls shaped relationships between powerful kingdoms across the Indian subcontinent.</p>\n          \n          <h3>Highlights of a Visit to Jaswant Thada</h3><p>A visit to <strong>Jaswant Thada</strong> in Jodhpur offers a succession of remarkable experiences that paint a vivid picture of Rajasthan's glorious heritage. The <strong>White Marble Architecture</strong> alone justifies the journey — its intricate details and sheer visual impact have made it one of the most photographed features in all of Rajasthan. The <strong>Views of Mehrangarh Fort</strong> provides yet another unforgettable moment, while the chance to exploring the historic architecture and layouts gives visitors a direct, personal connection to the living history of this extraordinary place.</p>\n          \n          <h3>Making the Most of Jaswant Thada</h3><p>For travellers seeking an authentic encounter with Rajasthan's royal heritage, <strong>Jaswant Thada</strong> in <strong>Jodhpur</strong> is an unmissable destination. The monument has been thoughtfully managed to balance accessibility with conservation, ensuring that the craftsmanship of <strong>1899 AD</strong> remains as impactful today as when <strong>Maharaja Sardar Singh</strong> first presented it to the world. Visit in the morning when the white marble glows beautifully. A recommended visit of <strong>45 Minutes</strong> gives ample time to appreciate both grand architectural gestures and subtle artistic details.</p>",
+        "history": "<h3>Sardar Singh’s Memorial to His Father, Jaswant Singh II</h3><p>Jaswant Thada was built in 1899 by Maharaja Sardar Singh of Jodhpur in memory of his father, Maharaja Jaswant Singh II, who ruled Marwar from 1873 until his death in 1895. Jaswant Singh II is remembered as a modernising ruler: his reign saw the first railway line in Jodhpur State and a reorganised administration, much of it carried through with his brother Sir Pratap Singh, and the reformer Swami Dayanand Saraswati stayed at his court in 1883. The memorial stands on the spot where Jaswant Singh II was cremated, on a rocky rise below Mehrangarh, looking across the old city.</p><h3>Marble Thin Enough to Glow</h3><p>The main cenotaph is built of white Makrana marble, from the same quarries that supplied the Taj Mahal, which is partly why it is called the “Taj Mahal of Marwar”. What sets it apart is how thin some of the marble panels are. Stand inside the main hall on a sunny morning and the walls glow a warm, almost amber colour as daylight comes through the stone itself. The building is laid out like a temple, raised on a plinth, with domed roofs, carved pillars and pierced jali screens. Inside the hall hang portraits of the Rathore rulers of Jodhpur, a quick roll-call of the dynasty that ruled from the fort above. Shoes come off before you enter the hall, so wear something easy to slip off.</p><h3>The Royal Cremation Ground and Its Chhatris</h3><p>Before Jaswant Thada, the rulers of Marwar were cremated and commemorated at Mandore, the older capital north of the city, where their cenotaphs still stand. After Jaswant Singh II, this hillside became the cremation ground of the Jodhpur royal family, and the smaller cenotaphs around the main building mark later Maharajas and other members of the family. Walk around the side of the main hall to find these chhatris, simpler domed pavilions on raised platforms. The ground is still in use by the family, so keep voices low and do not climb on the memorials. Guides also point out a small memorial said to honour a peacock that flew into a royal funeral pyre; it is a story told on site rather than recorded history.</p><h3>Garden Terraces, the Lake and Mehrangarh Behind</h3><p>The cenotaph sits in a tiered garden with a carved gazebo, laid out over the dark volcanic rock that breaks through the ground all over this ridge. Below the terraces lies a small lake, and from its edge you get the view most people come for: the white memorial in front and the sheer walls of Mehrangarh Fort rising behind it. Many visitors see the main hall and leave, which is a mistake. The walk down to the lake and along the garden terraces is the quietest part of the visit, and the terraces also look out over the old city of Jodhpur spread below the ridge. Morning is the best time, when the marble catches the sun and the fort is still in softer light.</p><h3>The Ravanhatta Player at the Gate</h3><p>Near the entrance or under the trees in the garden you will often find a local musician playing the ravanhatta, a bowed folk instrument of Rajasthan, and singing Marwari folk songs. It is informal and not part of the ticket; if you stop to listen or take photographs, a small tip is the custom. On a quiet morning the music carries across the garden and the lake, and it is worth sitting for a song before moving on.</p><h3>Walking Over from Mehrangarh, or Coming First</h3><p>Jaswant Thada is about 1 km from Mehrangarh Fort along the same hill road, so nearly everyone sees both on the same day. You can walk the road between them or take an auto or taxi, and the road up from the old city is about 3 km from Jodhpur Junction. Parking, restrooms and guides are available at the site. Jaswant Thada is open from 9:00 AM to 5:00 PM, every day. Tickets cost ₹30 for Indians and ₹50 for foreigners, children enter free, and there is a camera ticket of ₹20. Plan on 30 to 45 minutes, or an hour if you sit by the lake. Arriving here at 9 AM and then going up to Mehrangarh is a good order: you catch the marble in morning sun, and the memorial is calmer before the groups who come down from the fort later in the day. October to March is the most comfortable season; in summer the rock and marble heat up quickly by midday.</p>",
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Jaswant_Thada_Dawn.jpg/960px-Jaswant_Thada_Dawn.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
         ],
@@ -4652,16 +4511,20 @@ export const PLACES: Place[] = [
         "district": "Jodhpur",
         "designedBy": "Commissioned under Maharaja Sardar Singh",
         "activities": [
-            "Exploring the historic architecture and layouts",
-            "Taking scenic photographs of the ancient structures",
-            "Learning about the rich history and royal heritage of the site"
+            "Step inside the main marble hall on a sunny morning to see daylight glow through the thin marble panels, and look at the portraits of Jodhpur’s Rathore rulers.",
+            "Walk around the main building to the smaller chhatris of later Maharajas and royal family members on the cremation ground.",
+            "Go down to the small lake below the garden terraces for the view of the white memorial with Mehrangarh Fort rising behind it.",
+            "Sit for a song by the ravanhatta player near the entrance or in the garden.",
+            "Walk or drive the roughly 1 km road between Jaswant Thada and Mehrangarh Fort to pair both in one morning.",
+            "Look out from the terraces over the old city of Jodhpur below the ridge."
         ],
         "accessibility": [
-            "General paths are accessible for visitors",
-            "Restrooms are available on-site or nearby",
-            "Guidance and assistance available at the ticket counter"
+            "The main cenotaph stands on a raised plinth reached by steps, and the garden terraces are on different levels joined by steps.",
+            "The ground around the memorial is rocky and uneven in places, especially on the walk down towards the lake.",
+            "Shoes are removed before entering the main hall; in the warmer months the marble and stone underfoot can get hot by midday.",
+            "Parking and restrooms are available at the site, and the walk from the parking area to the memorial is short."
         ],
-        "photography": "Photography is allowed in most areas. Normal camera fees may apply inside the monument.",
+        "photography": "For the classic frame, stand by the lake or on a lower garden terrace with the white memorial in front and Mehrangarh Fort behind; morning light works best for both. Inside the main hall, shoot towards the sunlit walls to show the marble glowing. A camera ticket of ₹20 is charged, and around the royal chhatris please photograph quietly and without climbing on the platforms.",
         "relatedPlaces": [
             "Mehrangarh Fort",
             "Clock Tower",
@@ -4669,52 +4532,44 @@ export const PLACES: Place[] = [
         ],
         "faqs": [
             {
-                "question": "Is entry free for Jaswant Thada?",
-                "answer": "No, the entry fee is ₹30 for Indians and ₹50 for foreign tourists."
+                "question": "What is the entry fee for Jaswant Thada?",
+                "answer": "Entry costs ₹30 for Indians and ₹50 for foreigners, and children enter free. A camera ticket costs ₹20."
             },
             {
-                "question": "What are the opening and closing hours of Jaswant Thada?",
-                "answer": "Jaswant Thada is open from 9:00 AM to 5:00 PM. It is open every day of the week."
+                "question": "What are the timings of Jaswant Thada?",
+                "answer": "Jaswant Thada is open from 9:00 AM to 5:00 PM, every day of the week."
             },
             {
-                "question": "What is the best season to visit Jaswant Thada?",
-                "answer": "The best season to visit is during the Winter months (October - March) when the weather is Pleasant."
+                "question": "Who built Jaswant Thada and why?",
+                "answer": "Maharaja Sardar Singh built it in 1899 in memory of his father, Maharaja Jaswant Singh II, who ruled Marwar from 1873 to 1895. It stands where Jaswant Singh II was cremated."
             },
             {
-                "question": "What are the visiting hours for Jaswant Thada?",
-                "answer": "Jaswant Thada is open from 9 AM to 5 PM. Jaswant Thada is open all days of the week. It is advisable to visit early in the morning to avoid crowds and afternoon heat."
+                "question": "Why is Jaswant Thada called the Taj Mahal of Marwar?",
+                "answer": "It is built of white Makrana marble, the same stone as the Taj Mahal, and is finely carved. Some panels are so thin that sunlight glows through them."
             },
             {
-                "question": "What is the entry fee at Jaswant Thada?",
-                "answer": "Entry to this place is completely free for all visitors. Children below a certain age are often admitted free of charge. Camera and video charges may apply separately."
+                "question": "Is Jaswant Thada still a royal cremation ground?",
+                "answer": "Yes. After Jaswant Singh II it became the cremation ground of the Jodhpur royal family, and the smaller chhatris around the main memorial belong to later rulers and family members."
             },
             {
-                "question": "How long does it take to explore Jaswant Thada completely?",
-                "answer": "A thorough visit to Jaswant Thada typically takes around 45 Minutes. If you are interested in the history and want to explore every section carefully, consider allocating an additional hour."
+                "question": "How far is Jaswant Thada from Mehrangarh Fort, and can I walk?",
+                "answer": "It is about 1 km from Mehrangarh Fort along the same hill road. You can walk between them or take an auto or taxi."
             },
             {
-                "question": "Is photography allowed at Jaswant Thada?",
-                "answer": "Photography is generally permitted for personal use at Jaswant Thada. However, professional photography, videography, and drone flights may require special permission and an additional fee. Always check at the entrance."
+                "question": "Should I visit Jaswant Thada before or after Mehrangarh?",
+                "answer": "Either works, but coming here at the 9:00 AM opening and then heading up to Mehrangarh gives you the marble in morning sun and a calmer visit before the afternoon groups."
             },
             {
-                "question": "Is Jaswant Thada accessible for people with disabilities?",
-                "answer": "Many heritage monuments in Rajasthan have limited accessibility for people with physical disabilities due to their ancient construction. Ramps and elevators may not be available at all sections. Contact the monument administration in advance for specific assistance."
+                "question": "Do I have to remove my shoes at Jaswant Thada?",
+                "answer": "Yes, shoes are taken off before entering the main memorial hall. The gardens and terraces can be walked in shoes."
             },
             {
-                "question": "Is there a guided tour available at Jaswant Thada?",
-                "answer": "Certified government guides are usually available for hire at the entrance of Jaswant Thada. Audio guides may also be available at major tourist sites. A knowledgeable guide significantly enriches the experience."
+                "question": "How much time do I need at Jaswant Thada?",
+                "answer": "Thirty to 45 minutes covers the main hall, the chhatris and the garden. Allow an hour if you want to sit by the lake or listen to the musician."
             },
             {
-                "question": "How do I reach Jaswant Thada?",
-                "answer": "Jaswant Thada is located in Jodhpur, Rajasthan. It is accessible by auto-rickshaw, taxi, or cab-hailing apps like Ola and Uber. The nearest railway station and bus stand will have regular local transport connections to the site."
-            },
-            {
-                "question": "Is parking available near Jaswant Thada?",
-                "answer": "A designated parking area is usually available near major tourist attractions in Rajasthan. The parking fee is nominal. It is advisable to arrive early to secure a parking spot, especially during peak season and weekends."
-            },
-            {
-                "question": "Are there food and water facilities available at Jaswant Thada?",
-                "answer": "Small canteens, tea stalls, or government-approved food courts are available near or inside most major monuments. However, it is always recommended to carry your own water bottle, especially during summer months."
+                "question": "Who are the musicians at Jaswant Thada?",
+                "answer": "Local folk musicians often play the ravanhatta, a bowed Rajasthani instrument, near the entrance or in the garden. They are not part of the ticket, and a small tip is customary if you listen or take photographs."
             }
         ],
         "keywords": [
@@ -4743,7 +4598,7 @@ export const PLACES: Place[] = [
         "category": "Lake",
         "subcategory": "Artificial Lake",
         "description": "Fateh Sagar Lake is one of Udaipur’s most scenic lakes, surrounded by hills and home to Nehru Park, a solar observatory, and boating facilities. It is a favorite local promenade.",
-        "history": "<p>The story of <strong>Fateh Sagar Lake</strong> begins in <strong>1678 AD</strong>, when <strong>Maharana Jai Singh / Rebuilt by Fateh Singh</strong> envisioned a structure that would embody the grandeur of Rajputana and define the skyline of Udaipur for generations. Fateh Sagar Lake is one of Udaipur’s most scenic lakes, surrounded by hills and home to Nehru Park, a solar observatory, and boating facilities. It is a favorite local promenade. Over the decades that followed, the monument evolved into a complex of extraordinary sophistication, drawing master craftsmen and artisans from across the Indian subcontinent who dedicated their finest skills to every stone, pillar, and archway.</p>\n          \n          <h3>Architecture and Design of Fateh Sagar Lake</h3><p>Architecturally, <strong>Fateh Sagar Lake</strong> is a masterwork of the <strong>Artificial Lake</strong> tradition. The structural ingenuity displayed throughout speaks volumes about the engineering knowledge of craftsmen who brought the vision of <strong>Maharana Jai Singh / Rebuilt by Fateh Singh</strong> to life in <strong>Udaipur</strong>. Ornate jali screens, perfectly proportioned arches, and meticulously planned courtyards work together to create an environment that is simultaneously grand in scale and exquisitely refined in detail — a balance rarely achieved in any era of construction.</p>\n          \n          <p>Over the generations following its construction in <strong>1678 AD</strong>, <strong>Fateh Sagar Lake</strong> evolved from the personal project of <strong>Maharana Jai Singh / Rebuilt by Fateh Singh</strong> into a living institution at the heart of Udaipur's cultural identity. Successive rulers added their own contributions; scholars gathered within its precincts to learn and debate; artists found inspiration in its ornate corridors; and ordinary citizens looked to it as an enduring symbol of stability and civic pride. This layered history elevates Fateh Sagar Lake from a mere monument into a true landmark of human civilisation.</p>\n          \n          <h3>What to Expect at Fateh Sagar Lake</h3><p>Visitors to <strong>Fateh Sagar Lake</strong> are treated to an experience that combines visual splendour, historical depth, and cultural immersion in equal measure. The iconic <strong>Boating</strong> never fails to impress, drawing admiration from first-time visitors and seasoned travellers alike. The <strong>Nehru Park Island</strong> offers a contrasting but equally compelling perspective on the artistry that defines this landmark. Those wishing to engage more deeply will find that watching native birds and wildlife in their habitat provides an especially rewarding way to appreciate its many layers.</p>\n          \n          <h3>Fateh Sagar Lake — A Living Heritage</h3><p>In an age of constant change, <strong>Fateh Sagar Lake</strong> stands as a reassuring constant — a living connection to the remarkable civilisation that flourished in <strong>Udaipur</strong> under the stewardship of rulers like <strong>Maharana Jai Singh / Rebuilt by Fateh Singh</strong>. Modern visitors who pass through its gates join a distinguished line of travellers stretching back over <strong>348 years</strong> of history, each finding in this extraordinary lake something that speaks to their own curiosity or historical imagination. Visit in the evening for boating and lakeside snacks. Allow <strong>1-2 Hours</strong> for a visit that will linger long in the memory.</p>",
+        "history": "<h3>From Maharana Jai Singh's Tank to Fateh Singh's Lake</h3><p>The first reservoir on this site was created in the late seventeenth century under <strong>Maharana Jai Singh</strong>, who had an earthen dam thrown across the valley north of Lake Pichola; the site's records give the year as 1678. That early dam did not last, and floods breached it. In the late 1880s <strong>Maharana Fateh Singh</strong>, who ruled Mewar from 1884 to 1930, rebuilt it as a much stronger masonry dam and enlarged the lake, which has carried his name ever since. The foundation stone of the new embankment was laid by Prince Arthur, Duke of Connaught, during a visit to Udaipur, so the dam is still known as <strong>Connaught Bandh</strong>, though most locals simply call it the pal. A channel links Fateh Sagar with the lakes to the south, so it is part of the same chain of water that keeps the old city supplied.</p><h3>Rani Road and the Evening Promenade</h3><p>Where Lake Pichola is lined with palaces and ghats, Fateh Sagar is ringed by open hills and a road, and that road is the city's favourite place to be seen in the evening. <strong>Rani Road</strong> runs along the western shore, while the walk along the dam carries people past the water on the other side. From late afternoon the railing fills with college students, families, couples and morning-walk regulars who return for a second round; handcarts sell tea, roasted corn and quick snacks, and on weekends the traffic slows to a crawl. The lakefront itself is free and open all day and all night, so there is no gate to pass and no ticket to buy. Above the eastern shore rises <strong>Moti Magri</strong>, the hill with the memorial to Maharana Pratap, which is a separate visit with its own entry.</p><h3>Nehru Garden, the Island in the Middle</h3><p>The largest of the lake's islands is <strong>Nehru Garden</strong> (also called Nehru Park), a landscaped island with lawns, flower beds, fountains and a café built in the shape of a boat. It cannot be reached on foot: boats run out to it from the jetty on the shore, and the fare is charged separately. A visit gives you the view back towards the shore and the hills, which is the reverse of what everyone sees from Rani Road, and it is calmer than the promenade at peak hour. Boats stop running after daylight, so go out early enough to come back before dusk.</p><h3>A Solar Observatory on the Water</h3><p>On a smaller island stands the white dome of the <strong>Udaipur Solar Observatory</strong>, set up in 1975 by the astronomer Arvind Bhatnagar and now run by the Physical Research Laboratory, Ahmedabad. The lake is the reason it is here. Sun-heated ground creates rising currents of warm air that blur a telescope's view of the sun, while the surrounding water keeps the air over the island cooler and steadier, giving clearer daytime images. It is a working research facility and not open to casual visitors, but its dome is easy to pick out from the shore and from a boat.</p><h3>Getting Out on the Water</h3><p>Boating is the main thing to do on the lake itself, and it runs during daytime only. Depending on what is operating on the day, you will find motorboats, faster speedboats and pedal boats at the jetties, plus the boats that go out to Nehru Garden. All boating charges are separate from the free lakefront, so check the current rate at the counter before boarding. The late-afternoon slots before sunset are the most popular and queues build then; earlier in the afternoon the water is quieter. Wear the life jacket you are given, and keep phones and cameras in a pouch on the faster boats, which throw up spray.</p><h3>When the Lake Is at Its Best</h3><p>The recommended season is September to March. After a good monsoon the lake is brim-full and the hills around it are green, while in a dry year the water level can drop noticeably by early summer. A first visit takes about one to two hours; a half day lets you add a boat ride, Nehru Garden and a slow walk along Rani Road. Sunset is the time to be here, when the light turns the water gold and the hills dark. Saheliyon Ki Bari is about 2 km away and Sajjangarh about 4 km, so the lake fits neatly at the end of a day spent in the north-west of the city.</p>",
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/5/50/Fatehsagar_nehrugarden.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
         ],
@@ -4830,16 +4685,20 @@ export const PLACES: Place[] = [
         "district": "Udaipur",
         "designedBy": "Commissioned under Maharana Jai Singh / Rebuilt by Fateh Singh",
         "activities": [
-            "Enjoying scenic views and natural landscapes",
-            "Watching native birds and wildlife in their habitat",
-            "Capturing photographs of beautiful sunset/sunrise views"
+            "Walk Rani Road and the dam embankment (the pal) at sunset with the rest of Udaipur",
+            "Take the boat out to Nehru Garden and look back at the shore and hills from the island",
+            "Try a pedal boat or motorboat on the open water during daytime boating hours",
+            "Spot the dome of the Udaipur Solar Observatory on its island from the shore or a boat",
+            "Eat roasted corn and drink tea from the handcarts along the lakefront in the evening",
+            "Climb Moti Magri above the eastern shore for the Maharana Pratap memorial and a view over the lake"
         ],
         "accessibility": [
-            "General paths are accessible for visitors",
-            "Restrooms are available on-site or nearby",
-            "Guidance and assistance available at the ticket counter"
+            "The lakefront along Rani Road and the dam is level and paved, so the promenade itself can be walked or covered by wheelchair, though the evening crowd makes it congested.",
+            "Boarding boats at the jetties means stepping down from the bank onto a moving deck, which can be difficult for people with limited mobility.",
+            "There is no gate or ticket counter for the lakefront; parking is along the road and fills up on weekend evenings.",
+            "Nehru Garden can only be reached by boat, so it is not an option for visitors who cannot board one."
         ],
-        "photography": "Photography is allowed in most areas. Normal camera fees may apply inside the monument.",
+        "photography": "There is no camera fee at the lakefront. The classic shot is from Rani Road in the hour before sunset, looking across the water to the hills with Nehru Garden in the middle. From a boat you can frame the observatory dome on its island, and from the slopes of Moti Magri you get the whole lake in one frame. Drone flying over the lake and near the observatory is not something to attempt without official permission.",
         "relatedPlaces": [
             "Sajjangarh Palace",
             "Saheliyon Ki Bari",
@@ -4847,52 +4706,40 @@ export const PLACES: Place[] = [
         ],
         "faqs": [
             {
-                "question": "Is entry free for Fateh Sagar Lake?",
-                "answer": "Yes, entry is completely free for all visitors."
+                "question": "Is there an entry fee for Fateh Sagar Lake?",
+                "answer": "No. The lakefront is free for everyone, with no camera fee; only boating is charged separately."
             },
             {
-                "question": "What are the opening and closing hours of Fateh Sagar Lake?",
-                "answer": "Fateh Sagar Lake is open from All Day to All Night. It is open every day of the week."
+                "question": "Can I go boating at night?",
+                "answer": "No. The lakefront is open all day and all night, but boating runs during daytime only, so take a boat before sunset."
             },
             {
-                "question": "What is the best season to visit Fateh Sagar Lake?",
-                "answer": "The best season to visit is during the Post-Monsoon / Winter months (September - March) when the weather is Pleasant."
+                "question": "How do I get to Nehru Garden?",
+                "answer": "Nehru Garden is on an island in the middle of the lake and is reached by boat from the jetty on the shore. The boat fare is charged separately and boats stop running after daylight."
             },
             {
-                "question": "What are the visiting hours for Fateh Sagar Lake?",
-                "answer": "Fateh Sagar Lake is open from 9 AM to 5 PM. Fateh Sagar Lake is open all days of the week. It is advisable to visit early in the morning to avoid crowds and afternoon heat."
+                "question": "Can I visit the solar observatory on the lake?",
+                "answer": "Not as a casual tourist. The Udaipur Solar Observatory, set up in 1975 and run by the Physical Research Laboratory, Ahmedabad, is a working research facility; you can see its dome from the shore or from a boat."
             },
             {
-                "question": "What is the entry fee at Fateh Sagar Lake?",
-                "answer": "Entry to this place is completely free for all visitors. Children below a certain age are often admitted free of charge. Camera and video charges may apply separately."
+                "question": "Why is the lake called Fateh Sagar?",
+                "answer": "The first dam was built under Maharana Jai Singh in the late seventeenth century, but after floods breached it, Maharana Fateh Singh rebuilt and enlarged it in the late 1880s, and the lake took his name."
             },
             {
-                "question": "How long does it take to explore Fateh Sagar Lake completely?",
-                "answer": "A thorough visit to Fateh Sagar Lake typically takes around 1-2 Hours. If you are interested in the history and want to explore every section carefully, consider allocating an additional hour."
+                "question": "What is Rani Road?",
+                "answer": "Rani Road is the road along Fateh Sagar's western shore. In the evening it becomes Udaipur's favourite promenade, with people strolling by the railing and handcarts selling tea and snacks."
             },
             {
-                "question": "Is photography allowed at Fateh Sagar Lake?",
-                "answer": "Photography is generally permitted for personal use at Fateh Sagar Lake. However, professional photography, videography, and drone flights may require special permission and an additional fee. Always check at the entrance."
+                "question": "What is the best time of day to visit?",
+                "answer": "Late afternoon into sunset, when you can fit in a boat ride and then watch the light fade over the hills. Weekend evenings are the busiest, with slow traffic along the lakefront."
             },
             {
-                "question": "Is Fateh Sagar Lake accessible for people with disabilities?",
-                "answer": "Many heritage monuments in Rajasthan have limited accessibility for people with physical disabilities due to their ancient construction. Ramps and elevators may not be available at all sections. Contact the monument administration in advance for specific assistance."
+                "question": "How is Fateh Sagar different from Lake Pichola?",
+                "answer": "Pichola is lined with palaces, ghats and old-city buildings, while Fateh Sagar is surrounded by open hills and a lakeside road. It is where Udaipur's residents come to relax in the evening, with islands for a garden and an observatory."
             },
             {
-                "question": "Is there a guided tour available at Fateh Sagar Lake?",
-                "answer": "Certified government guides are usually available for hire at the entrance of Fateh Sagar Lake. Audio guides may also be available at major tourist sites. A knowledgeable guide significantly enriches the experience."
-            },
-            {
-                "question": "How do I reach Fateh Sagar Lake?",
-                "answer": "Fateh Sagar Lake is located in Udaipur, Rajasthan. It is accessible by auto-rickshaw, taxi, or cab-hailing apps like Ola and Uber. The nearest railway station and bus stand will have regular local transport connections to the site."
-            },
-            {
-                "question": "Is parking available near Fateh Sagar Lake?",
-                "answer": "A designated parking area is usually available near major tourist attractions in Rajasthan. The parking fee is nominal. It is advisable to arrive early to secure a parking spot, especially during peak season and weekends."
-            },
-            {
-                "question": "Are there food and water facilities available at Fateh Sagar Lake?",
-                "answer": "Small canteens, tea stalls, or government-approved food courts are available near or inside most major monuments. However, it is always recommended to carry your own water bottle, especially during summer months."
+                "question": "What else is close to Fateh Sagar?",
+                "answer": "Saheliyon Ki Bari is about 2 km away, Lake Pichola about 3 km and Sajjangarh about 4 km. Moti Magri, with the Maharana Pratap memorial, overlooks the lake itself."
             }
         ],
         "keywords": [
@@ -4921,7 +4768,7 @@ export const PLACES: Place[] = [
         "category": "Heritage",
         "subcategory": "Royal Garden",
         "description": "Saheliyon Ki Bari is a historic garden built for the royal ladies of Udaipur. It is famous for lotus pools, marble pavilions, elephant fountains and manicured lawns.",
-        "history": "<p>Rising majestically in <strong>Udaipur</strong>, Rajasthan, <strong>Saheliyon Ki Bari</strong> is a timeless tribute to its founder <strong>Maharana Sangram Singh</strong>, who ordered its construction in <strong>18th Century</strong>. Saheliyon Ki Bari is a historic garden built for the royal ladies of Udaipur. It is famous for lotus pools, marble pavilions, elephant fountains and manicured lawns. Recognised today as Leisure garden for royal women of Udaipur, this remarkable structure has earned its place among the most celebrated destinations in all of India, drawing scholars, historians, and travellers from every corner of the globe.</p>\n          \n          <h3>Saheliyon Ki Bari — Royal Garden Design Architecture at Its Finest</h3><p>What makes <strong>Saheliyon Ki Bari</strong> architecturally extraordinary is the way its <strong>Royal Garden Design</strong> design traditions have been applied with such precision and artistry. The builders who worked under the patronage of <strong>Maharana Sangram Singh</strong> were masters of their craft — every carved surface, every proportioned arch, and every perfectly planned courtyard speaks of decades of accumulated knowledge in stone-working and spatial design. The result continues to astonish architects and historians even by contemporary standards.</p>\n          \n          <p>The role of <strong>Saheliyon Ki Bari</strong> in shaping Udaipur's cultural and political landscape cannot be overstated. From the moment <strong>Maharana Sangram Singh</strong> unveiled it in <strong>18th Century</strong>, this heritage became inseparable from the identity of the entire region. It served as the stage for royal coronations, grand durbars, and important religious ceremonies that defined the rhythms of Rajputana life for centuries. Even in times of conflict, Saheliyon Ki Bari stood firm as a symbol of continuity and cultural resilience.</p>\n          \n          <h3>The Finest Features of Saheliyon Ki Bari</h3><p>The range of extraordinary sights at <strong>Saheliyon Ki Bari</strong> ensures that every visitor carries something unique away with them. The magnificent <strong>Lotus Pools</strong> has long been the centrepiece of the entire complex — so remarkable that it alone has been the subject of scholarly studies and artistic tributes for decades. The equally impressive <strong>Marble Pavilions</strong> showcases a different facet of the <strong>Royal Garden Design</strong> tradition that makes Saheliyon Ki Bari such a rich experience. The <strong>Elephant Fountains</strong> rounds off a trio of must-see attractions central to any thorough exploration of this iconic Udaipur landmark.</p>\n          \n          <h3>Planning Your Visit to Saheliyon Ki Bari</h3><p>Today, <strong>Saheliyon Ki Bari</strong> welcomes visitors from across India and around the world who come to experience the enduring magic of Udaipur's most cherished heritage. Visit early morning for quiet gardens and fresh light. Plan to spend at least <strong>1 Hour</strong> to do justice to everything this remarkable heritage has to offer — rushing through would mean missing the countless details that collectively make it one of Rajasthan's greatest treasures.</p>",
+        "history": "<h3>Maharana Sangram Singh II and the Maids of Honour</h3>\n<p>Saheliyon Ki Bari, the Garden of the Maidens, was laid out in the first half of the 18th century by Maharana Sangram Singh II, who ruled Mewar from 1710 to 1734. Its name comes from a story Udaipur still tells: a princess arrived as the Maharana's bride with a large group of young companions, usually said to be 48, who came with her as part of the wedding household. The king, so the story goes, built this walled garden below the hills north of the old city so that the queen and her <strong>saheliyan</strong> (companions) could stroll, bathe and enjoy the rains away from the eyes of the court. Some versions add that he drew the plan himself. Treat these details as tradition rather than recorded fact, but the layout supports the purpose: high walls, pavilions that face inwards and pools meant for private leisure rather than public ceremony.</p>\n<h3>Water From Fateh Sagar, Without Pumps</h3>\n<p>Everything in this garden depends on water. The fountains are fed from Fateh Sagar Lake, which lies on higher ground just to the north, and they are traditionally described as running on gravity and water pressure alone, with no pumps. The garden was damaged by flooding in the 19th century and restored under Maharana Fateh Singh (r. 1884 to 1930), the ruler who also rebuilt the Fateh Sagar dam, and the fountain fittings are said to have been brought from England during his time. The practical result for visitors is simple: when the lake is full after a good monsoon, the jets are at their liveliest. That is why the months from July to March are considered the best time to come, when the garden is green and the air is cool.</p>\n<h3>The Lotus Pool and the Marble Elephants</h3>\n<p>Once inside, walk past the lawns to the <strong>lotus pool</strong>, where lotus leaves float between the jets and the flowers open in season. Around it stand the <strong>marble elephants</strong>, trunks raised, spraying water into the basin; they are the image most people carry away from the garden, and the reason you will see a queue of visitors waiting for a clear photograph. Take a few minutes here rather than moving straight on. The pleasure of the place lies in small details: the sound of several fountains overlapping, the white marble against the dark water, and the way the spray catches the light. Nearby, rows of smaller fountains run along channels between flower beds, and domed marble kiosks mark the corners of the pools, giving shade and a place to sit.</p>\n<h3>Bin Badal Barsat: Rain Without Clouds</h3>\n<p>The corner that draws the loudest reactions is the rain fountain pool, known locally as <strong>Bin Badal Barsat</strong>, meaning rain without clouds. Water is thrown up around a central pavilion and falls back in a fine, steady shower, recreating the sound and feel of monsoon rain. The usual explanation is that the royal women could enjoy the sensation of the rains even in the dry months, which in a desert kingdom was a real luxury. If you stand close you will get misted, which is welcome on a warm afternoon but worth remembering if you are carrying a phone or camera. The marble around the pools stays wet, so walk carefully, especially with children.</p>\n<h3>The Small Museum and the Quieter Corners</h3>\n<p>Inside the complex is a small museum with a modest collection linked to the garden's royal past. It is a quick stop rather than a full gallery, but it adds context to what you have just seen outside. After that, find the quieter side lawns and shaded benches away from the main fountains. The garden is not large, and its charm comes from walking slowly: the site's own advice is not to rush through the corners. Keep to the paths, because stepping on the lawns is not allowed, and do not climb on the marble elephants or the pool edges for photographs.</p>\n<h3>Fitting the Garden Into a Udaipur Day</h3>\n<p>Saheliyon Ki Bari is open from <strong>9:00 AM to 7:00 PM</strong>, every day of the week. Entry costs <strong>₹20 for Indian visitors and ₹50 for foreign visitors</strong>, children enter free, and there is a camera charge of ₹20. The garden is in the Panchwati area, about 3 km from the city centre, and an auto-rickshaw or taxi will drop you at the gate; there is parking for those driving themselves. Thirty minutes is enough for a quick look, but an hour lets you see the fountains, the museum and the side lawns without hurrying.</p>\n<p>Come soon after opening for quiet paths and soft morning light; by late morning tour groups arrive and the area around the elephant fountains gets crowded. The garden sits about 2 km from Fateh Sagar Lake, so a natural plan is to visit here first and then go on to the lakeside promenade. The City Palace is about 4 km away and Sajjangarh is about 6 km, so the garden also works as a short stop between bigger sights.</p>",
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Saheliyon-ki-Bari_Fountain.JPG/960px-Saheliyon-ki-Bari_Fountain.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
         ],
@@ -5006,16 +4853,20 @@ export const PLACES: Place[] = [
         "district": "Udaipur",
         "designedBy": "Commissioned under Maharana Sangram Singh",
         "activities": [
-            "Exploring the historic architecture and layouts",
-            "Taking scenic photographs of the ancient structures",
-            "Learning about the rich history and royal heritage of the site"
+            "Stand beside the lotus pool and watch the marble elephants spray water into the basin",
+            "Walk through the Bin Badal Barsat rain fountain pool and feel the fine shower that imitates monsoon rain",
+            "Spend a few minutes in the small museum inside the complex for background on the garden's royal past",
+            "Sit on a shaded bench on the quieter side lawns away from the main fountains",
+            "Pair the visit with an evening at Fateh Sagar Lake, about 2 km away",
+            "Come back after the monsoon, when Fateh Sagar is full and the fountains run at their strongest"
         ],
         "accessibility": [
-            "General paths are accessible for visitors",
-            "Restrooms are available on-site or nearby",
-            "Guidance and assistance available at the ticket counter"
+            "The garden is largely level, with paved paths between lawns, pools and pavilions; only the pavilions and some pool edges involve a few steps.",
+            "Marble around the fountains, especially at the rain fountain pool, stays wet and can be slippery, so walk slowly and hold children by the hand.",
+            "The whole garden is compact and can be covered in about 30 minutes to an hour on foot; garden benches are spread around for rests.",
+            "Parking and restrooms are available, and auto-rickshaws and taxis can drop visitors right at the gate."
         ],
-        "photography": "Photography is allowed in most areas. Normal camera fees may apply inside the monument.",
+        "photography": "The classic shot is the lotus pool with the marble elephants spraying water; stand at the edge of the path facing the pool and shoot in the early morning, when the light is soft and the crowds are thin. At the Bin Badal Barsat pool, protect your lens from the spray. A camera charge of ₹20 applies, and visitors should not stand on lawns or climb on pool edges or the elephants for photographs.",
         "relatedPlaces": [
             "Fateh Sagar Lake",
             "City Palace",
@@ -5023,52 +4874,44 @@ export const PLACES: Place[] = [
         ],
         "faqs": [
             {
-                "question": "Is entry free for Saheliyon Ki Bari?",
-                "answer": "No, the entry fee is ₹20 for Indians and ₹50 for foreign tourists."
+                "question": "Why is it called Saheliyon Ki Bari?",
+                "answer": "The name means Garden of the Maidens. According to Udaipur tradition, Maharana Sangram Singh II built it in the 18th century for his queen and the companions, usually said to be 48, who came with her when she married into the Mewar royal family."
             },
             {
-                "question": "What are the opening and closing hours of Saheliyon Ki Bari?",
-                "answer": "Saheliyon Ki Bari is open from 9:00 AM to 7:00 PM. It is open every day of the week."
+                "question": "How do the fountains work?",
+                "answer": "They are fed by water from Fateh Sagar Lake, which lies on higher ground to the north, and are traditionally described as working on water pressure alone, without pumps. They run strongest when the lake is full after the monsoon."
             },
             {
-                "question": "What is the best season to visit Saheliyon Ki Bari?",
-                "answer": "The best season to visit is during the Monsoon / Winter months (July - March) when the weather is Cool and lush."
+                "question": "What is Bin Badal Barsat?",
+                "answer": "It is the rain fountain pool, where water falls in a fine shower around a central pavilion to imitate monsoon rain. The name means rain without clouds."
             },
             {
-                "question": "What are the visiting hours for Saheliyon Ki Bari?",
-                "answer": "Saheliyon Ki Bari is open from 9 AM to 5 PM. Saheliyon Ki Bari is open all days of the week. It is advisable to visit early in the morning to avoid crowds and afternoon heat."
+                "question": "What are the timings and ticket price?",
+                "answer": "The garden is open daily from 9:00 AM to 7:00 PM. Entry is ₹20 for Indian visitors and ₹50 for foreign visitors, children enter free, and the camera charge is ₹20."
             },
             {
-                "question": "What is the entry fee at Saheliyon Ki Bari?",
-                "answer": "Entry to this place is completely free for all visitors. Children below a certain age are often admitted free of charge. Camera and video charges may apply separately."
+                "question": "Which is the best season to see the garden?",
+                "answer": "July to March, during the monsoon and winter, when the garden is green, the weather is cool and the fountains are well supplied with water. Early morning is the quietest time of day."
             },
             {
-                "question": "How long does it take to explore Saheliyon Ki Bari completely?",
-                "answer": "A thorough visit to Saheliyon Ki Bari typically takes around 1 Hour. If you are interested in the history and want to explore every section carefully, consider allocating an additional hour."
+                "question": "Is there a museum inside Saheliyon Ki Bari?",
+                "answer": "Yes, there is a small museum within the complex with a modest collection connected to the garden's royal history. It takes only a few minutes to see."
             },
             {
-                "question": "Is photography allowed at Saheliyon Ki Bari?",
-                "answer": "Photography is generally permitted for personal use at Saheliyon Ki Bari. However, professional photography, videography, and drone flights may require special permission and an additional fee. Always check at the entrance."
+                "question": "How much time should I set aside?",
+                "answer": "Thirty minutes covers the main fountains, but about an hour is better if you want to see the museum and sit in the quieter corners. Photographers may want up to an hour and a half."
             },
             {
-                "question": "Is Saheliyon Ki Bari accessible for people with disabilities?",
-                "answer": "Many heritage monuments in Rajasthan have limited accessibility for people with physical disabilities due to their ancient construction. Ramps and elevators may not be available at all sections. Contact the monument administration in advance for specific assistance."
+                "question": "Can I combine it with Fateh Sagar Lake?",
+                "answer": "Yes. Fateh Sagar Lake is about 2 km away, so many visitors see the garden first and then spend the evening on the lakeside promenade."
             },
             {
-                "question": "Is there a guided tour available at Saheliyon Ki Bari?",
-                "answer": "Certified government guides are usually available for hire at the entrance of Saheliyon Ki Bari. Audio guides may also be available at major tourist sites. A knowledgeable guide significantly enriches the experience."
+                "question": "Where exactly is the garden and how do I get there?",
+                "answer": "It is in the Panchwati area of Udaipur, about 3 km from the city centre and about 5 km from Udaipur City Railway Station. An auto-rickshaw or taxi is the easiest way to reach it, and there is parking at the site."
             },
             {
-                "question": "How do I reach Saheliyon Ki Bari?",
-                "answer": "Saheliyon Ki Bari is located in Udaipur, Rajasthan. It is accessible by auto-rickshaw, taxi, or cab-hailing apps like Ola and Uber. The nearest railway station and bus stand will have regular local transport connections to the site."
-            },
-            {
-                "question": "Is parking available near Saheliyon Ki Bari?",
-                "answer": "A designated parking area is usually available near major tourist attractions in Rajasthan. The parking fee is nominal. It is advisable to arrive early to secure a parking spot, especially during peak season and weekends."
-            },
-            {
-                "question": "Are there food and water facilities available at Saheliyon Ki Bari?",
-                "answer": "Small canteens, tea stalls, or government-approved food courts are available near or inside most major monuments. However, it is always recommended to carry your own water bottle, especially during summer months."
+                "question": "Can children play on the lawns?",
+                "answer": "No, visitors are asked not to step on the lawns. Children can enjoy the fountains from the paths, but keep an eye on them near the slippery wet marble."
             }
         ],
         "keywords": [
@@ -5097,7 +4940,7 @@ export const PLACES: Place[] = [
         "category": "Lake",
         "subcategory": "Artificial Lake",
         "description": "Gadisar Lake is a historic man-made reservoir that once served as the main water source of Jaisalmer. Surrounded by temples, ghats, chhatris and carved gateways, it is especially beautiful in the early morning and evening.",
-        "history": "<p>Few places in India carry the weight of history as powerfully as <strong>Gadisar Lake</strong>, a magnificent lake in <strong>Jaisalmer</strong> commissioned by <strong>Rawal Gadsi Singh</strong> in <strong>14th Century</strong>. Gadisar Lake is a historic man-made reservoir that once served as the main water source of Jaisalmer. Surrounded by temples, ghats, chhatris and carved gateways, it is especially beautiful in the early morning and evening. Since its inception, this extraordinary structure has stood as a testament to Rajasthan's unparalleled architectural heritage, inviting visitors and scholars to unravel the stories etched into every corridor, courtyard, and carved facade.</p>\n          \n          <h3>The Artificial Lake with Ghats Legacy at Gadisar Lake</h3><p>The <strong>Artificial Lake with Ghats</strong> architectural language of <strong>Gadisar Lake</strong> is immediately apparent to any visitor who passes through its grand entrance. Shaped by the cultural vision of <strong>Rawal Gadsi Singh</strong>, the monument demonstrates a profound understanding of space, light, and proportion that was centuries ahead of its time. Intricate stone carvings, delicately perforated screens, and thoughtfully positioned water features all contribute to an architectural composition that speaks to both the aesthetic sensibility and practical intelligence of its creators.</p>\n          \n          <p>Few landmarks in Rajasthan carry as rich a historical narrative as <strong>Gadisar Lake</strong>. Since its foundation in <strong>14th Century</strong>, this lake has stood witness to the rise and fall of empires, the flourishing of arts and trade, and the gradual evolution of <strong>Jaisalmer</strong> from a medieval stronghold into a vibrant modern city. Successive rulers who added their contributions left not just architectural imprints but also cultural legacies — traditions, artistic styles, and governance practices — that continue to shape the spirit of Jaisalmer and its people to this day.</p>\n          \n          <h3>Key Attractions at Gadisar Lake</h3><p>Among the many wonders at <strong>Gadisar Lake</strong>, the <strong>Historic Water Reservoir</strong> consistently stands out as one of the most memorable experiences. The <strong>Boat Ride</strong> is equally impressive, offering a window into the extraordinary craftsmanship that defines this monument. Visitors also delight in the opportunity to enjoying scenic views and natural landscapes, as well as the experience of watching native birds and wildlife in their habitat. These encounters combine to create a visit that is rich in sensory impressions, historical insight, and lasting memories.</p>\n          \n          <h3>Visiting Gadisar Lake Today</h3><p>A visit to <strong>Gadisar Lake</strong> in <strong>Jaisalmer</strong> is an experience that resonates long after you leave its precincts. The monument's careful preservation ensures that visitors encounter the same splendours that have awed travellers for centuries, now complemented by modern amenities and expert guided interpretation. Best visited at sunrise when the golden city reflects in the calm water. Allow <strong>1 Hour</strong> to explore at a comfortable pace — this is a destination where every minute of exploration is richly rewarded.</p>",
+        "history": "<h3>Maharawal Gadsi Singh's Answer to a City Without a River</h3><p>Jaisalmer grew up in one of the driest corners of India, with no river and only a few unreliable weeks of rain each year. In the 14th century <strong>Maharawal Gadsi Singh</strong> (also written Garsi Singh) had a large reservoir made in the low ground just south of the fort hill, so that the runoff from the surrounding slopes would collect in one place instead of soaking away into the sand. The lake still carries his name. For centuries it was the city's main supply of drinking water: water was carried up from its ghats to the houses of the town, and the bunds and ghats around it were repaired and extended by later rulers and wealthy families. Once piped water reached Jaisalmer in the modern era the lake stopped being a necessity, but it never stopped being used. It is still where people come to pray, sit by the water, feed the fish and take the evening air.</p><h3>Tilon ki Pol and the Courtesan's Temple</h3><p>You enter the lake through <strong>Tilon ki Pol</strong>, a tall arched gateway of yellow sandstone carved with jharokhas and small balconies, reached down a lane of stalls selling puppets, textiles and souvenirs. The story told about it is the best-known thing about Gadisar. According to local tradition the gate was paid for by Tilon, a wealthy courtesan of the city. The Maharawal of the day is said to have objected to passing beneath a gateway raised by a courtesan every time he went to the lake, and ordered it pulled down. Tilon, the legend goes, had a temple placed on top of the gate, so that demolishing it would have meant destroying a shrine, and the gate survived. Whether every detail is true or not, look up as you pass through: the small temple on the top is the reason the townspeople still tell the story.</p><h3>Chhatris, Ghats and Shrines Along the Banks</h3><p>Past the gate, stone ghats step down into the water and small temples and shrines line the edges, some still in daily use by local families who come for morning prayers. The view that defines Gadisar is of its <strong>chhatris</strong>, domed pavilions on slender pillars, some on the banks and some standing on platforms out in the water, so that in calm weather each one sits on its own reflection. Walk the full edge of the lake rather than stopping at the first ghat: the far banks are quieter, and the angle changes as you go, with the fort's walls appearing above the water from some points.</p><h3>Out on the Water by Boat</h3><p>Boating usually runs from 8:00 AM to 7:00 PM, and charges are separate since there is no entry fee to the lake itself. Pedal boats and rowing boats are moored near the main ghats below Tilon ki Pol. A boat is the only way to get close to the chhatris standing in the water and to see the gateway and ghats from the lake side. Large catfish gather near the steps whenever someone throws in bread, and the swirl of fish and pigeons around the ghats is half the entertainment for children.</p><h3>Winter Birds and Morning Light</h3><p>The best months are November to February, when the weather is pleasant and the lake attracts wintering waterbirds; look for egrets, cormorants and ducks around the edges and on the open water, especially early in the day before the boats start. Sunrise is the time to come: the water is still, the light turns the sandstone gold, and the lake reflects the warm colours of the city. By late afternoon the ghats fill with families and tour groups, and the boating area gets noisy. How full the lake is depends entirely on the previous monsoon, so after a weak rainy season the water can pull back from some of the ghats.</p><h3>Fitting Gadisar into a Jaisalmer Day</h3><p>The lake is open all day and all night, every day, and there is no entry fee or camera charge. Half an hour is enough for a look at the gate and the main ghat, an hour lets you walk the banks, and two hours allows a boat ride and time to sit. Gadisar is about 1 km from Jaisalmer Fort and 1 km from Patwon ki Haveli, and about 2 km from the railway station, so it slots easily into a walking day in the old city:</p><ul><li>Come at sunrise, then walk up to the fort before its lanes get busy.</li><li>Don't skip Tilon ki Pol by using a side entrance; the gate is the reason to come this way.</li><li>Keep bread and wrappers out of the water except for small amounts for the fish, and carry litter back to the bins.</li><li>Combine it with Bada Bagh, about 6 km away, if you have a vehicle for the afternoon.</li></ul>",
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Main_entrance_of_Gadisar_Lake.jpg/960px-Main_entrance_of_Gadisar_Lake.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
         ],
@@ -5185,16 +5028,20 @@ export const PLACES: Place[] = [
         "district": "Jaisalmer",
         "designedBy": "Commissioned under Rawal Gadsi Singh",
         "activities": [
-            "Enjoying scenic views and natural landscapes",
-            "Watching native birds and wildlife in their habitat",
-            "Capturing photographs of beautiful sunset/sunrise views"
+            "Walk in through Tilon ki Pol and look for the small temple on top of the gateway",
+            "Take a pedal or rowing boat out to the chhatris standing in the water (boating usually 8:00 AM - 7:00 PM, charged separately)",
+            "Watch the sunrise from the ghats as the sandstone and water turn gold",
+            "Look for wintering egrets, cormorants and ducks between November and February, early in the morning",
+            "Walk the full circuit of the banks past the shrines and chhatris to the quieter far side",
+            "Browse the lane of puppet and textile stalls leading to the gate"
         ],
         "accessibility": [
-            "General paths are accessible for visitors",
-            "Restrooms are available on-site or nearby",
-            "Guidance and assistance available at the ticket counter"
+            "The approach lane and the path through Tilon ki Pol are fairly level, but reaching the water means going down uneven stone ghat steps without handrails.",
+            "Getting into the boats involves stepping down from the ghat onto a moving deck; ask the boatman for a hand.",
+            "Paths along the banks are uneven stone and packed earth, and some stretches narrow near the shrines; there is little shade around the open water.",
+            "Parking is available near the lake, so the walking distance to the gate is short for visitors arriving by vehicle."
         ],
-        "photography": "Photography is allowed in most areas. Normal camera fees may apply inside the monument.",
+        "photography": "There is no camera fee at Gadisar. Come at sunrise for still water and golden light on the chhatris; shoot from the ghats to the side of Tilon ki Pol to frame the domed pavilions with their reflections, or from a boat to get the gateway and ghats from the water. Ask before photographing people at prayer on the ghats, and respect any no-photo request inside the small temples.",
         "relatedPlaces": [
             "Jaisalmer Fort",
             "Patwon Ki Haveli",
@@ -5202,52 +5049,40 @@ export const PLACES: Place[] = [
         ],
         "faqs": [
             {
-                "question": "Is entry free for Gadisar Lake?",
-                "answer": "Yes, entry is completely free for all visitors."
+                "question": "Is there an entry fee for Gadisar Lake, and when is it open?",
+                "answer": "There is no entry fee for the lake and it is open all day and all night, every day. Boating is charged separately."
             },
             {
-                "question": "What are the opening and closing hours of Gadisar Lake?",
-                "answer": "Gadisar Lake is open from All Day to All Night. It is open every day of the week."
+                "question": "What are the boating hours at Gadisar Lake?",
+                "answer": "Boating usually runs from 8:00 AM to 7:00 PM. Both pedal boats and rowing boats are generally available near the main ghats."
             },
             {
-                "question": "What is the best season to visit Gadisar Lake?",
-                "answer": "The best season to visit is during the Winter months (November - February) when the weather is Pleasant."
+                "question": "Who built Gadisar Lake?",
+                "answer": "It was made in the 14th century by Maharawal Gadsi Singh of Jaisalmer as a rainwater reservoir, and it served as the city's main water source for centuries."
             },
             {
-                "question": "What are the visiting hours for Gadisar Lake?",
-                "answer": "Gadisar Lake is open from 9 AM to 5 PM. Gadisar Lake is open all days of the week. It is advisable to visit early in the morning to avoid crowds and afternoon heat."
+                "question": "What is the story of Tilon ki Pol?",
+                "answer": "Local tradition says the gateway was paid for by Tilon, a wealthy courtesan, and that when the Maharawal ordered it demolished she had a temple placed on top so it could not be pulled down. It is told as a legend, but the small temple on the gate is still there."
             },
             {
-                "question": "What is the entry fee at Gadisar Lake?",
-                "answer": "Entry to this place is completely free for all visitors. Children below a certain age are often admitted free of charge. Camera and video charges may apply separately."
+                "question": "What is the best time of day to visit Gadisar?",
+                "answer": "Sunrise, when the water is calm and the sandstone glows. Late afternoons are busier with families and tour groups."
             },
             {
-                "question": "How long does it take to explore Gadisar Lake completely?",
-                "answer": "A thorough visit to Gadisar Lake typically takes around 1 Hour. If you are interested in the history and want to explore every section carefully, consider allocating an additional hour."
+                "question": "Can I see birds at Gadisar Lake?",
+                "answer": "Yes, especially from November to February, when wintering waterbirds such as egrets, cormorants and ducks use the lake. Early morning, before the boats go out, is best."
             },
             {
-                "question": "Is photography allowed at Gadisar Lake?",
-                "answer": "Photography is generally permitted for personal use at Gadisar Lake. However, professional photography, videography, and drone flights may require special permission and an additional fee. Always check at the entrance."
+                "question": "Does Gadisar Lake have water all year?",
+                "answer": "The level depends on the previous monsoon. After good rains the lake is full; after a weak season the water can recede from some ghats."
             },
             {
-                "question": "Is Gadisar Lake accessible for people with disabilities?",
-                "answer": "Many heritage monuments in Rajasthan have limited accessibility for people with physical disabilities due to their ancient construction. Ramps and elevators may not be available at all sections. Contact the monument administration in advance for specific assistance."
+                "question": "How far is Gadisar Lake from Jaisalmer Fort?",
+                "answer": "About 1 km, an easy walk or short auto ride. Patwon ki Haveli is also about 1 km away and the railway station about 2 km."
             },
             {
-                "question": "Is there a guided tour available at Gadisar Lake?",
-                "answer": "Certified government guides are usually available for hire at the entrance of Gadisar Lake. Audio guides may also be available at major tourist sites. A knowledgeable guide significantly enriches the experience."
-            },
-            {
-                "question": "How do I reach Gadisar Lake?",
-                "answer": "Gadisar Lake is located in Jaisalmer, Rajasthan. It is accessible by auto-rickshaw, taxi, or cab-hailing apps like Ola and Uber. The nearest railway station and bus stand will have regular local transport connections to the site."
-            },
-            {
-                "question": "Is parking available near Gadisar Lake?",
-                "answer": "A designated parking area is usually available near major tourist attractions in Rajasthan. The parking fee is nominal. It is advisable to arrive early to secure a parking spot, especially during peak season and weekends."
-            },
-            {
-                "question": "Are there food and water facilities available at Gadisar Lake?",
-                "answer": "Small canteens, tea stalls, or government-approved food courts are available near or inside most major monuments. However, it is always recommended to carry your own water bottle, especially during summer months."
+                "question": "How much time should I spend at Gadisar?",
+                "answer": "Thirty minutes covers the gate and main ghat, an hour lets you walk the banks, and two hours allows a boat ride and time to sit by the water."
             }
         ],
         "keywords": [
@@ -5276,7 +5111,7 @@ export const PLACES: Place[] = [
         "category": "Temple",
         "subcategory": "Folk Deity Temple",
         "description": "Karni Mata Temple at Deshnok is world-famous as the 'Rat Temple', home to thousands of sacred rats considered holy. Devotees revere them as manifestations of Karni Mata’s family and followers.",
-        "history": "<p>When <strong>Maharaja Ganga Singh</strong> commissioned the construction of <strong>Karni Mata Temple</strong> in <strong>Early 20th Century</strong>, the ambition was to create a monument that would reflect the power and cultural sophistication of Deshnok for generations to come. Karni Mata Temple at Deshnok is world-famous as the 'Rat Temple', home to thousands of sacred rats considered holy. Devotees revere them as manifestations of Karni Mata’s family and followers. Centuries later, this vision stands magnificently fulfilled — Karni Mata Temple now welcomes hundreds of thousands of visitors annually who come to experience the extraordinary fusion of history, art, and architecture that defines this incomparable landmark.</p>\n          \n          <h3>Structural Wonders of Karni Mata Temple</h3><p>The <strong>Marble Temple Architecture</strong> heritage visible throughout <strong>Karni Mata Temple</strong> represents one of Rajasthan's finest contributions to world architecture. Commissioned by <strong>Maharaja Ganga Singh</strong> in <strong>Early 20th Century</strong>, this temple was designed not merely as a functional space but as an architectural statement — a declaration in stone of the sophistication and cultural refinement of Deshnok's ruling dynasty. The craftsmanship in every corner reflects the extraordinary talent of artisans who were drawn from across Rajputana to contribute their finest skills to this ambitious royal project.</p>\n          \n          <p>Through the centuries, <strong>Karni Mata Temple</strong> has witnessed the full arc of Rajasthan's history — periods of great prosperity, times of political upheaval, and the gradual transformation of Deshnok from a medieval royal capital into a modern metropolis. The temple served as the backdrop for countless significant events and royal ceremonies that shaped the destiny of the region. Its walls carry the silent memory of rulers, nobles, and common people whose lives intersected with this remarkable landmark across many generations.</p>\n          \n          <h3>Must-See Features of Karni Mata Temple</h3><p>No visit to <strong>Karni Mata Temple</strong> is complete without experiencing its most iconic features. The <strong>Sacred Rats (Kabas)</strong> is widely regarded as the crown jewel of the entire complex, leaving countless visitors speechless with its beauty and craftsmanship. Equally remarkable is the <strong>Silver Doors and Marble Work</strong>, which showcases the extraordinary technical skill and artistic vision that <strong>Maharaja Ganga Singh</strong> inspired in the craftsmen of Deshnok. The unforgettable experience of attending prayers and experiencing the serene atmosphere adds yet another dimension to what is already a deeply enriching visit.</p>\n          \n          <h3>Your Karni Mata Temple Experience Awaits</h3><p>The heritage authorities responsible for <strong>Karni Mata Temple</strong> have worked diligently to ensure visitors receive a world-class experience honouring both the monument's historical importance and the expectations of modern tourism. Morning visits are calmer and cooler. Respect temple customs. For those wishing to engage most deeply with its history and architecture, guided tours by certified local experts are available and strongly recommended. Plan your visit for <strong>1 Hour</strong> and bring a sense of curiosity — Karni Mata Temple consistently rewards those who look closely and ask questions.</p>",
+        "history": "<h3>Karni Mata, the Charan Sage of Deshnok</h3><p>The goddess worshipped at Deshnok was a woman of flesh and blood. Karni Mata was born in the late 14th century into a Charan family in the village of Suwap, in the Jodhpur region, and her devotees regard her as an incarnation of Durga. She spent much of her long life as an ascetic around Deshnok, and the Rathore rulers of both Jodhpur and Bikaner honoured her as their protecting goddess — Bikaner's founder, Rao Bika, is said to have set out with her blessing, which is why the Bikaner royal house has always treated this shrine as its own. According to tradition she lived for about 150 years and disappeared near Deshnok in 1538. The shrine grew up around the place where she had lived and worshipped.</p><h3>The Kabbas: Why Rats Are Sacred Here</h3><p>Thousands of black rats live in the temple, and nobody here calls them rats. They are <strong>kabbas</strong>, \"little children\", and devotees believe they are members of Karni Mata's own clan. The best-known legend tells that Laxman, a son of her family, drowned while trying to drink from the Kapil Sarovar lake at Kolayat. Karni Mata begged Yama, the god of death, to give him back. Yama refused, so she declared that from then on the members of her clan would not go to Yama at all: they would be reborn as kabbas in her temple, and from kabbas reborn again into the family. Another version tells of a deserting army spared from punishment and turned into rats in her service. Either way, the Depawat Charans of Deshnok see the kabbas as their own ancestors and descendants.</p><p>So the rats are fed, not chased away. You will see them crowding round wide metal bowls of milk, grain and sweets, swarming along the walls, and sleeping in heaps in the corners. Wire netting is stretched over the open courtyard to keep kites and other birds of prey away from them. Prasad that a kabba has nibbled is regarded as specially blessed. If a rat is killed, even by accident, custom expects the person responsible to offer a rat made of silver or gold in its place — the main reason everyone inside moves so carefully.</p><h3>Waiting for the White Kabba</h3><p>Among the thousands of black rats are a very few white ones. They are believed to be Karni Mata herself and her sons, and seeing one is considered a rare blessing. Devotees often wait near the sanctum with prasad hoping one will appear; there is no fixed place or time, so a sighting is a matter of patience and luck. A kabba running across your feet is also taken as a good sign, not something to be startled by.</p><h3>Maharaja Ganga Singh's Marble Front and Silver Doors</h3><p>The temple you see today was completed in the early 20th century by <strong>Maharaja Ganga Singh</strong> of Bikaner in a style that draws on late Mughal design. The front is white marble, and the entrance is closed by <strong>doors of solid silver</strong> embossed with images, which are one of the first things visitors photograph. Inside, past the courtyard full of kabbas, is the sanctum with the image of Karni Mata. More silver and marble work has been added by devotees over the decades.</p><h3>Barefoot Among the Kabbas: Temple Etiquette</h3><p>Footwear must be removed outside, and you walk barefoot on the marble floor, which the rats share with you and which is not clean in the way a museum floor is. Many visitors wear a pair of socks they can later throw away. Walk by sliding your feet rather than lifting them, so you never step on a kabba, and look down before you put a bag or hand on the floor. Do not chase, pick up or disturb the rats. Buy prasad from the shops outside the temple if you want to make an offering. Dress modestly, as for any Hindu temple.</p><h3>Reaching Deshnok and Timing Your Darshan</h3><p>Deshnok is a small town about 30 km south of Bikaner on the Jodhpur road. Most visitors come by taxi or bus from Bikaner, and Deshnok railway station is about 1 km from the temple, so the train is also an option. Junagarh Fort in Bikaner is about 32 km away, and many people combine the two in one day.</p><p>The temple is open every day from <strong>4:00 AM to 10:00 PM</strong>. There is no entry fee; donations are optional. The kabbas are most active and the atmosphere is liveliest around the morning and evening aarti, when the drums and bells start and the bowls are refilled. Mornings are calmer and cooler, and October to March is the pleasant season. A visit takes 30 minutes to an hour. Expect very large crowds during the two Navratris, in Chaitra (March–April) and Ashwin (September–October), when fairs are held and many pilgrims walk from Bikaner; on those days, getting to the sanctum can take far longer.</p>",
         "images": [
             "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/20191212_%C5%9Awi%C4%85tynia_Karni_Maty_w_De%C5%9Bnok_1031_8078_DxO.jpg/960px-20191212_%C5%9Awi%C4%85tynia_Karni_Maty_w_De%C5%9Bnok_1031_8078_DxO.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
         ],
@@ -5361,16 +5196,20 @@ export const PLACES: Place[] = [
         "district": "Deshnok",
         "designedBy": "Commissioned under Maharaja Ganga Singh",
         "activities": [
-            "Attending prayers and experiencing the serene atmosphere",
-            "Observing the beautiful temple carvings and architectural details",
-            "Experiencing quiet meditation in the spiritual surroundings"
+            "Attend the morning or evening aarti, when the drums start and the kabbas gather round the freshly filled bowls of milk and grain",
+            "Wait patiently near the sanctum with prasad in the hope of seeing a white kabba",
+            "Look closely at the embossed silver doors and the white marble front added by Maharaja Ganga Singh",
+            "Buy prasad from the shops outside and make an offering at the sanctum",
+            "Combine the trip with Junagarh Fort in Bikaner, about 32 km away, in a single day",
+            "Visit during Chaitra or Ashwin Navratri to see the Deshnok fair and the pilgrims arriving on foot from Bikaner"
         ],
         "accessibility": [
-            "General paths are accessible for visitors",
-            "Restrooms are available on-site or nearby",
-            "Guidance and assistance available at the ticket counter"
+            "All visitors must go barefoot on the marble floor, which gets hot in the summer sun in open areas and is shared with the rats; socks help.",
+            "The temple is on level ground and compact, with only a few steps at the entrance, so the walk inside is short.",
+            "During Navratri and at aarti times the courtyard becomes very crowded, which is hard going for wheelchair users, the elderly and small children.",
+            "Deshnok railway station is about 1 km away; parking and restrooms are available near the temple."
         ],
-        "photography": "Photography is allowed in most areas. Normal camera fees may apply inside the monument.",
+        "photography": "Photography is generally permitted in the courtyard, and the site's data lists no camera fee. The best shots are of kabbas around the milk bowls and of the silver doors at the entrance, ideally in soft morning light. Do not photograph the deity in the sanctum, do not use flash near the rats, and never move or bait a rat for a picture.",
         "relatedPlaces": [
             "Bikaner",
             "Junagarh Fort",
@@ -5378,52 +5217,44 @@ export const PLACES: Place[] = [
         ],
         "faqs": [
             {
-                "question": "Is entry free for Karni Mata Temple?",
-                "answer": "Yes, entry is completely free for all visitors."
+                "question": "Is there an entry fee at Karni Mata Temple?",
+                "answer": "No. Entry is free for everyone and donations are optional. The site's data lists no camera fee either."
             },
             {
-                "question": "What are the opening and closing hours of Karni Mata Temple?",
-                "answer": "Karni Mata Temple is open from 4:00 AM to 10:00 PM. It is open every day of the week."
+                "question": "What are the temple's timings?",
+                "answer": "The temple is open every day from 4:00 AM to 10:00 PM. It is busiest and the rats are most active around the morning and evening aarti."
             },
             {
-                "question": "What is the best season to visit Karni Mata Temple?",
-                "answer": "The best season to visit is during the Winter months (October - March) when the weather is Pleasant."
+                "question": "Do I have to walk barefoot, and can I wear socks?",
+                "answer": "Shoes must be left outside and the floor is shared with the rats. Most visitors are fine wearing socks, and many bring a pair they can throw away afterwards."
             },
             {
-                "question": "What are the visiting hours for Karni Mata Temple?",
-                "answer": "Karni Mata Temple is open from 9 AM to 5 PM. Karni Mata Temple is open all days of the week. It is advisable to visit early in the morning to avoid crowds and afternoon heat."
+                "question": "Why are the rats called kabbas, and why are they sacred?",
+                "answer": "Kabba means 'little child'. Legend says Karni Mata asked Yama to revive a drowned boy of her clan and, when he refused, decreed that her clan members would be reborn as rats in her temple instead."
             },
             {
-                "question": "What is the entry fee at Karni Mata Temple?",
-                "answer": "Entry to this place is completely free for all visitors. Children below a certain age are often admitted free of charge. Camera and video charges may apply separately."
+                "question": "What does it mean if I see a white rat?",
+                "answer": "The few white kabbas are believed to be Karni Mata and her sons, so seeing one is considered a special blessing. There is no fixed place or time; devotees wait patiently near the sanctum."
             },
             {
-                "question": "How long does it take to explore Karni Mata Temple completely?",
-                "answer": "A thorough visit to Karni Mata Temple typically takes around 1 Hour. If you are interested in the history and want to explore every section carefully, consider allocating an additional hour."
+                "question": "Is it bad luck if a rat runs over my feet?",
+                "answer": "Quite the opposite: it is taken as a good sign. Just stay still and let it pass."
             },
             {
-                "question": "Is photography allowed at Karni Mata Temple?",
-                "answer": "Photography is generally permitted for personal use at Karni Mata Temple. However, professional photography, videography, and drone flights may require special permission and an additional fee. Always check at the entrance."
+                "question": "What happens if someone accidentally kills a rat?",
+                "answer": "Tradition expects the person to offer a rat made of silver or gold to the temple as atonement. This is why visitors shuffle their feet instead of taking full steps."
             },
             {
-                "question": "Is Karni Mata Temple accessible for people with disabilities?",
-                "answer": "Many heritage monuments in Rajasthan have limited accessibility for people with physical disabilities due to their ancient construction. Ramps and elevators may not be available at all sections. Contact the monument administration in advance for specific assistance."
+                "question": "Do I have to eat prasad that the rats have touched?",
+                "answer": "Devotees consider rat-nibbled prasad especially blessed, but nobody will force you to eat it. You can accept it respectfully and carry it away."
             },
             {
-                "question": "Is there a guided tour available at Karni Mata Temple?",
-                "answer": "Certified government guides are usually available for hire at the entrance of Karni Mata Temple. Audio guides may also be available at major tourist sites. A knowledgeable guide significantly enriches the experience."
+                "question": "How do I get to Deshnok from Bikaner?",
+                "answer": "Deshnok is about 30 km south of Bikaner on the Jodhpur road, reached by taxi, bus or train. Deshnok railway station is about 1 km from the temple."
             },
             {
-                "question": "How do I reach Karni Mata Temple?",
-                "answer": "Karni Mata Temple is located in Deshnok, Rajasthan. It is accessible by auto-rickshaw, taxi, or cab-hailing apps like Ola and Uber. The nearest railway station and bus stand will have regular local transport connections to the site."
-            },
-            {
-                "question": "Is parking available near Karni Mata Temple?",
-                "answer": "A designated parking area is usually available near major tourist attractions in Rajasthan. The parking fee is nominal. It is advisable to arrive early to secure a parking spot, especially during peak season and weekends."
-            },
-            {
-                "question": "Are there food and water facilities available at Karni Mata Temple?",
-                "answer": "Small canteens, tea stalls, or government-approved food courts are available near or inside most major monuments. However, it is always recommended to carry your own water bottle, especially during summer months."
+                "question": "When is the temple most crowded?",
+                "answer": "During Chaitra and Ashwin Navratri, when fairs are held at Deshnok and pilgrims walk from Bikaner. For a quieter visit, go early on an ordinary weekday morning."
             }
         ],
         "keywords": [
