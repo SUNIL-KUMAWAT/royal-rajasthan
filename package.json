@@ -7,7 +7,8 @@
     "build": "next build",
     "start": "next start -p 4333",
     "lint": "next lint",
-    "content-dates": "node scripts/generate-content-dates.mjs"
+    "content-dates": "node scripts/generate-content-dates.mjs",
+    "warm": "node scripts/warm-cache.mjs"
   },
   "dependencies": {
     "critters": "^0.0.25",
